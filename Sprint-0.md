@@ -33,16 +33,28 @@ Lista los integrantes del equipo con:
 
 ## 1.3 Público objetivo y contexto
 
-Describe:
+Público Objetivo
 
-- Quiénes utilizarán el sistema.
-- Cómo son esos usuarios.
-- En qué contexto utilizarán la aplicación.
-- Qué otros sistemas o dispositivos interactúan con la solución.
+La plataforma está dirigida principalmente a estudiantes de electrónica y a cualquier persona interesada en aprender los fundamentos de esta área de forma práctica e interactiva. Está pensada para usuarios con conocimientos básicos o intermedios que deseen desarrollar proyectos electrónicos siguiendo una guía clara y sencilla.
 
-> Se recomienda incluir un diagrama de contexto.
+## Contexto
 
----
+La plataforma será una aplicación web accesible desde cualquier navegador con conexión a Internet. Los usuarios podrán acceder a tutoriales paso a paso para la construcción de circuitos electrónicos y recibir asistencia durante el proceso mediante el uso de la cámara del dispositivo.
+
+La cámara permitirá identificar los componentes y verificar que estén ubicados correctamente durante el montaje del circuito, ayudando al usuario a detectar errores y evitando que se pierda durante el desarrollo del proyecto.
+
+### Software relacionado
+
+- Navegadores web (Google Chrome, Microsoft Edge, Mozilla Firefox, etc.).
+- Servicio de autenticación para el acceso de usuarios (si aplica).
+- Base de datos para almacenar usuarios, proyectos y tutoriales.
+
+### Hardware relacionado
+ falta
+
+### Diagrama de Contexto
+
+> En esta sección se agregará el diagrama de contexto del sistema, mostrando la interacción entre los usuarios, la plataforma web, la base de datos y la cámara utilizada para asistir el montaje de los circuitos.
 
 ## 1.4 Descripción del proceso de interacción
 
