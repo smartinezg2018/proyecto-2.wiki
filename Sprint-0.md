@@ -23,6 +23,12 @@ Lista los integrantes del equipo con:
 - Rol dentro del proyecto
 - Fotografía
 
+<img width="200" height="250" alt="WhatsApp Image 2026-07-29 at 12 45 44 PM" src="https://github.com/user-attachments/assets/9985d22c-9496-476b-af8c-cf82557e32ee" />
+
+- Alejandro correa 
+- Acorream2@eafit.edu.co
+- Scrum master
+
 ---
 
 ## 1.3 Público objetivo y contexto
