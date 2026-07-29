@@ -1,69 +1,325 @@
-# Bienvenido a la Wiki del proyecto.
+# Sprint 0 - Definición del Producto
 
-## Contenido
-
-- [Generalidades del Proyecto](01-Generalidades-del-Proyecto)
-- [Determinación de Necesidades](02-Determinacion-de-Necesidades)
-- [Story Mapping y Backlog](03-Story-Mapping-y-Backlog)
-- [Diseño de Arquitectura](04-Diseno-de-Arquitectura)
-- [Diseño de Interfaces](05-Diseno-de-Interfaces)
-- [Ceremonias y Evidencias](06-Ceremonias-y-Evidencias)
-- [Acuerdos con el Cliente](07-Acuerdos-con-el-Cliente)
-- [Presentación Sprint 0](08-Presentacion-Sprint-0)
+> En este Sprint se define el producto, la arquitectura y los prototipos. No se esperan avances de desarrollo.
 
 ---
 
-## Objetivo
+# 1. Generalidades del Proyecto
 
-En este Sprint se realiza la definición del producto, arquitectura, requisitos y prototipos del sistema. No se incluyen avances de desarrollo.
-
-# 01-Generalidades-del-Proyecto.md
-## Descripción del problema
-
-> Describa aquí el problema que busca resolver el proyecto.
+## 1.1 Descripción del problema
+Describe la problemática que busca resolver el proyecto y explica de forma general cómo la solución software ayudará a resolverla.
 
 ---
 
-## Solución propuesta
+## 1.2 Personas y roles del proyecto
+Lista los integrantes del equipo con:
 
-> Explique cómo el software resuelve el problema.
-
----
-
-## Personas y Roles
-
-| Integrante | Correo | Rol | Foto |
-|------------|---------|-----|------|
-| | | | |
+- Nombre
+- Correo institucional
+- Rol dentro del proyecto
+- Fotografía
 
 ---
 
-## Público Objetivo
+## 1.3 Público objetivo y contexto
 
-Describa los usuarios que utilizarán el sistema.
+Describe:
 
-### Contexto
+- Quiénes utilizarán el sistema.
+- Cómo son esos usuarios.
+- En qué contexto utilizarán la aplicación.
+- Qué otros sistemas o dispositivos interactúan con la solución.
 
-- Software relacionado
-- Hardware involucrado
-- Diagrama de contexto
+> Se recomienda incluir un diagrama de contexto.
 
 ---
 
-## Flujo de interacción
+## 1.4 Descripción del proceso de interacción
 
-Describa cómo interactúa cada tipo de usuario con el sistema.
+Explica cómo cada tipo de usuario interactúa con el sistema.
 
-Puede incluir:
+Puedes utilizar:
 
-- Diagramas BPMN
-- Diagramas de flujo
+- Diagrama de flujo
 - Casos de uso
+- Descripción paso a paso
 
 ---
 
-## Glosario
+## 1.5 Glosario de términos
 
-| Término | Definición |
-|----------|------------|
-| | |
+Incluye las definiciones de los conceptos importantes relacionados con el proyecto.
+
+Ejemplo:
+
+- MVP
+- Sprint
+- Historia de Usuario
+- Product Owner
+- Backlog
+- Arquitectura
+- API
+- etc.
+
+---
+
+# 2. Determinación de Necesidades
+
+## 2.1 Requisitos Funcionales
+
+Documenta el proceso de levantamiento de requisitos.
+
+Debe incluir:
+
+- Técnicas utilizadas (entrevistas, encuestas, observación, etc.)
+- Participantes
+- Fecha de realización
+- Evidencias
+- Lista de requisitos funcionales obtenidos
+
+---
+
+## 2.2 Análisis de la competencia
+
+Investiga al menos **3 aplicaciones similares**.
+
+Para cada una incluye:
+
+- Nombre
+- Empresa desarrolladora
+- Costo
+- Funcionalidades principales
+- Diferencias respecto a tu proyecto
+
+---
+
+# 3. User Story Mapping y Backlog del Producto
+
+## 3.1 Story Mapping
+
+Agregar:
+
+- Imagen del Story Mapping
+- Enlace a Miro, Canva o herramienta utilizada
+
+---
+
+## 3.2 Product Backlog
+
+Agregar el enlace al Backlog del proyecto.
+
+Debe contener al menos:
+
+- 20 historias de usuario
+- Agrupadas por épicas
+
+---
+
+## 3.3 Sprint 1 Planning
+
+Para cada historia del Sprint 1 incluir:
+
+- Descripción
+- Lista de tareas
+- Criterios de aceptación
+- Estimación de esfuerzo
+- Responsable
+
+---
+
+# 4. Diseño de la Arquitectura
+
+## 4.1 Alcance
+
+Describe qué funcionalidades tendrá el MVP y cuáles quedarán fuera.
+
+---
+
+## 4.2 Dimensiones del sistema y requisitos no funcionales
+
+Describe aspectos como:
+
+- Tiempo de respuesta esperado
+- Cantidad de usuarios
+- Peticiones por segundo
+- Seguridad
+- Accesibilidad
+- Disponibilidad
+- Escalabilidad
+- Usabilidad
+- Rendimiento
+
+---
+
+## 4.3 Modelado del dominio
+
+Describe las principales entidades del sistema.
+
+Agregar un diagrama como:
+
+- Diagrama de clases
+- Entidad-Relación
+- Contexto del dominio
+
+---
+
+## 4.4 Descripción de los componentes
+
+Para cada componente indicar:
+
+- Nombre
+- Función
+- Tecnología utilizada
+
+Ejemplo:
+
+- Frontend
+- Backend
+- Base de datos
+- API
+- Servicio de autenticación
+
+---
+
+## 4.5 Diagrama de componentes
+
+Agregar un diagrama que muestre la arquitectura completa del sistema.
+
+Además justificar por qué esa arquitectura cumple los requisitos del proyecto.
+
+---
+
+# 5. Diseño de Interfaces
+
+## 5.1 Prototipo
+
+Agregar:
+
+- Enlace al prototipo interactivo (Figma u otra herramienta)
+- Capturas de las principales pantallas
+
+---
+
+## 5.2 Prueba del prototipo
+
+Documentar:
+
+- Casos de prueba realizados
+- Comentarios del usuario
+- Cambios sugeridos
+- Aprobación del diseño
+
+---
+
+# 6. Repositorios
+
+Agregar los enlaces de:
+
+- Repositorio principal
+- Wiki
+- Organización (si existe)
+
+---
+
+# 7. Acuerdos con el Cliente
+
+Documentar:
+
+- Reuniones realizadas
+- Decisiones tomadas
+- Requerimientos aprobados
+- Cambios solicitados
+
+Adjuntar evidencias cuando sea posible.
+
+---
+
+# 8. Evidencias de las Ceremonias
+
+Incluir las evidencias de las ceremonias Scrum:
+
+- Sprint Planning
+- Daily Meetings
+- Sprint Review
+- Sprint Retrospective
+
+Adjuntar:
+
+- Actas
+- Fotografías
+- Grabaciones
+- Capturas de pantalla
+
+---
+
+# 9. Sustentación
+
+La presentación debe incluir:
+
+## Problemática
+
+- Explicar el problema.
+- Presentar cifras o estadísticas que lo sustenten.
+
+---
+
+## Solución
+
+- Explicar la propuesta.
+- Mostrar cómo resuelve la problemática.
+
+---
+
+## Arquitectura
+
+- Explicar la arquitectura elegida.
+- Justificar el diseño.
+
+---
+
+## Tecnologías
+
+Enumerar las tecnologías que utilizará el proyecto.
+
+Ejemplo:
+
+- Lenguaje de programación
+- Framework
+- Base de datos
+- Librerías
+- Servicios externos
+
+---
+
+## Funcionalidades
+
+Presentar las funcionalidades principales del sistema.
+
+---
+
+## Competencia
+
+Mostrar las aplicaciones similares y explicar la ventaja competitiva del proyecto.
+
+---
+
+## Product Backlog
+
+Presentar el backlog y las historias de usuario principales.
+
+---
+
+## Prototipo
+
+Mostrar el prototipo interactivo y explicar el flujo de navegación.
+
+---
+
+## Pitch Final
+
+Realizar una presentación breve y clara del proyecto, destacando:
+
+- Problema
+- Solución
+- Beneficios
+- Valor agregado
