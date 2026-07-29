@@ -32,6 +32,6 @@ Desarrollador Back-end: Todos los integrantes
 3. Acuerdos y Próximos Pasos
 Configuración del repositorio oficial de código y herramientas de gestión de tareas.
 
-Establecer la metodología de seguimiento diario (daily stand-ups) y las fechas de revisión de sprints.
+Establecer las fechas de revisión de sprints.
 
 Preparar la documentación inicial de requerimientos para dar inicio a la primera fase de desarrollo técnico.
