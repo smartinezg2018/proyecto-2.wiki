@@ -1,6 +1,6 @@
-<img width="1600" height="777" alt="WhatsApp Image 2026-07-25 at 17 23 06" src="https://github.com/user-attachments/assets/df396538-ee12-4425-827e-eb873c0deb34" />
 
 # Fecha: 25 de julio de 2026
+<img width="1600" height="777" alt="WhatsApp Image 2026-07-25 at 17 23 06" src="https://github.com/user-attachments/assets/df396538-ee12-4425-827e-eb873c0deb34" />
 
 Objetivo: Definición del proyecto a desarrollar, selección de la arquitectura y distribución oficial de roles y responsabilidades dentro del equipo de desarrollo.
 
