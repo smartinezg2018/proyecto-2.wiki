@@ -36,6 +36,7 @@ Lista los integrantes del equipo con:
 Público Objetivo
 
 La plataforma está dirigida principalmente a estudiantes de electrónica y a cualquier persona interesada en aprender los fundamentos de esta área de forma práctica e interactiva. Está pensada para usuarios con conocimientos básicos o intermedios que deseen desarrollar proyectos electrónicos siguiendo una guía clara y sencilla.
+---
 
 ## Contexto
 
@@ -45,12 +46,10 @@ La cámara permitirá identificar los componentes y verificar que estén ubicado
 
 ### Software relacionado
 
-- Navegadores web (Google Chrome, Microsoft Edge, Mozilla Firefox, etc.).
-- Servicio de autenticación para el acceso de usuarios (si aplica).
-- Base de datos para almacenar usuarios, proyectos y tutoriales.
-
+- falta
 ### Hardware relacionado
- falta
+
+-falta
 
 ### Diagrama de Contexto
 
