@@ -1,23 +1,37 @@
 <img width="1600" height="777" alt="WhatsApp Image 2026-07-25 at 17 23 06" src="https://github.com/user-attachments/assets/df396538-ee12-4425-827e-eb873c0deb34" />
-Acta de Reunión: Primera Weekly / Kick-off del Proyecto de Software
-Fecha: 25 de julio de 2026
 
-Objetivo: Definición del proyecto a desarrollar y asignación inicial de roles y responsabilidades.
+# Fecha: 25 de julio de 2026
 
+Objetivo: Definición del proyecto a desarrollar, selección de la arquitectura y distribución oficial de roles y responsabilidades dentro del equipo de desarrollo.
+
+📸 Registro de la Reunión
 1. Definición y Selección del Proyecto
-Durante la sesión se evaluaron diferentes propuestas sobre la mesa y, tras analizar su viabilidad, impacto y alcance técnico, se acordó formalmente la selección del proyecto que se llevará a cabo.
+Durante la sesión de kick-off, el equipo evaluó diferentes propuestas sobre la mesa. Tras un análisis detallado de la viabilidad técnica, el impacto y el alcance del producto, se tomó la decisión formal de iniciar el desarrollo del proyecto de software seleccionado. Se establecieron los siguientes puntos clave:
 
-Se establecieron los objetivos principales que el software debe cumplir para satisfacer las necesidades del usuario final o de negocio.
+Definición del núcleo funcional y los objetivos principales del sistema.
 
-Se trazaron las líneas generales del alcance inicial (MVP - Producto Mínimo Viable) para asegurar que el desarrollo se mantenga enfocado y dentro de los plazos previstos.
+Acuerdos sobre el alcance inicial (MVP) para mantener el foco durante los primeros sprints de desarrollo.
 
-2. Reparto de Roles y Responsabilidades
-Para garantizar una estructura de trabajo organizada, eficiente y basada en las fortalezas de cada integrante, se distribuyeron los roles dentro del equipo de desarrollo:
+2. Asignación de Roles y Responsabilidades
+Para asegurar una estructura organizativa eficiente y aprovechar las capacidades de cada integrante, los roles quedaron distribuidos de la siguiente manera:
 
-[Nombre / Integrante 1] - Líder de Proyecto / Project Manager: Encargado de la coordinación general, seguimiento del cronograma, gestión de bloqueos y comunicación continua.
+Scrum Master: Alejandro Correa
 
-[Nombre / Integrante 2] - Arquitecto de Software / Desarrollador Backend: Responsable de definir la arquitectura tecnológica, diseño de bases de datos y la lógica principal del servidor.
+Arquitecto de Software: Simón Martínez Gómez
 
-[Nombre / Integrante 3] - Desarrollador Frontend / UI-UX: Enfocado en la implementación de la interfaz de usuario, la experiencia de navegación y la maquetación visual del sistema.
+Analista de Requisitos: Jerónimo Gómez Álzate
 
-[Nombre / Integrante 4] - Control de Calidad (QA) / Pruebas: Responsable de asegurar la calidad del código, definición de casos de prueba y detección temprana de errores.
+QA (Control de Calidad): Jerónimo Gómez Álzate
+
+Diseñador UX/UI: Pablo José Benítez Trujillo
+
+Desarrollador Front-end: Todos los integrantes
+
+Desarrollador Back-end: Todos los integrantes
+
+3. Acuerdos y Próximos Pasos
+Configuración del repositorio oficial de código y herramientas de gestión de tareas.
+
+Establecer la metodología de seguimiento diario (daily stand-ups) y las fechas de revisión de sprints.
+
+Preparar la documentación inicial de requerimientos para dar inicio a la primera fase de desarrollo técnico.
