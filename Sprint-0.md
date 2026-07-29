@@ -7,6 +7,11 @@ Aprender electrónica puede ser un proceso complejo para estudiantes y personas 
 
 Actualmente existen plataformas con contenido educativo sobre electrónica, pero la mayoría se limitan a ofrecer documentación, videos o simulaciones, dejando al usuario sin una herramienta que lo acompañe mientras realiza el ensamblaje físico de un circuito.
 
+## Solución Propuesta
+
+Se propone desarrollar una plataforma web orientada al aprendizaje de la electrónica, diseñada tanto para estudiantes como para personas interesadas en adquirir conocimientos de forma práctica. La plataforma ofrecerá guías paso a paso para la construcción de circuitos electrónicos, explicaciones sencillas de cada componente y recursos educativos organizados por niveles de dificultad.
+
+Como característica principal, la aplicación integrará el uso de la cámara del dispositivo para asistir al usuario durante el montaje del circuito. Mediante visión por computadora, el sistema podrá identificar los componentes y verificar su ubicación, proporcionando retroalimentación en tiempo real para reducir errores y facilitar el aprendizaje. De esta manera, el usuario contará con una experiencia más interactiva y guiada, disminuyendo la posibilidad de equivocaciones y fortaleciendo la comprensión de los conceptos de electrónica
 
 ---
 
