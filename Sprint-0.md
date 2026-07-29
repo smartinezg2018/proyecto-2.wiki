@@ -27,7 +27,7 @@ Lista los integrantes del equipo con:
 
 - Alejandro correa 
 - Acorream2@eafit.edu.co
-- Scrum master
+- Scrum master y Desarrollador
 
 ---
 
