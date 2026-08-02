@@ -35,3 +35,7 @@ Configuración del repositorio oficial de código y herramientas de gestión de 
 Establecer las fechas de revisión de sprints.
 
 Preparar la documentación inicial de requerimientos para dar inicio a la primera fase de desarrollo técnico.
+
+
+# Fecha: 2 de Agosto de 2026
+<img width="1912" height="1042" alt="image" src="https://github.com/user-attachments/assets/dc160995-868f-4c4e-b0a4-abd2f66519aa" />
