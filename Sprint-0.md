@@ -280,14 +280,37 @@ Para cada componente indicar:
 - Función
 - Tecnología utilizada
 
-Ejemplo:
 
-- Frontend
-- Backend
-- Base de datos
-- API
-- Servicio de autenticación
 
+### 1. Cliente y Navegador
+
+* **Nombre:** Dispositivo Local / Navegador Web (Chrome/Firefox)
+* **Función:** Es el punto de entrada del usuario final. Ejecuta el entorno donde interactúa el usuario y gestiona el envío de solicitudes (*HTTP Requests*) hacia la aplicación web, así como la recepción e interpretación de las respuestas (*HTTP Responses*).
+* **Tecnología utilizada:** Navegador web (Google Chrome, Mozilla Firefox, etc.) en el dispositivo local (`localhost`).
+
+---
+
+### 2. Frontend (Capa de Interfaz de Usuario)
+
+* **Nombre:** React.js
+* **Función:** Encargado de renderizar los elementos visuales (*UI Components*) y gestionar el estado local de la interfaz (*State Management*). Envía y recibe datos en formato JSON mediante peticiones HTTP asíncronas hacia el servidor de Backend.
+* **Tecnología utilizada:** React.js (desplegado localmente en el puerto `localhost:3000`).
+
+---
+
+### 3. Backend (Capa de Lógica y API)
+
+* **Nombre:** Node.js + Express
+* **Función:** Servidor web que define los puntos de acceso (*REST API Endpoints*) y las rutas de la aplicación (como `/api/items` y `/api/users`). Recibe las peticiones JSON del Frontend, ejecuta la lógica de negocio y realiza las operaciones necesarias sobre la base de datos.
+* **Tecnología utilizada:** Node.js, Express.js (desplegado localmente en el puerto `localhost:5000`).
+
+---
+
+### 4. Base de Datos (Capa de Persistencia)
+
+* **Nombre:** MongoDB Community Server
+* **Función:** Sistema de almacenamiento persistente encargado de guardar y recuperar los datos del sistema organizados en colecciones y documentos (*Collections, Documents*). Atiende las peticiones de lectura y escritura (*CRUD Operations*) enviadas por el Backend.
+* **Tecnología utilizada:** MongoDB (Base de datos NoSQL, ejecutada en `localhost:27017`).
 ---
 
 ## 4.5 Diagrama de componentes
