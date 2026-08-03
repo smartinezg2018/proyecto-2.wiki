@@ -35,14 +35,14 @@ Lista los integrantes del equipo con:
 
 Público Objetivo
 
-La plataforma está dirigida principalmente a estudiantes de electrónica y a cualquier persona interesada en aprender los fundamentos de esta área de forma práctica e interactiva. Está pensada para usuarios con conocimientos básicos o intermedios que deseen desarrollar proyectos electrónicos siguiendo una guía clara y sencilla.
+El usuario principal de la herramienta es el administrador del edificio o la empresa gestora de copropiedades, quien requiere centralizar y automatizar sus tareas diarias para garantizar la valorización del inmueble y el bienestar de los habitantes. De manera indirecta, la plataforma impacta a la asamblea general de copropietarios, que se beneficia de la transparencia en la rendición de cuentas, así como a los residentes y contadores, quienes interactúan con el sistema a través del seguimiento de cobros, pagos y ejecución del gasto.
+
 ---
 
 ## Contexto
 
-La plataforma será una aplicación web accesible desde cualquier navegador con conexión a Internet. Los usuarios podrán acceder a tutoriales paso a paso para la construcción de circuitos electrónicos y recibir asistencia durante el proceso mediante el uso de la cámara del dispositivo.
-
-La cámara permitirá identificar los componentes y verificar que estén ubicados correctamente durante el montaje del circuito, ayudando al usuario a detectar errores y evitando que se pierda durante el desarrollo del proyecto.
+La plataforma será una aplicación web que correrá de manera local.
+El software nace para resolver la problemática habitual de gestionar un inmueble mediante herramientas fragmentadas o procesos manuales.
 
 ### Software relacionado
 
