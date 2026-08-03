@@ -411,7 +411,9 @@ Documentar:
 Agregar los enlaces de:
 
 - Repositorio principal
+https://github.com/smartinezg2018/proyecto-2
 - Wiki
+https://github.com/smartinezg2018/proyecto-2/wiki
 - Organización (si existe)
 
 ---
