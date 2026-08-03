@@ -151,97 +151,151 @@ Para cada historia del Sprint 1 incluir:
 # 4. Diseño de la Arquitectura
 
 ## 4.1 Alcance
+El enfoque para definir el **Producto Mínimo Viable (MVP)** de una aplicación local de gestión de edificios consiste en priorizar las operaciones críticas relacionadas con el flujo de caja diario y el mantenimiento esencial. Las funcionalidades analíticas, comparativas o de automatización avanzada se dejan para versiones posteriores.
 
-El enfoque para definir el Producto Mínimo Viable (MVP) de una aplicación local de gestión de edificios consiste en priorizar las operaciones críticas de caja diaria y mantenimiento esencial, posponiendo funcionalidades complejas de análisis comparativo o automatización avanzada para versiones posteriores.
+## 1. Criterio de Selección del MVP
 
-1. Criterio de Selección del MVP
-En el MVP (Incluido): Operaciones básicas para mantener el flujo de caja del edificio (facturación, cobro y cartera) y la operabilidad física básica (registro de activos, mantenimientos y control presupuestal simple).
+### Incluido en el MVP
 
-Fuera del MVP (Fase 2 / Proversión): Funcionalidades analíticas, comparativos complejos de cotizaciones, metodologías avanzadas de presupuesto y automatizaciones de seguimiento.
+Operaciones básicas necesarias para garantizar:
 
-2. Alcance Detallado: DENTRO vs. FUERA del MVP
-Módulo 1: Inventario de Activos
-En el MVP:
+- El flujo de caja del edificio:
+  - Facturación.
+  - Cobro.
+  - Gestión de cartera.
+- La operabilidad física básica:
+  - Registro de activos.
+  - Gestión de mantenimientos.
+  - Control presupuestal básico.
 
-Registro, edición y consulta de la ficha técnica del activo (HU-001, HU-003, HU-005).
+### Fuera del MVP (Fase 2 / Proversión)
 
-Cambio de estado básico: Operativo, En reparación, Dado de baja (HU-004).
+Se incluyen funcionalidades como:
 
-Fuera del MVP:
+- Análisis avanzados.
+- Comparativos complejos de cotizaciones.
+- Metodologías avanzadas de presupuestación.
+- Automatizaciones y seguimiento inteligente.
 
-Historial estructurado de trazabilidad por modernizaciones complejas.
+---
 
-Depreciación automática de activos según vida útil.
+# 2. Alcance Detallado del MVP
 
-Módulo 2: Mantenimientos
-En el MVP:
+## Módulo 1. Inventario de Activos
 
-Registro de mantenimientos correctivos y realizados con su costo real (HU-006).
+### Incluido en el MVP
 
-Consulta del historial de intervenciones por activo (HU-009).
+- Registro, edición y consulta de la ficha técnica del activo.
+  - HU-001
+  - HU-003
+  - HU-005
+- Cambio de estado del activo:
+  - Operativo.
+  - En reparación.
+  - Dado de baja.
+  - HU-004.
 
-Fuera del MVP:
+### Fuera del MVP
 
-Motor de programación y calendario recurrente de mantenimientos preventivos (HU-007).
+- Historial estructurado de trazabilidad por modernizaciones complejas.
+- Depreciación automática de activos según su vida útil.
 
-Cruce automatizado contra presupuestos asignados por rubro específico (HU-008).
+---
 
-Módulo 3: Gestión de Pólizas y Seguros
-En el MVP:
+## Módulo 2. Mantenimientos
 
-Registro y consulta de pólizas asociadas al edificio (HU-010, HU-011, HU-012).
+### Incluido en el MVP
 
-Indicador visual simple de fecha de vencimiento (HU-013).
+- Registro de mantenimientos correctivos y realizados con su costo real.
+  - HU-006.
+- Consulta del historial de intervenciones por activo.
+  - HU-009.
 
-Fuera del MVP:
+### Fuera del MVP
 
-Módulo completo de seguimiento a siniestros y trazabilidad de pagos de indemnizaciones (HU-014).
+- Motor de programación y calendario recurrente de mantenimientos preventivos.
+  - HU-007.
+- Cruce automatizado contra presupuestos asignados por rubro específico.
+  - HU-008.
 
-Alertas o notificaciones de vencimiento basadas en eventos del sistema.
+---
 
-Módulo 4: Facturación y Recaudo (Núcleo Crítico del MVP)
-En el MVP:
+## Módulo 3. Gestión de Pólizas y Seguros
 
-Generación de facturas de administración por apartamento (HU-015).
+### Incluido en el MVP
 
-Registro de pagos y emisión de recibos de caja (HU-016, HU-019).
+- Registro y consulta de pólizas asociadas al edificio.
+  - HU-010.
+  - HU-011.
+  - HU-012.
+- Indicador visual simple de fecha de vencimiento.
+  - HU-013.
 
-Consulta de estado de cartera y saldos pendientes (HU-017, HU-018).
+### Fuera del MVP
 
-Cálculo básico de mora con una tasa fija configurable (HU-020).
+- Módulo completo de seguimiento a siniestros y trazabilidad de pagos de indemnizaciones.
+  - HU-014.
+- Alertas o notificaciones automáticas de vencimiento basadas en eventos del sistema.
 
-Fuera del MVP:
+---
 
-Diferenciación compleja de métodos de facturación por coeficiente o consumo individual.
+## Módulo 4. Facturación y Recaudo (Núcleo Crítico del MVP)
 
-Cálculo dinámico de tasa máxima legal ajustada automáticamente vía Web Scraping o API.
+### Incluido en el MVP
 
-Módulo 5: Presupuesto y Ejecución
-En el MVP:
+- Generación de facturas de administración por apartamento.
+  - HU-015.
+- Registro de pagos y emisión de recibos de caja.
+  - HU-016.
+  - HU-019.
+- Consulta del estado de cartera y saldos pendientes.
+  - HU-017.
+  - HU-018.
+- Cálculo básico de mora utilizando una tasa fija configurable.
+  - HU-020.
 
-Registro de presupuesto anual global (monto por categoría) (HU-021).
+### Fuera del MVP
 
-Registro de egresos reales vinculados a categorías del presupuesto (HU-022).
+- Diferenciación avanzada de métodos de facturación por coeficiente o consumo individual.
+- Cálculo dinámico de la tasa máxima legal mediante Web Scraping o API.
 
-Fuera del MVP:
+---
 
-Asistente de formulación por metodologías avanzadas (Base Cero o Mixta).
+## Módulo 5. Presupuesto y Ejecución
 
-Comparativo gráfico avanzado en tiempo real de desvíos presupuestales.
+### Incluido en el MVP
 
-Módulo 6: Proyectos
-En el MVP:
+- Registro del presupuesto anual global por categorías.
+  - HU-021.
+- Registro de egresos reales vinculados a categorías presupuestales.
+  - HU-022.
 
-Registro y consulta básica de proyectos aprobados (HU-023, HU-025).
+### Fuera del MVP
 
-Registro manual del porcentaje global de avance y cierre del proyecto (HU-024, HU-026).
+- Asistente de formulación presupuestal mediante metodologías:
+  - Base Cero.
+  - Mixta.
+- Comparativos gráficos avanzados en tiempo real de desviaciones presupuestales.
 
-Fuera del MVP:
+---
 
-Módulo de análisis y cuadros comparativos de cotizaciones/propuestas (HU-024).
+## Módulo 6. Proyectos
 
-Desglose por hitos intermedios o diagrama de Gantt de ejecución.
+### Incluido en el MVP
 
+- Registro y consulta básica de proyectos aprobados.
+  - HU-023.
+  - HU-025.
+- Registro manual del porcentaje global de avance y cierre del proyecto.
+  - HU-024.
+  - HU-026.
+
+### Fuera del MVP
+
+- Módulo de análisis y comparación de cotizaciones o propuestas.
+  - HU-024.
+- Desglose del proyecto por hitos intermedios.
+- Diagrama de Gantt para el seguimiento de la ejecución.
 ---
 
 ## 4.2 Dimensiones del sistema y requisitos no funcionales
