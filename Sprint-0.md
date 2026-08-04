@@ -234,7 +234,7 @@ El uso de una base de datos NoSQL orientada a documentos proporciona la flexibil
 Finalmente, la combinación de una interfaz gráfica desarrollada como aplicación de página única (SPA) y un entorno backend asíncrono garantiza una experiencia de usuario ágil y altamente reactiva desde los navegadores web modernos. El procesamiento no bloqueante del servidor gestiona múltiples solicitudes concurrentes con tiempos de respuesta reducidos, mientras que la separación de la capa de presentación asegura que la navegación sea intuitiva y consistente para los administradores del sistema.
 
 ## 4.1 Alcance
-El enfoque para definir el **Producto Mínimo Viable (MVP)** de una aplicación local de gestión de edificios consiste en priorizar las operaciones críticas relacionadas con el flujo de caja diario y el mantenimiento esencial. Las funcionalidades analíticas, comparativas o de automatización avanzada se dejan para versiones posteriores.
+El enfoque para definir el Producto Mínimo Viable (MVP) de una aplicación local de gestión de edificios consiste en priorizar las operaciones críticas relacionadas con el flujo de caja diario, el mantenimiento esencial y mandejo de inventario y finanzas básico. Las funcionalidades analíticas, comparativas o de automatización avanzada se dejan para versiones posteriores.
 
 ## 1. Criterio de Selección del MVP
 
