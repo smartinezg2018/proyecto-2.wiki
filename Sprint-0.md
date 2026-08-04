@@ -382,17 +382,43 @@ Se incluyen funcionalidades como:
 
 ## 4.2 Dimensiones del sistema y requisitos no funcionales
 
-Describe aspectos como:
+La aplicación está diseñada como una solución web para la administración de edificios residenciales. Debido a que el sistema será utilizado principalmente por administradores de copropiedades y tendrá un número reducido de usuarios concurrentes, la arquitectura propuesta permite ofrecer un rendimiento adecuado y una experiencia de uso fluida. A continuación, se describen las principales dimensiones técnicas del sistema.
 
-- Tiempo de respuesta esperado
-- Cantidad de usuarios
-- Peticiones por segundo
-- Seguridad
-- Accesibilidad
-- Disponibilidad
-- Escalabilidad
-- Usabilidad
-- Rendimiento
+### Tiempo de respuesta esperado
+
+El sistema deberá responder a las operaciones de consulta, registro y actualización en un tiempo inferior a **3 segundos** bajo condiciones normales de operación. Para consultas simples, como la visualización de activos o pólizas, el tiempo esperado será inferior a **1 segundo**.
+
+### Cantidad de usuarios
+
+La aplicación está diseñada para soportar entre **20 y 50 usuarios concurrentes**, considerando administradores de diferentes edificios utilizando el sistema de manera simultánea.
+
+### Peticiones por segundo
+
+La arquitectura basada en **Node.js** permite atender aproximadamente entre **50 y 100 solicitudes HTTP por segundo** en un entorno local, siendo suficiente para la carga esperada del proyecto y permitiendo futuras ampliaciones.
+
+### Seguridad
+
+El acceso al sistema estará protegido mediante autenticación con usuario y contraseña. El Backend implementará un middleware de autenticación utilizando **JSON Web Token (JWT)** para validar cada solicitud antes de acceder a los recursos del sistema. Además, las contraseñas serán almacenadas utilizando algoritmos de cifrado seguros y el acceso a las funcionalidades estará restringido según los permisos del usuario.
+
+### Accesibilidad
+
+La aplicación será accesible desde cualquier navegador web moderno compatible con los estándares HTML5, CSS3 y JavaScript, como Google Chrome y Mozilla Firefox. La interfaz será responsiva y permitirá una navegación clara e intuitiva.
+
+### Disponibilidad
+
+Al tratarse de una aplicación web local, el sistema estará disponible mientras el servidor de aplicación y la base de datos se encuentren en ejecución. La arquitectura permitirá su despliegue posterior en un servidor dedicado o en servicios de nube para incrementar su disponibilidad.
+
+### Escalabilidad
+
+La arquitectura modular del sistema facilita la incorporación de nuevos módulos sin afectar el funcionamiento de los existentes. Asimismo, la separación entre Frontend, Backend y Base de Datos permite escalar cada componente de forma independiente cuando aumente la demanda del sistema.
+
+### Usabilidad
+
+La interfaz de usuario está diseñada para que el administrador pueda acceder fácilmente a las funcionalidades mediante un menú lateral y un Panel General con indicadores y alertas. La organización de los módulos busca minimizar la curva de aprendizaje y mejorar la eficiencia durante las tareas administrativas.
+
+### Rendimiento
+
+El uso de React como aplicación de página única (SPA), Node.js con procesamiento asíncrono y MongoDB como base de datos NoSQL permite reducir los tiempos de carga y optimizar las operaciones de lectura y escritura. Esta combinación tecnológica garantiza un desempeño adecuado para las operaciones habituales de gestión de edificios y proporciona una base sólida para futuras ampliaciones del sistema.
 
 ---
 
