@@ -32,8 +32,12 @@ Lista los integrantes del equipo con:
 
 - Simón Martínez Gómez
 - smartinezg@eafit.edu.co
-- 
+- arquitecto,Desarrollador
 
+<img width="545" height="611" alt="image" src="https://github.com/user-attachments/assets/2d1a954c-efc6-4f89-9b11-b16fcfc0ee28" />
+-jeronimo gomez alzate
+-jgomeza18@eafit.edu.co
+-QA,Analista de Requisitos Y Desarrollador
 ---
 
 ## 1.3 Público objetivo y contexto
