@@ -224,10 +224,6 @@ Para cada historia del Sprint 1 incluir:
 # 4. Diseño de la Arquitectura
 <img width="462" height="1237" alt="image" src="https://github.com/user-attachments/assets/69ed43e1-93f1-45b2-9334-7b2f38b215f2" />
 
-- Explicar la arquitectura elegida.
-
-- Justificar el diseño.
-
 La separación de la arquitectura en capas y componentes de dominio independientes permite que el sistema responda con agilidad a las necesidades de la copropiedad sin comprometer su estabilidad. Al aislar las responsabilidades operativas e inmobiliarias de las operaciones financieras y contables, cualquier incorporación de nuevos módulos —como la gestión de asambleas, solicitudes de mantenimiento o comunicados a residentes— puede realizarse sin alterar la lógica existente. Esta alta cohesión y bajo acoplamiento facilita el mantenimiento continuo del código y permite escalar la plataforma según el crecimiento del condominio.
 
 La inclusión de un middleware de autenticación y validación centralizado actúa como una barrera de control que protege cada petición antes de invocar la lógica de negocio. Este esquema intercepta las solicitudes para verificar la identidad del usuario, garantizar que las credenciales se manejen bajo algoritmos de cifrado seguros y restringir el acceso a las funcionalidades según el rol o perfil asignado. Al concentrar el flujo de entrada en este componente, se simplifica el registro automático de auditoría para rastrear las operaciones de creación, modificación o eliminación realizadas en el sistema.
