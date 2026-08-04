@@ -83,9 +83,7 @@ El sistema será desarrollado bajo una arquitectura monolítica, en la que tanto
 
 Explica cómo cada tipo de usuario interactúa con el sistema.
 
-# 3. Descripción del proceso de interacción
-
-El sistema **AdminPH** está diseñado para ser utilizado por un único tipo de usuario: el **Administrador del edificio**. Este usuario es responsable de gestionar toda la información administrativa y operativa del edificio a través de los diferentes módulos que ofrece la aplicación.
+El sistema está diseñado para ser utilizado por un único tipo de usuario: el **Administrador del edificio**. Este usuario es responsable de gestionar toda la información administrativa y operativa del edificio a través de los diferentes módulos que ofrece la aplicación.
 
 El proceso de interacción inicia cuando el administrador ingresa sus credenciales de acceso en la pantalla de inicio de sesión. Una vez autenticado, el sistema presenta el **Panel General**, donde se muestran indicadores relevantes como la cantidad de activos registrados, el número de pólizas activas, el estado de la cartera y el porcentaje de ejecución presupuestal. Además, se visualizan alertas relacionadas con pólizas próximas a vencer, mantenimientos pendientes o cartera en mora.
 
@@ -100,7 +98,7 @@ Durante la operación, el sistema almacena toda la información registrada, actu
 
 Incluye las definiciones de los conceptos importantes relacionados con el proyecto.
 
-# Glosario
+## Glosario
 
 | Término | Definición |
 |----------|------------|
