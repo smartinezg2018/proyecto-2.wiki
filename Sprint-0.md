@@ -139,17 +139,34 @@ Como resultado de la reunión se determinó que el sistema deberá:
 
 ## 2.2 Análisis de la competencia
 
-Investiga al menos **3 aplicaciones similares**.
 
-Para cada una incluye:
+### Comparación general
+| Criterio | Propiedata | Vecindapp | Resia | Solución propuesta |
+|---|---|---|---|---|
+| Administración de varios edificios | Disponible según el plan | Orientada a empresas administradoras | Disponible en planes superiores | Será una función principal |
+| Gestión de activos | No es su enfoque principal | Sí | Incluida dentro de su gestión | Sí | | Mantenimientos preventivos | Información no detallada públicamente | Sí | Sí | Sí |
+| Gestión de pólizas y reclamaciones | Información no detallada públicamente | Información no detallada públicamente | Información no detallada públicamente | Sí |
+| Facturación y cartera | Sí | Sí | Sí | Sí | | Presupuesto | Reportes administrativos | Funciones administrativas | Sí | Sí |
+| Gestión de proyectos | Información no detallada públicamente | Información no detallada públicamente | Gestión de obras y proveedores | Sí |
+| Acceso para residentes | Sí | Sí | Sí | No será necesario inicialmente |
+| Colillas de pago sin cuenta de residente | No se identificó públicamente | Distribución de cuentas de cobro | Estado de cuenta para residentes registrados | Sí | | Control por usuarios y roles | Sí | Sí | Sí | Sí |
 
-- Nombre
-- Empresa desarrolladora
-- Costo
-- Funcionalidades principales
-- Diferencias respecto a tu proyecto
 
----
+###  Ventaja competitiva de la solución propuesta
+
+ La principal ventaja competitiva será la integración de los procesos internos necesarios para que una empresa o administrador pueda gestionar varios edificios desde una sola plataforma. 
+La solución propuesta se diferenciará por: 
+- Permitir administrar múltiples edificios. 
+- Mantener separada la información de cada copropiedad. 
+- No exigir que los residentes creen una cuenta. 
+- Generar facturas y colillas de pago para los apartamentos. 
+- Relacionar los activos con sus mantenimientos, costos y proveedores. 
+- Controlar las pólizas, vencimientos y reclamaciones. 
+- Relacionar el presupuesto con los gastos, mantenimientos y proyectos. 
+- Comparar cotizaciones antes de contratar proveedores. 
+- Mantener trazabilidad de las operaciones realizadas. 
+- Concentrar la gestión administrativa en una interfaz sencilla. 
+
 
 # 3. User Story Mapping y Backlog del Producto
 
