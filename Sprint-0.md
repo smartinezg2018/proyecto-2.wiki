@@ -44,7 +44,7 @@ Adicionalmente, si el alcance y el tiempo de desarrollo lo permiten, se buscará
 <img width="200" height="250" alt="image" src="https://github.com/user-attachments/assets/cdc99017-7daf-469a-a6b8-144da4d33e24" />
 
 - Pablo José Benítez Trujillo 
-- pjbenitez@eafit.edu.co
+- pjbenitezt@eafit.edu.co
 - UI/UX y desarrollador
 
 ---
