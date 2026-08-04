@@ -52,7 +52,7 @@ El sistema será desarrollado bajo una arquitectura monolítica, en la que tanto
 
 ### Diagrama de Contexto
 
-> En esta sección se agregará el diagrama de contexto del sistema, mostrando la interacción entre los usuarios, la plataforma web, la base de datos y la cámara utilizada para asistir el montaje de los circuitos.
+<img width="738" height="387" alt="image" src="https://github.com/user-attachments/assets/7e00a659-e146-43c4-99b7-c07228ac9d66" />
 
 ## 1.4 Descripción del proceso de interacción
 
