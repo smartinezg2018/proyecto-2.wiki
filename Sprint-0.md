@@ -222,7 +222,7 @@ Para cada historia del Sprint 1 incluir:
 ---
 
 # 4. Diseño de la Arquitectura
-<img width="1015" height="1700" alt="DiagramaDeContenedores-dark" src="https://github.com/user-attachments/assets/d94887b8-71c2-4453-b4e0-abcff7455990" />
+<img width="1015" height="1200" alt="DiagramaDeContenedores-dark" src="https://github.com/user-attachments/assets/d94887b8-71c2-4453-b4e0-abcff7455990" />
 
 
 La separación de la arquitectura en capas y componentes de dominio independientes permite que el sistema responda con agilidad a las necesidades de la copropiedad sin comprometer su estabilidad. Al aislar las responsabilidades operativas e inmobiliarias de las operaciones financieras y contables, cualquier incorporación de nuevos módulos —como la gestión de asambleas, solicitudes de mantenimiento o comunicados a residentes— puede realizarse sin alterar la lógica existente. Esta alta cohesión y bajo acoplamiento facilita el mantenimiento continuo del código y permite escalar la plataforma según el crecimiento del condominio.
