@@ -410,14 +410,6 @@ Agregar un diagrama como:
 
 ## 4.4 Descripción de los componentes
 
-Para cada componente indicar:
-
-- Nombre
-- Función
-- Tecnología utilizada
-
-
-
 ### 1. Cliente y Navegador
 
 * **Nombre:** Dispositivo Local / Navegador Web (Chrome/Firefox)
