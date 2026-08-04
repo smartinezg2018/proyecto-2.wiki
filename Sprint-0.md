@@ -85,19 +85,57 @@ Ejemplo:
 
 # 2. Determinación de Necesidades
 
-## 2.1 Requisitos Funcionales
+### 2...1.1 Proceso de levantamiento de requisitos
 
-Documenta el proceso de levantamiento de requisitos.
+Para determinar las necesidades del producto se realizó una reunión de levantamiento de requisitos con con con la Product Owner y el equipo del proyecto.
+| Campo | Información |
+|---|---|
+| **Fecha** | Domingo 2 de agosto de 2026 |
+| **Participantes** | Product Owner y todos los integrantes del equipo |
+| **Rol de la Product Owner** | Administradora de edificios y copropiedades |
+| **Objetivo** | Identificar las necesidades administrativas y las funcionalidades principales del sistema |
+| **Técnica principal** | Entrevista grupal de levantamiento de requisitos |
+| **Técnicas complementarias** | Revisión colaborativa de los procesos y organización de las necesidades por módulos |
+| **Resultado** | Documento inicial de requisitos funcionales y no funcionales |
 
-Debe incluir:
+### 2.1.2 Técnica de levantamiento
 
-- Técnicas utilizadas (entrevistas, encuestas, observación, etc.)
-- Participantes
-- Fecha de realización
-- Evidencias
-- Lista de requisitos funcionales obtenidos
+La técnica principal utilizada fue una **entrevista grupal con la Product Owner**. Esta técnica permitió conocer directamente las necesidades de una persona con experiencia en la administración de edificios y copropiedades.
 
----
+Durante la reunión se identificaron los procesos que debía apoyar el software y se organizaron las necesidades encontradas de acuerdo con las principales áreas de la administración.
+
+### 2.1.3 Proceso realizado
+
+El equipo registró la información obtenida y posteriormente la consolidó en el documento denominado **“Requisitos Funcionales y No”**.
+
+El levantamiento de requisitos se desarrolló mediante las siguientes actividades: 
+1. Presentación del objetivo general del proyecto.
+2. Identificación de los principales problemas de la administración de edificios.
+3. Revisión de las actividades que realiza una administradora.
+4. Identificación de las funcionalidades necesarias para apoyar estas actividades.
+5. Organización de las funcionalidades por módulos.
+6. Definición inicial de requisitos funcionales y no funcionales.
+7. Elaboración del documento de requisitos.
+8. Revisión posterior para corregir la redacción, numeración y alcance de los requisitos.
+
+### 2.1.4 Resultados del levantamiento
+Como resultado de la reunión se determinó que el sistema deberá:
+- Permitir la administración de varios edificios.
+- Mantener separada la información de cada edificio o copropiedad.
+- Controlar el acceso mediante usuarios, roles y permisos.
+- Gestionar activos y su historial.
+- Programar y registrar mantenimientos.
+- Administrar pólizas, cotizaciones y reclamaciones.
+- Generar facturas, cuotas extraordinarias, cobros retroactivos y colillas de pago.
+- Registrar pagos y generar recibos de caja.
+- Controlar la cartera y calcular intereses de mora.
+- Elaborar y controlar el presupuesto de cada edificio.
+- Gestionar proyectos y comparar cotizaciones.
+- Mantener un registro de las operaciones realizadas por los usuarios.
+- Generar reportes para apoyar la toma de decisiones.
+
+### 2.1.5 Evidencias
+<img width="1600" height="766" alt="image" src="https://github.com/user-attachments/assets/b7e9b016-d48b-434f-8fda-225105e28bed" />
 
 ## 2.2 Análisis de la competencia
 
