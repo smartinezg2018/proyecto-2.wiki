@@ -8,9 +8,9 @@ La administración de un edificio implica la gestión de múltiples procesos que
 
 ## Solución Propuesta
 
-Se propone desarrollar una plataforma web orientada al aprendizaje de la electrónica, diseñada tanto para estudiantes como para personas interesadas en adquirir conocimientos de forma práctica. La plataforma ofrecerá guías paso a paso para la construcción de circuitos electrónicos, explicaciones sencillas de cada componente y recursos educativos organizados por niveles de dificultad.
+La solución consiste en implementar un sistema de gestión administrativa que centralice la información y automatice los principales procesos del edificio. La plataforma permitirá registrar, consultar y actualizar los activos, gestionar los mantenimientos y las pólizas de seguro, generar y controlar la facturación y los pagos, administrar el presupuesto anual y realizar el seguimiento de proyectos desde su planificación hasta su finalización. De esta manera, se mejora la organización de la información, se facilita la trazabilidad de las operaciones y se optimiza la eficiencia en la administración del edificio. 
 
-Como característica principal, la aplicación integrará el uso de la cámara del dispositivo para asistir al usuario durante el montaje del circuito. Mediante visión por computadora, el sistema podrá identificar los componentes y verificar su ubicación, proporcionando retroalimentación en tiempo real para reducir errores y facilitar el aprendizaje. De esta manera, el usuario contará con una experiencia más interactiva y guiada, disminuyendo la posibilidad de equivocaciones y fortaleciendo la comprensión de los conceptos de electrónica
+Adicionalmente, si el alcance y el tiempo de desarrollo lo permiten, se buscará implementar funcionalidades complementarias orientadas a la gestión del presupuesto (incluyendo gastos de personal y de la copropiedad), la facturación, la administración de cartera y el registro de ingresos de caja, con el fin de ofrecer una solución más completa para la gestión financiera del edificio.
 
 ---
 
