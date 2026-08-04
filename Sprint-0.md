@@ -15,12 +15,6 @@ Adicionalmente, si el alcance y el tiempo de desarrollo lo permiten, se buscará
 ---
 
 ## 1.2 Personas y roles del proyecto
-Lista los integrantes del equipo con:
-
-- Nombre
-- Correo institucional
-- Rol dentro del proyecto
-- Fotografía
 
 <img width="200" height="250" alt="WhatsApp Image 2026-07-29 at 12 45 44 PM" src="https://github.com/user-attachments/assets/9985d22c-9496-476b-af8c-cf82557e32ee" />
 
@@ -57,7 +51,7 @@ Lista los integrantes del equipo con:
 
 ## 1.3 Público objetivo y contexto
 
-Público Objetivo
+## Público Objetivo
 
 El producto está diseñado para administradores de propiedades o edificios residenciales que requieren una herramienta para gestionar de manera eficiente las operaciones administrativas y financieras de una copropiedad. Entre sus principales usuarios se encuentran los administradores encargados del control de activos, mantenimientos, seguros, facturación, cartera, presupuestos y proyectos. No obstante, para el desarrollo de este proyecto el alcance se centrará en un único tipo de usuario: el administrador del edificio, quien será el responsable de interactuar con el sistema y ejecutar todas las funcionalidades implementadas. Esta decisión permite enfocar el desarrollo en las necesidades del usuario principal, sin descartar la posibilidad de incorporar otros perfiles de usuario en futuras versiones del sistema.
 
@@ -81,8 +75,6 @@ El sistema será desarrollado bajo una arquitectura monolítica, en la que tanto
 
 ## 1.4 Descripción del proceso de interacción
 
-Explica cómo cada tipo de usuario interactúa con el sistema.
-
 El sistema está diseñado para ser utilizado por un único tipo de usuario: el **Administrador del edificio**. Este usuario es responsable de gestionar toda la información administrativa y operativa del edificio a través de los diferentes módulos que ofrece la aplicación.
 
 El proceso de interacción inicia cuando el administrador ingresa sus credenciales de acceso en la pantalla de inicio de sesión. Una vez autenticado, el sistema presenta el **Panel General**, donde se muestran indicadores relevantes como la cantidad de activos registrados, el número de pólizas activas, el estado de la cartera y el porcentaje de ejecución presupuestal. Además, se visualizan alertas relacionadas con pólizas próximas a vencer, mantenimientos pendientes o cartera en mora.
@@ -95,8 +87,6 @@ Durante la operación, el sistema almacena toda la información registrada, actu
 ---
 
 ## 1.5 Glosario de términos
-
-Incluye las definiciones de los conceptos importantes relacionados con el proyecto.
 
 ## Glosario
 
