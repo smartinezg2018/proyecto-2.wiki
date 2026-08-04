@@ -34,7 +34,7 @@ Lista los integrantes del equipo con:
 - smartinezg@eafit.edu.co
 - arquitecto,Desarrollador
 
-<img width="839" height="1000" alt="image" src="https://github.com/user-attachments/assets/f8116916-a93f-4fc6-8536-a39e1eadabe5" />
+<img width="200" height="250" alt="image" src="https://github.com/user-attachments/assets/f8116916-a93f-4fc6-8536-a39e1eadabe5" />
 
 -jeronimo gomez alzate
 -jgomeza18@eafit.edu.co
