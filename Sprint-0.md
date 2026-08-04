@@ -34,7 +34,7 @@ Lista los integrantes del equipo con:
 
 Público Objetivo
 
-El usuario principal de la herramienta es el administrador del edificio o la empresa gestora de copropiedades, quien requiere centralizar y automatizar sus tareas diarias para garantizar la valorización del inmueble y el bienestar de los habitantes. De manera indirecta, la plataforma impacta a la asamblea general de copropietarios, que se beneficia de la transparencia en la rendición de cuentas, así como a los residentes y contadores, quienes interactúan con el sistema a través del seguimiento de cobros, pagos y ejecución del gasto.
+El producto está diseñado para administradores de propiedades o edificios residenciales que requieren una herramienta para gestionar de manera eficiente las operaciones administrativas y financieras de una copropiedad. Entre sus principales usuarios se encuentran los administradores encargados del control de activos, mantenimientos, seguros, facturación, cartera, presupuestos y proyectos. No obstante, para el desarrollo de este proyecto el alcance se centrará en un único tipo de usuario: el administrador del edificio, quien será el responsable de interactuar con el sistema y ejecutar todas las funcionalidades implementadas. Esta decisión permite enfocar el desarrollo en las necesidades del usuario principal, sin descartar la posibilidad de incorporar otros perfiles de usuario en futuras versiones del sistema.
 
 ---
 
