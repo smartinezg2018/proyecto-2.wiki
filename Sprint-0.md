@@ -154,7 +154,7 @@ Como resultado de la reunión se determinó que el sistema deberá:
 - Generar reportes para apoyar la toma de decisiones.
 
 ### 2.1.5 Evidencias
-<img width="1600" height="766" alt="image" src="https://github.com/user-attachments/assets/b7e9b016-d48b-434f-8fda-225105e28bed" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/b7e9b016-d48b-434f-8fda-225105e28bed" />
 
 ## 2.2 Análisis de la competencia
 
