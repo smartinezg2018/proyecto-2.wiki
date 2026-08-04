@@ -390,7 +390,7 @@ El sistema deberá responder a las operaciones de consulta, registro y actualiza
 
 ### Cantidad de usuarios
 
-La aplicación está diseñada para soportar 1 administrador principalmente ya que solo una persona es la administradora de varios edificios, entonces solo va a tener el ingreso ese administrador.
+La aplicación está diseñada para soportar **1 administrador** principalmente ya que solo una persona es la administradora de varios edificios, entonces solo va a tener el ingreso ese administrador.
 
 ### Peticiones por segundo
 
