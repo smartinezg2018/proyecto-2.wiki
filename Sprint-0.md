@@ -28,7 +28,7 @@ Lista los integrantes del equipo con:
 - Acorream2@eafit.edu.co
 - Scrum master y Desarrollador
 
-<img width="800" height="800" alt="1722697785116" src="https://github.com/user-attachments/assets/e3a6f252-3cf6-4c91-9e64-df12d09cc9d0" />
+<img width="200" height="250" alt="1722697785116" src="https://github.com/user-attachments/assets/e3a6f252-3cf6-4c91-9e64-df12d09cc9d0" />
 
 - Simón Martínez Gómez
 - smartinezg@eafit.edu.co
