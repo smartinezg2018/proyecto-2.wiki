@@ -458,13 +458,13 @@ Agregar:
 https://www.figma.com/make/f7Qxa2M3mtGJ9NjYhm5J3P/Frontend-Development?t=DPBUSn8jnUS2qCUJ-1
 
 - Capturas de las principales pantallas
-<img width="2088" height="1000" alt="image" src="https://github.com/user-attachments/assets/936de28a-1f80-4394-89c0-9e86cc4f2828" />
-<img width="2091" height="1210" alt="image" src="https://github.com/user-attachments/assets/888331d3-e480-4e69-a82c-b9e4b3242df3" />
-<img width="2083" height="1273" alt="image" src="https://github.com/user-attachments/assets/6d710814-5a79-43e8-b189-3391cb523dde" />
-<img width="2077" height="1270" alt="image" src="https://github.com/user-attachments/assets/31fa7aff-bb6b-4817-966e-0dc508af3ec3" />
-<img width="2087" height="1257" alt="image" src="https://github.com/user-attachments/assets/1d0bb0ac-c4a3-49dd-8b60-9c59f3082bd8" />
-<img width="2092" height="1277" alt="image" src="https://github.com/user-attachments/assets/83fa940e-8637-486b-b952-ea9df05eefe8" />
-<img width="2091" height="1276" alt="image" src="https://github.com/user-attachments/assets/4f18a862-2214-4247-ae34-57eefe621b54" />
+<img width="2088" height="800" alt="image" src="https://github.com/user-attachments/assets/936de28a-1f80-4394-89c0-9e86cc4f2828" />
+<img width="2091" height="800" alt="image" src="https://github.com/user-attachments/assets/888331d3-e480-4e69-a82c-b9e4b3242df3" />
+<img width="2083" height="800" alt="image" src="https://github.com/user-attachments/assets/6d710814-5a79-43e8-b189-3391cb523dde" />
+<img width="2077" height="800" alt="image" src="https://github.com/user-attachments/assets/31fa7aff-bb6b-4817-966e-0dc508af3ec3" />
+<img width="2087" height="800" alt="image" src="https://github.com/user-attachments/assets/1d0bb0ac-c4a3-49dd-8b60-9c59f3082bd8" />
+<img width="2092" height="800" alt="image" src="https://github.com/user-attachments/assets/83fa940e-8637-486b-b952-ea9df05eefe8" />
+<img width="2091" height="800" alt="image" src="https://github.com/user-attachments/assets/4f18a862-2214-4247-ae34-57eefe621b54" />
 
 ---
 
