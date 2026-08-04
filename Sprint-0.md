@@ -40,15 +40,15 @@ El producto está diseñado para administradores de propiedades o edificios resi
 
 ## Contexto
 
-La plataforma será una aplicación web que correrá de manera local.
-El software nace para resolver la problemática habitual de gestionar un inmueble mediante herramientas fragmentadas o procesos manuales.
+El sistema será desarrollado bajo una arquitectura monolítica, en la que tanto la lógica de negocio como el acceso a datos estarán integrados en una única aplicación. Para la interfaz de usuario se utilizará React, permitiendo una experiencia web dinámica e interactiva para el administrador del edificio. El backend será implementado con Node.js, encargado de procesar las solicitudes, aplicar las reglas de negocio y gestionar la comunicación con la base de datos. Para el almacenamiento de la información se empleará MongoDB, una base de datos NoSQL que permitirá gestionar de forma flexible los datos relacionados con activos, mantenimientos, seguros, facturación, presupuestos y demás módulos del sistema. En cuanto al hardware, la aplicación se ejecutará sobre un servidor capaz de alojar el backend y la base de datos, mientras que el usuario accederá al sistema mediante un computador con un navegador web y conexión a Internet, sin requerir dispositivos o infraestructura especializada.
 
 ### Software relacionado
 
-- falta
+- Node.js, MongoDB y React
+
 ### Hardware relacionado
 
--falta
+- Portátil o Pc de torre (la página corerá en local, sin necesidad de desplegar a internet)
 
 ### Diagrama de Contexto
 
