@@ -463,9 +463,9 @@ Agregar un diagrama como:
 
 ### 4. Base de Datos (Capa de Persistencia)
 
-* **Nombre:** MongoDB Community Server
-* **Función:** Sistema de almacenamiento persistente encargado de guardar y recuperar los datos del sistema organizados en colecciones y documentos (*Collections, Documents*). Atiende las peticiones de lectura y escritura (*CRUD Operations*) enviadas por el Backend.
-* **Tecnología utilizada:** MongoDB (Base de datos NoSQL, ejecutada en `localhost:27017`).
+* **Nombre:** MySQL Server
+* **Función:** Sistema de almacenamiento persistente encargado de guardar y recuperar los datos del sistema organizados en tablas y relaciones (*Tables, Rows*). Atiende las peticiones de lectura y escritura (*CRUD Operations* y consultas SQL) enviadas por el Backend, garantizando la integridad transaccional (propiedades ACID).
+* **Tecnología utilizada:** MySQL (Base de datos Relacional, ejecutada en `localhost:3306`).
 ---
 
 ## 4.5 Diagrama de componentes
