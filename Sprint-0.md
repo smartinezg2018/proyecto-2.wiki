@@ -104,13 +104,13 @@ Incluye las definiciones de los conceptos importantes relacionados con el proyec
 
 | Término | Definición |
 |----------|------------|
-| **Facturación** | Proceso mediante el cual el sistema genera los cobros correspondientes a las cuotas de administración, cuotas extraordinarias u otros conceptos aprobados para cada apartamento del edificio. |
-| **Cartera** | Conjunto de obligaciones económicas pendientes de pago por parte de los propietarios o residentes. Permite conocer el estado de los pagos y las deudas existentes. |
-| **Presupuesto** | Plan financiero que estima los ingresos y gastos del edificio para un período determinado, con el fin de administrar adecuadamente los recursos disponibles. |
-| **Ejecución presupuestal** | Proceso de seguimiento y control que compara los gastos e ingresos reales del edificio con los valores establecidos en el presupuesto aprobado. |
-| **Sistema CCTV** | Sistema de Circuito Cerrado de Televisión utilizado para la vigilancia y monitoreo de las diferentes áreas del edificio mediante cámaras de seguridad. |
-| **Motobomba** | Equipo electromecánico encargado de impulsar el agua dentro de la red hidráulica del edificio, garantizando el suministro de agua hacia los diferentes pisos o zonas comunes. |
-| **Activo** | Bien físico perteneciente al edificio que requiere control y administración, como ascensores, extintores, motobombas, cámaras de seguridad, plantas eléctricas y otros equipos utilizados para la operación del edificio. |
+| **Facturación** | Proceso de generación de cobros por cuotas de administración y otros conceptos del edificio. |
+| **Cartera** | Registro de las obligaciones de pago pendientes de los propietarios o residentes. |
+| **Presupuesto** | Plan financiero que estima los ingresos y gastos del edificio para un período determinado. |
+| **Ejecución presupuestal** | Seguimiento de los gastos e ingresos reales frente al presupuesto aprobado. |
+| **Sistema CCTV** | Sistema de cámaras de seguridad utilizado para la vigilancia de las instalaciones del edificio. |
+| **Motobomba** | Equipo encargado de impulsar el agua dentro de la red hidráulica del edificio. |
+| **Activo** | Bien físico del edificio que requiere control y mantenimiento, como ascensores, extintores o cámaras de seguridad. |
 
 ---
 
