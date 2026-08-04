@@ -48,6 +48,11 @@ Lista los integrantes del equipo con:
 - Desarrollador
 ---
 
+<img width="267" height="274" alt="image" src="https://github.com/user-attachments/assets/cdc99017-7daf-469a-a6b8-144da4d33e24" />
+
+- Pablo José Benítez Trujillo 
+- pjbenitez@eafit.edu.co
+- UI/UX y desarrollador
 
 ## 1.3 Público objetivo y contexto
 
