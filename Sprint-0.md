@@ -471,7 +471,8 @@ Agregar un diagrama como:
 ## 4.5 Diagrama de componentes
 
 Agregar un diagrama que muestre la arquitectura completa del sistema.
-<img width="1550" height="2000" alt="asdDiagramaDeComponentesBackend-dark" src="https://github.com/user-attachments/assets/fa6dceb3-41bc-4f47-902c-fe3493efe06c" />
+<img width="1550" height="3951" alt="DiagramaDeComponentesBackend-dark" src="https://github.com/user-attachments/assets/5a487e95-3ad7-46c1-9803-b0f6bd0c96ed" />
+
 
 Además justificar por qué esa arquitectura cumple los requisitos del proyecto.
 
