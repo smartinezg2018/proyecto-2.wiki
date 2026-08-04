@@ -47,7 +47,7 @@ Lista los integrantes del equipo con:
 - sgranadosl@eafit.edu.co
 - Desarrollador
 
-<img width="267" height="274" alt="image" src="https://github.com/user-attachments/assets/cdc99017-7daf-469a-a6b8-144da4d33e24" />
+<img width="200" height="250" alt="image" src="https://github.com/user-attachments/assets/cdc99017-7daf-469a-a6b8-144da4d33e24" />
 
 - Pablo José Benítez Trujillo 
 - pjbenitez@eafit.edu.co
