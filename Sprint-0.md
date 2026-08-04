@@ -63,7 +63,7 @@ El sistema será desarrollado bajo una arquitectura monolítica, en la que tanto
 
 ### Software relacionado
 
-- Node.js, MongoDB y React
+- Node.js, MySQLy React
 
 ### Hardware relacionado
 
