@@ -39,7 +39,15 @@ Lista los integrantes del equipo con:
 - jeronimo gomez alzate
 - jgomeza18@eafit.edu.co
 - QA,Analista de Requisitos Y Desarrollador
+
+<img width="200" height="250" alt="WhatsApp Image 2026-08-04 at 3 48 01 PM" src="https://github.com/user-attachments/assets/c023af34-cd30-457b-85d1-3c3cfce7221c" />
+
+
+- Samuel Granados López
+- sgranadosl@eafit.edu.co
+- Desarrollador
 ---
+
 
 ## 1.3 Público objetivo y contexto
 
