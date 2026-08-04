@@ -3,9 +3,8 @@
 # 1. Generalidades del Proyecto
 
 ## 1.1 Descripción del problema
-Aprender electrónica puede ser un proceso complejo para estudiantes y personas que están comenzando en esta área. Muchos proyectos requieren seguir diagramas y tutoriales que, aunque explican los pasos, no ofrecen una guía visual en tiempo real durante el montaje de los componentes. Esto puede generar errores en las conexiones, dificultades para identificar correctamente los elementos y frustración al no obtener los resultados esperados.
 
-Actualmente existen plataformas con contenido educativo sobre electrónica, pero la mayoría se limitan a ofrecer documentación, videos o simulaciones, dejando al usuario sin una herramienta que lo acompañe mientras realiza el ensamblaje físico de un circuito.
+La administración de un edificio implica la gestión de múltiples procesos que requieren un control constante, como el inventario de activos, el mantenimiento de equipos, la administración de pólizas de seguro, la facturación de cuotas, el seguimiento de la cartera, la planificación presupuestal y la ejecución de proyectos. Cuando estos procesos se realizan de manera manual o mediante herramientas independientes, es frecuente que la información se encuentre dispersa, dificultando su actualización, consulta y seguimiento, lo que puede generar inconsistencias, retrasos en las operaciones y una menor capacidad para tomar decisiones oportunas.
 
 ## Solución Propuesta
 
