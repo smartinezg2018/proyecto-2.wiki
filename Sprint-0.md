@@ -195,7 +195,7 @@ Agregar:
 
 - Imagen del Story Mapping
 - Enlace a Miro, Canva o herramienta utilizada
-
+https://miro.com/app/board/uXjVH1BcTVw=/?share_link_id=445427079282
 ---
 
 ## 3.2 Product Backlog
