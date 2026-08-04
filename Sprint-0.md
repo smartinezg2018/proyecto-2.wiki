@@ -225,7 +225,9 @@ Para cada historia del Sprint 1 incluir:
 <img width="462" height="1237" alt="image" src="https://github.com/user-attachments/assets/69ed43e1-93f1-45b2-9334-7b2f38b215f2" />
 
 - Explicar la arquitectura elegida.
+
 - Justificar el diseño.
+
 La separación de la arquitectura en capas y componentes de dominio independientes permite que el sistema responda con agilidad a las necesidades de la copropiedad sin comprometer su estabilidad. Al aislar las responsabilidades operativas e inmobiliarias de las operaciones financieras y contables, cualquier incorporación de nuevos módulos —como la gestión de asambleas, solicitudes de mantenimiento o comunicados a residentes— puede realizarse sin alterar la lógica existente. Esta alta cohesión y bajo acoplamiento facilita el mantenimiento continuo del código y permite escalar la plataforma según el crecimiento del condominio.
 
 La inclusión de un middleware de autenticación y validación centralizado actúa como una barrera de control que protege cada petición antes de invocar la lógica de negocio. Este esquema intercepta las solicitudes para verificar la identidad del usuario, garantizar que las credenciales se manejen bajo algoritmos de cifrado seguros y restringir el acceso a las funcionalidades según el rol o perfil asignado. Al concentrar el flujo de entrada en este componente, se simplifica el registro automático de auditoría para rastrear las operaciones de creación, modificación o eliminación realizadas en el sistema.
@@ -233,6 +235,7 @@ La inclusión de un middleware de autenticación y validación centralizado act�
 El uso de una base de datos NoSQL orientada a documentos proporciona la flexibilidad necesaria para modelar la diversidad de datos del dominio inmobiliario. Conceptos como fichas técnicas de activos, programas de mantenimiento, cotizaciones comparativas y pólizas de seguro poseen estructuras heterogéneas que se benefician de un esquema dinámico, evitando consultas complejas sobre múltiples tablas. En la gestión financiera, esta misma ductilidad permite procesar con elegancia la facturación de expensas, cálculos de intereses moratorios únicamente sobre capital vencido, cobros diferidos de retroactivos o cuotas extraordinarias, así como la comparación entre presupuestos aprobados y ejecuciones reales.
 
 Finalmente, la combinación de una interfaz gráfica desarrollada como aplicación de página única (SPA) y un entorno backend asíncrono garantiza una experiencia de usuario ágil y altamente reactiva desde los navegadores web modernos. El procesamiento no bloqueante del servidor gestiona múltiples solicitudes concurrentes con tiempos de respuesta reducidos, mientras que la separación de la capa de presentación asegura que la navegación sea intuitiva y consistente para los administradores del sistema.
+
 ## 4.1 Alcance
 El enfoque para definir el **Producto Mínimo Viable (MVP)** de una aplicación local de gestión de edificios consiste en priorizar las operaciones críticas relacionadas con el flujo de caja diario y el mantenimiento esencial. Las funcionalidades analíticas, comparativas o de automatización avanzada se dejan para versiones posteriores.
 
