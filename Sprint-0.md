@@ -419,7 +419,7 @@ La interfaz de usuario está diseñada para que el administrador pueda acceder f
 
 ### Rendimiento
 
-El uso de React como aplicación de página única (SPA), Node.js con procesamiento asíncrono y MongoDB como base de datos NoSQL permite reducir los tiempos de carga y optimizar las operaciones de lectura y escritura. Esta combinación tecnológica garantiza un desempeño adecuado para las operaciones habituales de gestión de edificios y proporciona una base sólida para futuras ampliaciones del sistema.
+El uso de React como aplicación de página única (SPA), Node.js con procesamiento asíncrono y MySQL como base de datos relacional permite reducir los tiempos de carga y optimizar la ejecución de consultas mediante un esquema estructurado e indexado. Esta combinación tecnológica garantiza un desempeño adecuado para las operaciones habituales de gestión de edificios, asegurando la integridad de las transacciones financieras, y proporciona una base sólida para futuras ampliaciones del sistema.
 
 ---
 
