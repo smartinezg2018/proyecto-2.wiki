@@ -541,6 +541,7 @@ La presentación debe incluir:
 ---
 
 ## Arquitectura
+<img width="462" height="1237" alt="image" src="https://github.com/user-attachments/assets/69ed43e1-93f1-45b2-9334-7b2f38b215f2" />
 
 - Explicar la arquitectura elegida.
 - Justificar el diseño.
