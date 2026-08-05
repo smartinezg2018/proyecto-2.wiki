@@ -196,6 +196,8 @@ La solución propuesta se diferenciará por:
 
 - Enlace a Miro, Canva o herramienta utilizada
 https://miro.com/app/board/uXjVH1BcTVw=/?share_link_id=445427079282
+
+- Fuente de historias de usuario: https://github.com/smartinezg2018/proyecto-2/blob/main/Historias%20de%20usuario.md
 ---
 
 ## 3.2 Product Backlog
@@ -314,6 +316,8 @@ Se incluyen funcionalidades como:
 ## Módulo 4. Facturación y Recaudo (Núcleo Crítico del MVP)
 
 ### Incluido en el MVP
+
+Fuente de las HU: https://github.com/smartinezg2018/proyecto-2/blob/main/Historias%20de%20usuario.md
 
 - Generación de facturas de administración por apartamento.
   - HU-015.
