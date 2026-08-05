@@ -200,19 +200,13 @@ https://miro.com/app/board/uXjVH1BcTVw=/?share_link_id=445427079282
 
 ## 3.2 Product Backlog
 
-https://github.com/users/smartinezg2018/projects/5/views/3
+https://github.com/smartinezg2018/proyecto-2/blob/main/Backlog_provisional.md
 
 ---
 
 ## 3.3 Sprint 1 Planning
 
-Para cada historia del Sprint 1 incluir:
-
-- Descripción
-- Lista de tareas
-- Criterios de aceptación
-- Estimación de esfuerzo
-- Responsable
+https://github.com/users/smartinezg2018/projects/5/views/3
 
 ---
 
