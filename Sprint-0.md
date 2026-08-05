@@ -500,8 +500,6 @@ https://www.figma.com/make/f7Qxa2M3mtGJ9NjYhm5J3P/Frontend-Development?t=DPBUSn8
 
 ## 5.2 Prueba del prototipo
 
-# Validación del Diseño
-
 ## Casos de prueba realizados
 
 | N.º | Caso de prueba | Resultado |
