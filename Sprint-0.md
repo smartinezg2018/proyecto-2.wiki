@@ -192,7 +192,7 @@ La solución propuesta se diferenciará por:
 ## 3.1 Story Mapping
 
 - Imagen del Story Mapping
-<img width="1786" height="1142" alt="image" src="https://github.com/user-attachments/assets/aae4d64c-f9da-431d-a353-dc2b64a396aa" />
+<img width="1786" height="800" alt="image" src="https://github.com/user-attachments/assets/aae4d64c-f9da-431d-a353-dc2b64a396aa" />
 
 - Enlace a Miro, Canva o herramienta utilizada
 https://miro.com/app/board/uXjVH1BcTVw=/?share_link_id=445427079282
