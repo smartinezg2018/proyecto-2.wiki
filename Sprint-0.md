@@ -200,12 +200,7 @@ https://miro.com/app/board/uXjVH1BcTVw=/?share_link_id=445427079282
 
 ## 3.2 Product Backlog
 
-Agregar el enlace al Backlog del proyecto.
-
-Debe contener al menos:
-
-- 20 historias de usuario
-- Agrupadas por épicas
+https://github.com/users/smartinezg2018/projects/5/views/3
 
 ---
 
