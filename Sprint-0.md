@@ -231,7 +231,6 @@ El enfoque para definir el Producto Mínimo Viable (MVP) de una aplicación loca
 
 ### Incluido en el MVP
 
-Fuente de las HU: https://github.com/smartinezg2018/proyecto-2/blob/main/Historias%20de%20usuario.md
 
 Operaciones básicas necesarias para garantizar:
 
@@ -256,6 +255,8 @@ Se incluyen funcionalidades como:
 ---
 
 # 2. Alcance Detallado del MVP
+
+Fuente de las HU: https://github.com/smartinezg2018/proyecto-2/blob/main/Historias%20de%20usuario.md
 
 ## Módulo 1. Inventario de Activos
 
