@@ -500,12 +500,51 @@ https://www.figma.com/make/f7Qxa2M3mtGJ9NjYhm5J3P/Frontend-Development?t=DPBUSn8
 
 ## 5.2 Prueba del prototipo
 
-Documentar:
+# Validación del Diseño
 
-- Casos de prueba realizados
-- Comentarios del usuario
-- Cambios sugeridos
-- Aprobación del diseño
+## Casos de prueba realizados
+
+| N.º | Caso de prueba | Resultado |
+|:---:|----------------|-----------|
+| 1 | Flecha para el despliegue de edificios. | No funciona correctamente. |
+| 2 | Botón de búsqueda. | No realiza ninguna acción. |
+| 3 | Navegación desde el Panel de Control. | Los indicadores no redirigen a ningún submenú. |
+| 4 | Consulta de presupuestos. | No existe un filtro para seleccionar un mes o un rango de meses. |
+| 5 | Visualización del presupuesto. | Solo se muestra una gráfica; se requiere comparar presupuesto y ejecución real, mostrando los valores en miles. |
+| 6 | Consulta de facturación. | Solo se visualiza el valor recaudado; no se muestra el valor facturado durante el mes. |
+
+---
+
+## Comentarios del usuario
+
+| N.º | Comentario |
+|:---:|------------|
+| 1 | El sistema debe desplegar la lista de edificios registrados. Si únicamente existe un edificio, este deberá mostrarse automáticamente. |
+| 2 | El botón de búsqueda debe encontrarse habilitado y operativo. |
+| 3 | Los indicadores del Panel de Control deben permitir acceder al detalle de la información mediante un submenú. |
+
+---
+
+## Cambios sugeridos
+
+| N.º | Cambio |
+|:---:|--------|
+| 1 | Mostrar automáticamente la lista de edificios registrados, incluso cuando exista un único edificio. |
+| 2 | Habilitar el botón de búsqueda. |
+| 3 | Implementar la navegación desde el Panel de Control hacia los submenús correspondientes. |
+| 4 | Incorporar un filtro para consultar el presupuesto por mes o por rango de meses. |
+| 5 | Mostrar dos barras comparativas: una para el presupuesto aprobado y otra para la ejecución real, presentando los valores en miles. |
+| 6 | Permitir consultar el valor facturado, el valor recaudado y el saldo vencido correspondiente al período seleccionado. |
+
+---
+
+## Aprobación del diseño
+
+| N.º | Estado |
+|:---:|--------|
+| 1 | Se aprueba la propuesta, pero es necesario habilitar el despliegue de edificios. |
+| 2 | Se aprueba la propuesta, pero es necesario habilitar el botón de búsqueda. |
+| 3 | Se aprueba la propuesta, pero es necesario implementar la navegación hacia los submenús desde el Panel de Control. |
 
 ---
 
