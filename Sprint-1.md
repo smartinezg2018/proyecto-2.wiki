@@ -27,3 +27,15 @@
 ### Descripción del Producto o Servicio 
 
 ### Propuesta de Valor 
+
+***
+
+# Registro de Pruebas Funcionales
+
+
+***
+
+# Calidad de Software
+
+
+***
