@@ -57,7 +57,6 @@ Se adopta **Trunk-Based Development (TBD)** como la estrategia de control de ver
 
 Los estándares adoptados se basan en la **Airbnb JavaScript Style Guide**, ampliamente reconocida y validada por la comunidad de desarrollo en JavaScript y Node.js.
 
-Aquí tienes la tabla formateada correctamente en Markdown:
 
 <table>
 <thead>
