@@ -1,32 +1,86 @@
 [Devolverse al Sprint Backlog](Sprint-Backlog)
 
 ***
+# Caso de Negocio
 
-# Caso de Negocio 
+## Descripción del Negocio
 
-### Descripción del Negocio 
+El negocio consiste en el desarrollo de una plataforma web para la gestión administrativa y financiera de edificios residenciales y copropiedades. El sistema busca centralizar en una única aplicación los principales procesos que actualmente pueden ser gestionados mediante herramientas independientes, registros manuales o diferentes fuentes de información.
 
-### Misión y Visión 
+La plataforma permitirá al administrador del edificio gestionar información relacionada con el inventario de activos, mantenimientos, pólizas de seguro, facturación, cartera, presupuesto y proyectos. Mediante la centralización de estos procesos, se busca reducir la dispersión de información, facilitar su consulta y actualización, mejorar la trazabilidad de las operaciones y proporcionar información que facilite la toma de decisiones administrativas.
 
+El modelo inicial contempla un único tipo de usuario: el administrador del edificio. Este usuario tendrá acceso a los diferentes módulos del sistema y será responsable de registrar, consultar y actualizar la información de la copropiedad.
 
-***
+## Misión y Visión
 
-## Análisis del Mercado 
+### Misión
 
-### Investigación del Mercado
+Proporcionar una herramienta tecnológica centralizada que facilite la gestión administrativa y financiera de edificios residenciales, permitiendo a los administradores organizar, consultar y controlar de manera eficiente la información relacionada con los activos, mantenimientos, seguros, facturación, presupuestos y proyectos.
 
-### Segmentación del Mercado 
+### Visión
 
-### Clientes Objetivos 
+Convertirse en una solución integral de gestión para administradores de edificios y copropiedades, evolucionando progresivamente hacia una plataforma que permita automatizar una mayor cantidad de procesos administrativos y financieros, incorporar nuevos perfiles de usuario y ofrecer información útil para la toma de decisiones.
 
+---
 
-***
+# Análisis del Mercado
 
-## Producto o Servicio 
+## Investigación del Mercado
 
-### Descripción del Producto o Servicio 
+El mercado objetivo está relacionado con la administración de edificios residenciales y copropiedades, un contexto en el que los administradores deben gestionar simultáneamente diferentes procesos operativos, administrativos y financieros.
 
-### Propuesta de Valor 
+La gestión de estos procesos puede realizarse mediante herramientas independientes, hojas de cálculo, documentos y sistemas especializados para determinadas actividades. Esta fragmentación puede generar dificultades para mantener la información actualizada, realizar consultas, hacer seguimiento a actividades pendientes y obtener una visión general del estado administrativo y financiero de la copropiedad.
+
+A partir de esta necesidad se identifica una oportunidad para una plataforma que centralice diferentes procesos dentro de un mismo sistema. Una solución de este tipo puede facilitar el acceso a la información y reducir la dependencia de múltiples herramientas para realizar actividades relacionadas entre sí.
+
+El producto propuesto se plantea inicialmente como una solución enfocada en el administrador del edificio, priorizando las funcionalidades necesarias para la gestión de activos, mantenimientos, seguros, facturación, presupuesto y proyectos. En versiones posteriores, el sistema podría ampliar su alcance mediante nuevos perfiles de usuario y funcionalidades financieras o administrativas adicionales.
+
+## Segmentación del Mercado
+
+El mercado puede segmentarse principalmente de acuerdo con el tipo de organización que administra la propiedad y con el nivel de complejidad de sus procesos administrativos.
+
+El segmento principal está compuesto por **edificios residenciales y copropiedades** que requieren administrar activos, mantenimientos, pólizas, presupuestos y procesos financieros de manera organizada. Dentro de este segmento se encuentran edificios que pueden ser administrados directamente por un administrador o por empresas encargadas de la administración de propiedades.
+
+También puede considerarse el tamaño y nivel de complejidad de la copropiedad como criterio de segmentación. Los edificios con una mayor cantidad de activos, mantenimientos, contratos, pólizas y operaciones financieras presentan una mayor necesidad de centralizar y controlar su información.
+
+Inicialmente, el producto se enfocará en copropiedades que requieran una herramienta web centralizada para mejorar la organización y trazabilidad de sus procesos administrativos, dejando para futuras etapas segmentos con necesidades más especializadas o requerimientos de múltiples perfiles de usuario.
+
+## Clientes Objetivos
+
+El cliente objetivo principal es el **administrador de un edificio residencial o copropiedad**, quien necesita gestionar diferentes procesos administrativos y financieros desde una única plataforma.
+
+El usuario objetivo busca principalmente mantener organizada la información del edificio, realizar seguimiento a las actividades pendientes, consultar rápidamente el estado de los procesos y disponer de información consolidada para apoyar la toma de decisiones.
+
+Como mercado potencial secundario se encuentran las **empresas de administración de propiedades**, que podrían utilizar una evolución del sistema para gestionar múltiples edificios desde una misma plataforma. Sin embargo, este escenario se considera una posibilidad de expansión futura, ya que el alcance inicial del proyecto contempla la gestión de un edificio mediante un único tipo de usuario.
+
+---
+
+# Producto o Servicio
+
+## Descripción del Producto o Servicio
+
+El producto es una **plataforma web de gestión administrativa para edificios y copropiedades**, desarrollada bajo una arquitectura monolítica y compuesta por una interfaz web, un backend y una base de datos relacional.
+
+La interfaz será desarrollada con React, proporcionando al administrador una experiencia web dinámica para interactuar con los diferentes módulos. El backend será implementado con Node.js y será responsable de procesar las solicitudes, ejecutar las reglas de negocio y comunicarse con la base de datos MySQL.
+
+La plataforma contará con un Panel General desde el cual el administrador podrá consultar indicadores relevantes sobre el estado de la copropiedad. Entre estos indicadores se encuentran la cantidad de activos registrados, pólizas activas, estado de la cartera y porcentaje de ejecución presupuestal. También se podrán presentar alertas relacionadas con pólizas próximas a vencer, mantenimientos pendientes y cartera en mora.
+
+El sistema estará organizado en diferentes módulos, entre ellos **Inventario, Mantenimientos, Seguros/Pólizas, Facturación, Presupuesto y Proyectos**. Cada módulo permitirá gestionar la información correspondiente de acuerdo con las funcionalidades definidas para el alcance del proyecto.
+
+En términos generales, el producto busca funcionar como un punto central de información para la administración del edificio, permitiendo registrar, consultar y actualizar los datos necesarios para realizar el seguimiento de sus principales procesos.
+
+## Propuesta de Valor
+
+La propuesta de valor del sistema consiste en **centralizar la gestión administrativa y financiera de una copropiedad en una única plataforma**, reduciendo la dispersión de información y facilitando el seguimiento de los diferentes procesos del edificio.
+
+A diferencia de una gestión basada en múltiples herramientas independientes, el sistema permitirá relacionar y consultar información de diferentes áreas desde un mismo entorno. El administrador podrá acceder a los datos de activos, mantenimientos, pólizas, facturación, presupuesto y proyectos sin necesidad de gestionar cada proceso en sistemas separados.
+
+Otro elemento de valor es la **trazabilidad de la información**. Las operaciones realizadas sobre los diferentes módulos quedarán registradas dentro del sistema, facilitando el seguimiento de los procesos y la actualización de la información.
+
+El **Panel General** también aporta valor al proporcionar una visión consolidada del estado de la copropiedad mediante indicadores y alertas. Esto permite que el administrador identifique situaciones que requieren atención, como mantenimientos pendientes, pólizas próximas a vencer o problemas relacionados con la cartera.
+
+En conjunto, la solución busca mejorar la **organización, disponibilidad y control de la información**, reducir la dependencia de procesos manuales y facilitar la toma de decisiones administrativas mediante información centralizada y actualizada.
+
 
 ***
 
