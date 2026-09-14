@@ -86,8 +86,66 @@ En conjunto, la solución busca mejorar la **organización, disponibilidad y con
 
 # Registro de Pruebas Funcionales
 
+# Registro de Pruebas Funcionales
 
-***
+Se diseñaron **36 casos de prueba manuales** para las 16 historias terminadas del Sprint 1. Los casos usan el formato **Dado–Cuando–Entonces** y están relacionados con el [backlog de GitHub](https://github.com/users/smartinezg2018/projects/5/views/1).
+
+## 1. Casos de Pruebas
+
+| Historia                                                                                   | Casos funcionales                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [HU-001](https://github.com/smartinezg2018/proyecto-2/issues/4) Registrar edificio         | **CP-001-01:** Dado un NIT nuevo, cuando se completan los datos y se guarda, entonces el edificio queda registrado.<br>**CP-001-02:** Dado el formulario, cuando falta un campo obligatorio, entonces no se registra.<br>**CP-001-03:** Dado un NIT existente, cuando se intenta registrarlo otra vez, entonces se rechaza el duplicado.                                                                                                           |
+| [HU-002](https://github.com/smartinezg2018/proyecto-2/issues/5) Consultar edificios        | **CP-002-01:** Dado un usuario con edificios asignados, cuando consulta el listado, entonces solo ve esos edificios.<br>**CP-002-02:** Dado un edificio visible, cuando abre su detalle, entonces observa la información correcta.                                                                                                                                                                                                                 |
+| [HU-003](https://github.com/smartinezg2018/proyecto-2/issues/6) Actualizar edificio        | **CP-003-01:** Dado un edificio existente, cuando modifica datos permitidos, entonces los cambios y su auditoría quedan registrados.<br>**CP-003-02:** Dado un edificio existente, cuando intenta guardar datos obligatorios vacíos, entonces se rechaza el cambio.                                                                                                                                                                                |
+| [HU-004](https://github.com/smartinezg2018/proyecto-2/issues/7) Crear perfiles             | **CP-004-01:** Dado un nombre nuevo y permisos, cuando guarda el perfil, entonces se conserva con los permisos seleccionados.<br>**CP-004-02:** Dado el formulario, cuando guarda sin nombre, entonces no se crea el perfil.                                                                                                                                                                                                                       |
+| [HU-005](https://github.com/smartinezg2018/proyecto-2/issues/8) Registrar usuarios         | **CP-005-01:** Dado un usuario nuevo, cuando completa sus datos, entonces queda registrado.<br>**CP-005-02:** Dado un correo existente, cuando intenta reutilizarlo, entonces se rechaza el duplicado.<br>**CP-005-03:** Dado el formulario, cuando falta identificación, nombre o correo, entonces no se registra.                                                                                                                                |
+| [HU-006](https://github.com/smartinezg2018/proyecto-2/issues/9) Asignar roles y permisos   | **CP-006-01:** Dado un usuario y varios perfiles, cuando los asigna, entonces las relaciones quedan guardadas.<br>**CP-006-02:** Dado un usuario sin permiso, cuando intenta una operación restringida, entonces la pantalla la oculta y la API responde 403.                                                                                                                                                                                      |
+| [HU-007](https://github.com/smartinezg2018/proyecto-2/issues/10) Asignar edificios         | **CP-007-01:** Dado un usuario, cuando se le asignan edificios, entonces puede consultarlos.<br>**CP-007-02:** Dado un edificio no asignado, cuando intenta consultarlo o modificarlo, entonces se deniega el acceso.                                                                                                                                                                                                                              |
+| [HU-008](https://github.com/smartinezg2018/proyecto-2/issues/11) Iniciar sesión            | **CP-008-01:** Dado un usuario activo, cuando ingresa credenciales correctas, entonces inicia sesión.<br>**CP-008-02:** Dadas credenciales incorrectas, cuando intenta ingresar, entonces se rechaza el acceso.<br>**CP-008-03:** Dado un usuario inactivo, cuando intenta ingresar, entonces se impide el acceso.<br>**CP-008-04:** Dada una sesión activa, cuando el usuario cierra sesión, entonces pierde el acceso y `/auth/me` responde 401. |
+| [HU-009](https://github.com/smartinezg2018/proyecto-2/issues/12) Consultar auditoría       | **CP-009-01:** Dada una operación realizada, cuando se consulta la auditoría, entonces muestra usuario, fecha, acción, entidad y edificio.<br>**CP-009-02:** Dados varios registros, cuando se aplican filtros, entonces solo aparecen las coincidencias.                                                                                                                                                                                          |
+| [HU-010](https://github.com/smartinezg2018/proyecto-2/issues/13) Registrar inmueble        | **CP-010-01:** Dado un edificio, cuando registra un inmueble válido, entonces queda asociado al edificio.<br>**CP-010-02:** Dado un número y torre existentes, cuando intenta repetirlos en el mismo edificio, entonces se rechaza el duplicado.<br>**CP-010-03:** Dado el formulario, cuando el coeficiente está fuera de 0 a 100, entonces se rechaza.                                                                                           |
+| [HU-011](https://github.com/smartinezg2018/proyecto-2/issues/14) Registrar responsable     | **CP-011-01:** Dadas varias unidades, cuando registra y asigna un responsable, entonces queda asociado sin crear credenciales.<br>**CP-011-02:** Dado el formulario, cuando falta identificación, nombre o unidad, entonces no se registra.                                                                                                                                                                                                        |
+| [HU-012](https://github.com/smartinezg2018/proyecto-2/issues/17) Registrar activo          | **CP-012-01:** Dado un edificio, cuando registra un activo válido, entonces queda asociado y conserva sus datos.<br>**CP-012-02:** Dado el formulario, cuando falta edificio, código o nombre, entonces no se registra.                                                                                                                                                                                                                            |
+| [HU-013](https://github.com/smartinezg2018/proyecto-2/issues/18) Consultar activos         | **CP-013-01:** Dados activos en edificios diferentes, cuando selecciona uno, entonces solo aparecen sus activos con los campos requeridos.<br>**CP-013-02:** Dado un edificio sin activos, cuando lo selecciona, entonces aparece un listado vacío.                                                                                                                                                                                                |
+| [HU-014](https://github.com/smartinezg2018/proyecto-2/issues/19) Actualizar activo         | **CP-014-01:** Dado un activo, cuando modifica campos permitidos, entonces persisten los cambios y su historial.<br>**CP-014-02:** Dado un activo, cuando intenta guardar sin nombre, entonces se rechaza la actualización.                                                                                                                                                                                                                        |
+| [HU-015](https://github.com/smartinezg2018/proyecto-2/issues/20) Cambiar estado del activo | **CP-015-01:** Dado un activo, cuando cambia su estado con un motivo, entonces se registra el estado, la fecha y el motivo.<br>**CP-015-02:** Dado un cambio de estado, cuando no indica motivo, entonces se rechaza y se conserva el estado anterior.                                                                                                                                                                                             |
+| [HU-016](https://github.com/smartinezg2018/proyecto-2/issues/21) Consultar historial       | **CP-016-01:** Dado un activo con modificaciones, cuando abre su historial, entonces ve los cambios en orden cronológico con usuario y fecha.                                                                                                                                                                                                                                                                                                      |
+
+## 2. Ejecución de Pruebas y Reporte de Errores
+
+Los casos están **pendientes de ejecución**. Por cada prueba se debe registrar el commit probado, fecha, responsable, resultado observado, estado y enlace de la evidencia en el [registro de ejecución](https://github.com/smartinezg2018/proyecto-2/blob/main/docs/pruebas/Registro_ejecucion_Sprint_1.csv).
+
+| Estado    | Significado                                                 |
+| --------- | ----------------------------------------------------------- |
+| Aprobado  | El resultado coincide con el esperado.                      |
+| Fallido   | El resultado es diferente y se debe crear un bug en GitHub. |
+| Bloqueado | La prueba no pudo completarse y se registra la causa.       |
+
+Si se encuentra un error, el bug debe contener: título `[HU-XXX][CP-XXX-NN]`, pasos para reproducir, resultado esperado, resultado obtenido, versión, evidencia y severidad. Actualmente no hay errores reportados porque los casos todavía no se han ejecutado.
+
+## 3. Conexión HU–CP–Errores
+
+La trazabilidad se manejará así:
+
+`Historia de usuario → Criterio de aceptación → Caso de prueba → Ejecución y evidencia → Bug, si falla`
+
+Ejemplo aprobado: `HU-008 → validar usuario activo → CP-008-01 → ejecución aprobada → evidencia`.
+
+Ejemplo fallido: `HU-001 → evitar NIT duplicado → CP-001-03 → ejecución fallida → BUG-XXX → nueva ejecución`.
+
+Cada historia debe enlazar sus casos de esta página. Si un caso falla, el bug debe enlazar la HU y el CP. Después de corregirlo se repite la prueba y se conservan ambas evidencias.
+
+| Resultado del Sprint 1 |  Cantidad |
+| ---------------------- | --------: |
+| Historias cubiertas    |        16 |
+| Casos diseñados        |        36 |
+| Casos ejecutados       | Pendiente |
+| Casos aprobados        | Pendiente |
+| Casos fallidos         | Pendiente |
+| Bugs reportados        | Pendiente |
+
+
+
 
 # Calidad de Software
 # Decisiones de Calidad de Software y Estándares de Código
