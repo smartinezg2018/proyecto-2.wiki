@@ -15,3 +15,10 @@
 ### Sprint 1
 
 [Mira la documentación del Sprint 1 acá](Sprint-1)
+
+
+***
+
+### Sprint 2 
+
+[Mira la documentación del Sprint 2 acá](Sprint-2)
