@@ -1,296 +1,408 @@
 # Protocolo de Pruebas de Usabilidad
- 
-> **Cómo usar esta plantilla:** reemplaza todo lo que esté entre `[corchetes]`. Las líneas que empiezan con `>` son guías: bórralas al terminar. Mínimo **5 hipótesis**, cada una con **1 tarea** y **al menos 1 pregunta**. Todos los criterios de evaluación deben tener un número.
- 
----
- 
-## 0. Datos generales
- 
-| Campo | Valor |
-|---|---|
-| **Nombre del proyecto** | [Nombre de tu proyecto] |
-| **Equipo** | [Nombre del equipo y integrantes] |
-| **Sprint** | 2 (planeación). La ejecución será en el Sprint 3 |
-| **Versión del documento** | [1.0] |
-| **Fecha de elaboración** | [DD/MM/AAAA] |
- 
----
- 
+
+## Nombre del proyecto
+
+**Sistema de Gestión Administrativa y Financiera para Edificios Residenciales**
+
 ## 1. Objetivo principal
- 
-> Una o dos frases: qué evalúas, de qué aplicación y para qué.
-> Ejemplo: *Evaluar la usabilidad de la aplicación web de [nombre] para [cliente], con el fin de garantizar una experiencia eficaz, eficiente y satisfactoria para los usuarios finales.*
- 
-[Escribe aquí el objetivo]
- 
-### Objetivos específicos (opcional)
-- [Ej. Medir si los usuarios completan la función principal sin errores]
-- [Ej. Identificar puntos de confusión en la navegación]
-- [Ej. Medir la satisfacción global con el cuestionario SUS]
----
- 
+
+Evaluar la usabilidad del sistema de gestión administrativa y financiera para edificios residenciales, con el fin de determinar si los administradores pueden utilizar la plataforma de manera eficaz, eficiente y satisfactoria para gestionar los principales procesos administrativos y operativos de una copropiedad.
+
+La evaluación permitirá identificar dificultades de navegación, problemas de comprensión de la interfaz, errores durante el registro y consulta de información, y oportunidades de mejora en los módulos de inventario, mantenimientos, seguros, facturación, presupuesto y proyectos. Asimismo, se busca comprobar si los usuarios pueden completar las tareas propuestas sin asistencia directa y dentro de tiempos razonables.
+
 ## 2. Metodología
- 
-> Explica cómo vas a hacer la prueba y qué vas a medir.
-> Ejemplo: *Se realizará una prueba individual con 5 usuarios. A cada uno se le asignarán tareas específicas y se registrarán métricas de eficacia (éxito) y eficiencia (tiempo) mediante cronómetro y grabación de pantalla.*
- 
-**Tipo de prueba:** [Presencial / Remota] · [Moderada / No moderada]
- 
-**Descripción:** [Escribe aquí la metodología]
- 
-**Métricas que se registrarán:**
-- [ ] Tasa de éxito por tarea
-- [ ] Tiempo por tarea
-- [ ] Número de errores
-- [ ] Satisfacción (SUS)
-- [ ] Otras: [ej. clics, atención visual con eye tracker]
+
+Se realizará una prueba de usabilidad con cinco participantes que tengan experiencia en la administración de edificios residenciales o en actividades administrativas relacionadas. Cada participante utilizará una versión funcional o un prototipo navegable del sistema y deberá completar una serie de tareas representativas de las operaciones que ofrece la plataforma.
+
+Durante las sesiones se evaluarán la eficacia, la eficiencia y la satisfacción del usuario. La eficacia se medirá mediante la proporción de participantes que completen correctamente cada tarea. La eficiencia se evaluará registrando el tiempo requerido para finalizar las actividades y la cantidad de errores cometidos. Finalmente, la satisfacción se medirá mediante preguntas posteriores a las tareas y la aplicación del cuestionario SUS (System Usability Scale).
+
+Las pruebas se realizarán individualmente. El moderador proporcionará los escenarios y las instrucciones iniciales, pero evitará indicar al participante dónde hacer clic o cómo resolver cada actividad. De esta manera, será posible observar qué tan intuitiva resulta la interfaz y detectar las dificultades que se presentarían durante el uso habitual del sistema.
+
 ### Equipos y herramientas
-- [Computador(es) con la aplicación desplegada]
-- [Cronómetro]
-- [Software de grabación de pantalla: OBS / Teams / Zoom]
-- [Formulario de consentimiento informado]
-- [Formulario SUS (ej. Google Forms)]
-- [Hoja de registro de tiempos, errores y observaciones]
-- [Otros]
----
- 
+
+- 1 computador con navegador web actualizado por participante.
+- Acceso a una versión funcional o prototipo navegable del sistema.
+- Cuenta de prueba con credenciales de acceso proporcionadas por el equipo evaluador.
+- Base de datos con información ficticia de edificios, activos, mantenimientos, pólizas, facturas, presupuestos y proyectos.
+- Cronómetro para registrar la duración de cada tarea.
+- Software de grabación de pantalla, sujeto al consentimiento de los participantes.
+- Formato de observación para registrar errores, clics innecesarios, solicitudes de ayuda y comentarios.
+- Cuestionario SUS para evaluar la satisfacción y la percepción general de usabilidad.
+
+**Nota:** Los datos utilizados durante las pruebas deberán ser ficticios. No se utilizarán datos financieros, personales o administrativos reales de una copropiedad.
+
 ## 3. Logística de la prueba
- 
-| Campo | Detalle |
-|---|---|
-| **Lugar** | [Salón, laboratorio o enlace de videollamada] |
-| **Fecha** | [DD/MM/AAAA] (Sprint 3) |
-| **Hora de preparación** | [HH:MM] |
-| **Hora de inicio con usuarios** | [HH:MM] |
-| **Duración por sesión** | [Ej. 30 min] |
-| **Duración total** | [Ej. 2 h 30 min para 5 usuarios] |
- 
+
+- **Lugar:** Por definir. Se recomienda un espacio tranquilo que permita utilizar el sistema sin interrupciones.
+- **Fecha:** Por definir.
+- **Duración estimada por participante:** Entre 35 y 45 minutos.
+- **Modalidad:** Presencial, individual.
+- **Preparación de la prueba:** Verificación del acceso al sistema, configuración del entorno y comprobación de los datos de prueba.
+- **Inicio de la sesión:** Explicación del propósito de la evaluación y presentación de las instrucciones generales.
+
 ### Roles y responsabilidades
- 
-| Rol | Cantidad | Responsabilidad | Persona |
-|---|---|---|---|
-| Moderador | [1] | Guía la sesión, lee las tareas, resuelve dudas sin dar pistas | [Nombre] |
-| Observador | [1] | Toma notas, errores y tiempos | [Nombre] |
-| Técnico | [1] | Prepara equipos y graba la sesión | [Nombre] |
-| Usuarios de prueba | [5] | Realizan las tareas | Ver sección 4 |
- 
----
- 
-## 4. Muestra de usuarios
- 
-> Deben ser usuarios reales o representativos del sistema, **no los integrantes del equipo**. Justifica por qué fueron elegidos.
- 
-| # | Perfil / Rol | Cantidad | Justificación |
-|---|---|---|---|
-| 1 | [Ej. Administrador] | [2] | [Gestiona el sistema a diario] |
-| 2 | [Ej. Cliente final] | [3] | [Usa la función principal] |
- 
-**Total de participantes:** [5]
- 
-**Criterios de selección:** [Ej. Mayores de edad, que hayan usado un servicio similar, disponibilidad en la fecha]
- 
----
- 
+
+- **1 moderador:** Explicará el procedimiento, presentará las tareas, responderá dudas sobre las instrucciones y evitará orientar al participante durante su ejecución.
+- **1 observador o registrador:** Medirá los tiempos, anotará los errores, registrará las solicitudes de ayuda y documentará las dificultades observadas.
+- **5 usuarios participantes:** Ejecutarán las tareas propuestas y responderán las preguntas previas y posteriores a la prueba.
+
+En caso de contar con una sola persona evaluadora, el moderador podrá desempeñar también la función de observador y registrar los resultados en un formato previamente preparado.
+
+## 4. Muestra
+
+La muestra estará conformada por cinco participantes que representen al público objetivo del sistema.
+
+- **5 administradores de edificios residenciales o personas con experiencia directa en funciones administrativas de una copropiedad.**
+
+Se priorizarán participantes que hayan realizado actividades relacionadas con el inventario de activos, el seguimiento de mantenimientos, la gestión de pólizas, la facturación, el control de cartera, la planificación presupuestal o el seguimiento de proyectos.
+
+La prueba se centrará en el administrador del edificio como único tipo de usuario contemplado para el alcance actual del proyecto. No se evaluarán flujos diferenciados para residentes, proveedores u otros perfiles.
+
 ## 5. Flujo de actividades de una sesión
- 
-1. **Preparación del equipo y revisión técnica** (aplicación abierta, grabación lista, cronómetro en cero).
-2. **Contextualización del usuario:** explicar el propósito del estudio, aclarar que *se evalúa la aplicación y no a la persona*, y dar instrucciones generales.
-3. **Firma del consentimiento informado.**
-4. **Ejecución de la sesión:**
-   - Preguntas previas
-   - Asignación de tareas
-   - Observación y registro de métricas
-   - Preguntas posteriores
-5. **Cuestionario SUS.**
-6. **Entrega de incentivo** (si aplica): [Describe cuál o escribe "No aplica"].
-7. **Agradecimiento y cierre.**
----
- 
+
+Cada sesión seguirá el siguiente procedimiento:
+
+1. **Preparación del entorno:** comprobar que el sistema funciona correctamente, verificar las credenciales y confirmar que los registros ficticios necesarios estén disponibles.
+2. **Contextualización del participante:** explicar el objetivo de la prueba, aclarar que se evaluará la facilidad de uso del sistema y no las capacidades personales del participante.
+3. **Consentimiento informado:** solicitar autorización para participar y, cuando corresponda, para grabar la pantalla o registrar observaciones.
+4. **Preguntas previas:** conocer la experiencia del participante con las herramientas utilizadas actualmente para administrar edificios.
+5. **Ejecución de las tareas:** presentar los escenarios uno por uno y registrar el tiempo, los errores, las dificultades y el resultado de cada actividad.
+6. **Preguntas posteriores:** consultar al participante sobre la claridad de la interfaz, las dificultades encontradas y las posibles mejoras.
+7. **Cuestionario SUS:** solicitar la valoración de las diez afirmaciones relacionadas con la experiencia de uso.
+8. **Cierre de la sesión:** agradecer la participación y registrar cualquier observación adicional.
+
+Durante la ejecución, se permitirá que el participante exprese en voz alta sus dudas y razonamientos, sin que el moderador intervenga para sugerir la solución.
+
 ## 6. Hipótesis, tareas y preguntas
- 
-> **Fórmula de hipótesis:** *Si* [decisión de diseño], *entonces* [qué podrán hacer los usuarios], *medido por* [métrica concreta].
-> **Tareas:** redáctalas como un escenario real, sin decir dónde hacer clic ni nombrar los botones exactos. Incluye los datos necesarios (fechas, nombres, valores).
-> Copia y pega el bloque de hipótesis si necesitas más de 6.
- 
----
- 
-### Hipótesis #1: [Título: función principal, eficacia y eficiencia]
- 
-**Hipótesis:**
-Si [decisión de diseño], los usuarios podrán [acción] sin errores (eficacia) y en menos de [X] segundos (eficiencia).
- 
-**Preguntas previas**
-1. [¿Cómo realiza actualmente este proceso?]
-2. [¿Qué información espera que le pida la aplicación?]
-**Tarea #1**
-- **Escenario:** [Situación real del usuario]
-- **Instrucción:** [Qué debe lograr, con los datos necesarios]
-- **Se considera completada cuando:** [Resultado final observable]
-**Preguntas posteriores**
-1. [¿Encontró la información necesaria para completar la tarea?]
-2. [¿Tuvo dificultades? ¿Cuáles?]
-**Criterios de evaluación**
-- [X] de 5 usuarios completan la tarea correctamente.
-- [X] de 5 usuarios la completan en menos de [X] segundos.
-- Máximo [X] errores por usuario.
----
- 
-### Hipótesis #2: [Título: función secundaria, eficiencia]
- 
-**Hipótesis:**
-Si [decisión de diseño, ej. agregamos filtros intuitivos], los usuarios podrán [acción] en menos de [X] segundos.
- 
-**Preguntas previas**
-1. [Pregunta sobre su práctica actual]
-2. [Pregunta sobre sus expectativas]
-**Tarea #2**
-- **Escenario:** [Situación real]
-- **Instrucción:** [Qué debe lograr]
-- **Se considera completada cuando:** [Resultado final observable]
-**Preguntas posteriores**
-1. [Pregunta que compruebe que entendió el resultado, ej. ¿cuántos registros aparecen?]
-2. [¿Qué mejoraría de este proceso?]
-**Criterios de evaluación**
-- [X] de 5 usuarios completan la tarea correctamente.
-- [X] de 5 usuarios la completan en menos de [X] segundos.
----
- 
-### Hipótesis #3: [Título: percepción de elementos clave (botones, menú)]
- 
-**Hipótesis:**
-Si diseñamos [botón / elemento] con jerarquía visual clara y etiquetas intuitivas, los usuarios lo identificarán correctamente [en el primer intento / en menos de X segundos].
- 
-**Preguntas previas**
-1. [¿Qué espera encontrar en la pantalla de inicio?]
-**Tarea #3**
-- **Escenario:** [Situación en la que el usuario necesita llegar a esa función]
-- **Instrucción:** [Ej. "Encuentre dónde puede hacer X", sin nombrar el botón]
-- **Se considera completada cuando:** [El usuario señala o hace clic en el elemento correcto]
-**Preguntas posteriores**
-1. [¿Le resultó claro qué hacía cada botón?]
-2. [¿Hubo algún elemento que no entendió?]
-**Criterios de evaluación**
-- [X] de 5 usuarios identifican el elemento en el primer intento.
-- [X] de 5 usuarios lo encuentran en menos de [X] segundos.
----
- 
-### Hipótesis #4: [Título: prevención y recuperación de errores]
- 
-**Hipótesis:**
-Si [decisión de diseño, ej. mostramos mensajes de error claros y validaciones], los usuarios podrán corregir sus errores sin ayuda.
- 
-**Preguntas previas**
-1. [¿Qué hace usted cuando una aplicación le muestra un error?]
-**Tarea #4**
-- **Escenario:** [Situación que provoque un error controlado, ej. un dato inválido o un horario no disponible]
-- **Instrucción:** [Qué debe lograr a pesar del error]
-- **Se considera completada cuando:** [El usuario corrige y finaliza]
-**Preguntas posteriores**
-1. [¿Entendió el mensaje que le mostró la aplicación?]
-2. [¿Qué habría esperado que dijera?]
-**Criterios de evaluación**
-- [X] de 5 usuarios se recuperan del error sin ayuda del moderador.
-- Máximo [X] intentos para corregirlo.
----
- 
-### Hipótesis #5: [Título: navegación y comprensión]
- 
-**Hipótesis:**
-Si [decisión de diseño, ej. organizamos el menú por tareas frecuentes], los usuarios podrán encontrar [sección] sin ayuda.
- 
-**Preguntas previas**
-1. [¿Qué secciones esperaría ver en una aplicación como esta?]
-**Tarea #5**
-- **Escenario:** [Situación real]
-- **Instrucción:** [Qué debe encontrar o consultar]
-- **Se considera completada cuando:** [Resultado final observable]
-**Preguntas posteriores**
-1. [¿Le fue fácil moverse por la aplicación?]
-2. [¿Cambiaría algo de la organización del menú?]
-**Criterios de evaluación**
-- [X] de 5 usuarios completan la tarea sin ayuda.
-- [X] de 5 usuarios la completan en menos de [X] segundos.
----
- 
-### Hipótesis #6: Satisfacción global (SUS)
- 
-**Hipótesis:**
-Si optimizamos la usabilidad y el diseño de la aplicación, los usuarios podrán realizar sus tareas sin incomodidades, logrando una satisfacción con puntaje SUS ≥ 68.
- 
-**Preguntas previas**
-1. [Ej. ¿Qué tan cómodo se siente usando aplicaciones web?]
-**Tarea #6**
-- **Escenario:** El usuario realiza todas las tareas anteriores (#1 a #5) en la misma sesión.
-- **Instrucción:** Al finalizar, diligencie el cuestionario SUS (sección 7).
-**Preguntas posteriores**
-1. [¿Qué fue lo que más le gustó?]
-2. [¿Qué fue lo que más le molestó?]
-3. [¿Recomendaría esta aplicación a un colega?]
-**Criterios de evaluación**
-- El promedio del puntaje SUS de los participantes debe ser **≥ 68**.
----
- 
-## 7. Cuestionario SUS (System Usability Scale)
- 
-Se aplica **al finalizar la sesión**. Cada afirmación se califica de **1** (Totalmente en desacuerdo) a **5** (Totalmente de acuerdo).
- 
-| # | Afirmación | 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|---|---|
-| 1 | Me gustaría usar esta aplicación con frecuencia. | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 2 | Encontré la aplicación innecesariamente compleja. *(inversa)* | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 3 | Consideré que la aplicación era fácil de usar. | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 4 | Necesité ayuda de alguien para usar la aplicación. *(inversa)* | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 5 | Las funciones de la aplicación estaban bien integradas. | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 6 | Me pareció que la aplicación tenía demasiada inconsistencia. *(inversa)* | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 7 | Aprendí a usar la aplicación rápidamente. | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 8 | Encontré la aplicación engorrosa de usar. *(inversa)* | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 9 | Me sentí seguro usando la aplicación. | ☐ | ☐ | ☐ | ☐ | ☐ |
-| 10 | Necesité aprender muchas cosas nuevas antes de poder usar la aplicación. *(inversa)* | ☐ | ☐ | ☐ | ☐ | ☐ |
- 
-**Cálculo del puntaje:**
-- Preguntas impares (1, 3, 5, 7, 9): puntaje − 1.
-- Preguntas pares (2, 4, 6, 8, 10): 5 − puntaje.
-- Se suman los 10 valores y se multiplica por **2.5** (resultado de 0 a 100).
-- Un puntaje **≥ 68** indica una experiencia positiva.
----
- 
-## 8. Resumen de criterios de evaluación
- 
-| Hipótesis | Tarea | Métrica | Umbral de éxito |
-|---|---|---|---|
-| #1 | [Tarea 1] | [Éxito y tiempo] | [X de 5 usuarios, < X s] |
-| #2 | [Tarea 2] | [Tiempo] | [X de 5 usuarios, < X s] |
-| #3 | [Tarea 3] | [Identificación del elemento] | [X de 5 usuarios, 1.er intento] |
-| #4 | [Tarea 4] | [Recuperación de errores] | [X de 5 usuarios sin ayuda] |
-| #5 | [Tarea 5] | [Éxito sin ayuda] | [X de 5 usuarios] |
-| #6 | Todas | SUS | ≥ 68 |
- 
----
- 
-## 9. Hoja de registro por usuario (para el día de la prueba)
- 
-**Participante:** [P1] · **Perfil:** [Rol] · **Fecha:** [DD/MM/AAAA] · **Moderador:** [Nombre]
- 
-| Tarea | ¿Completó? (Sí / No / Con ayuda) | Tiempo (s) | Errores | Observaciones |
-|---|---|---|---|---|
-| #1 | | | | |
-| #2 | | | | |
-| #3 | | | | |
-| #4 | | | | |
-| #5 | | | | |
- 
-**Puntaje SUS:** [ ] **Comentarios generales:** [ ]
- 
----
- 
-## 10. Checklist antes de entregar
- 
-- [ ] Hay mínimo 5 hipótesis, cada una basada en una decisión de diseño o supuesto previo.
-- [ ] Cada hipótesis tiene al menos 1 tarea y 1 pregunta.
-- [ ] Las tareas son escenarios reales, comprensibles y no dicen dónde hacer clic.
-- [ ] Las preguntas están alineadas con la tarea.
-- [ ] Todos los criterios de evaluación tienen un número (tiempo, éxito, errores, satisfacción).
-- [ ] Las tareas usan funcionalidades que estarán listas en el MVP del Sprint 3.
-- [ ] Están completas la logística, los roles, la muestra y el flujo de la sesión.
-- [ ] Se eliminaron los textos de guía (`>`) y los `[corchetes]`.
-- [ ] El protocolo está publicado en la wiki de la herramienta de gestión del proyecto.
+
+### Hipótesis #1: Acceso al sistema y comprensión del panel general
+
+**Hipótesis**
+
+Si el acceso al sistema y la organización del panel general son claros, los administradores podrán iniciar sesión e identificar rápidamente los principales indicadores y alertas de la copropiedad, reduciendo el tiempo necesario para orientarse dentro de la plataforma.
+
+#### Preguntas previas
+
+1. ¿Qué herramientas utiliza actualmente para consultar la información general del edificio que administra?
+2. ¿Qué información considera más importante consultar al comenzar su jornada de trabajo?
+3. ¿Cómo identifica actualmente los mantenimientos pendientes, las pólizas próximas a vencer y los pagos en mora?
+
+#### Tarea #1
+
+**Escenario:** Usted es el administrador de un edificio residencial y necesita revisar la situación general de la copropiedad antes de comenzar sus actividades del día.
+
+**Instrucción:** Inicie sesión en el sistema utilizando las credenciales proporcionadas. Una vez dentro, revise el panel general e identifique los indicadores de inventario, pólizas, cartera y ejecución presupuestal. Finalmente, localice una alerta relacionada con una póliza próxima a vencer o un mantenimiento pendiente.
+
+#### Preguntas posteriores
+
+1. ¿Encontró fácilmente la opción para iniciar sesión?
+2. ¿Pudo identificar los indicadores y las alertas sin ayuda?
+3. ¿La información presentada en el panel general le pareció clara y suficiente?
+4. ¿Hubo algún elemento cuya función no entendiera?
+
+#### Criterios de evaluación
+
+- Al menos 4 de los 5 participantes inician sesión correctamente y localizan el panel general sin ayuda directa.
+- Al menos 4 de los 5 participantes identifican los indicadores solicitados y localizan una alerta en menos de 90 segundos, una vez iniciado el sistema.
+- Se registran los errores de acceso, las dudas sobre las etiquetas y las dificultades para interpretar la información.
+
+### Hipótesis #2: Registro, consulta y búsqueda de activos
+
+**Hipótesis**
+
+Si el módulo de inventario presenta formularios claros, campos comprensibles y opciones de búsqueda fáciles de localizar, los administradores podrán registrar y encontrar los activos del edificio con pocos errores y sin repetir innecesariamente las acciones.
+
+#### Preguntas previas
+
+1. ¿Cómo registra y actualiza actualmente el inventario de activos del edificio?
+2. ¿Qué información considera indispensable para identificar un activo?
+3. ¿Qué dificultades encuentra cuando necesita localizar un activo específico?
+
+#### Tarea #2
+
+**Escenario:** El edificio ha adquirido una nueva bomba de agua y usted debe registrarla en el inventario para mantener actualizada la información de los bienes de la copropiedad.
+
+**Instrucción:** Ingrese al módulo de inventario, registre el activo con los siguientes datos ficticios y, una vez guardado, búsquelo para verificar que la información quedó almacenada correctamente.
+
+Datos de prueba:
+
+- Edificio: Edificio Demo.
+- Código: ACT-US-001.
+- Nombre: Bomba de agua principal.
+- Descripción: Equipo de bombeo del sistema hidráulico.
+- Tipo: Equipo hidráulico.
+- Estado: Activo.
+- Fecha de adquisición: 15/01/2025.
+
+#### Preguntas posteriores
+
+1. ¿Encontró fácilmente el formulario para registrar un activo?
+2. ¿Los campos y sus nombres fueron suficientemente claros?
+3. ¿El sistema le permitió reconocer si el activo se guardó correctamente?
+4. ¿Encontró rápidamente el activo después de registrarlo?
+
+#### Criterios de evaluación
+
+- Al menos 4 de los 5 participantes registran correctamente el activo y localizan el registro guardado.
+- Al menos 4 de los 5 participantes completan ambas operaciones en un máximo de 2 minutos y 30 segundos.
+- Se verifica que el sistema proporcione confirmaciones comprensibles y mensajes de validación útiles cuando se introducen datos incorrectos.
+- Se registran los errores, los campos que generan confusión y las dificultades para utilizar la búsqueda o los filtros.
+
+### Hipótesis #3: Programación y consulta de mantenimientos
+
+**Hipótesis**
+
+Si las opciones para programar y consultar mantenimientos son intuitivas y presentan claramente las fechas, la frecuencia y el activo relacionado, los administradores podrán organizar las intervenciones preventivas sin confusiones y reducir el riesgo de omitir actividades programadas.
+
+#### Preguntas previas
+
+1. ¿Cómo programa actualmente los mantenimientos preventivos de los equipos del edificio?
+2. ¿Cómo consulta las fechas de las próximas intervenciones?
+3. ¿Qué información necesita para hacer seguimiento a un mantenimiento?
+
+#### Tarea #3
+
+**Escenario:** La bomba de agua principal requiere mantenimiento preventivo periódico. Usted debe programar la próxima intervención y verificar que quede registrada en el sistema.
+
+**Instrucción:** Ingrese al módulo de mantenimientos, seleccione el activo ACT-US-001 y programe un mantenimiento preventivo con los siguientes datos:
+
+- Activo: Bomba de agua principal.
+- Tipo de mantenimiento: Preventivo.
+- Fecha de ejecución: 15/11/2026.
+- Frecuencia: Trimestral.
+- Responsable: Proveedor Demo, si se encuentra disponible en los datos de prueba.
+- Descripción: Inspección y mantenimiento preventivo del sistema de bombeo.
+
+Guarde la programación y verifique que el mantenimiento aparezca con la fecha y el activo correctos.
+
+#### Preguntas posteriores
+
+1. ¿Pudo identificar la opción para programar un mantenimiento preventivo?
+2. ¿Le resultó fácil relacionar el mantenimiento con el activo correspondiente?
+3. ¿La información sobre la fecha y la frecuencia fue clara?
+4. ¿Cómo mejoraría la forma en que el sistema presenta los mantenimientos programados?
+
+#### Criterios de evaluación
+
+- Al menos 4 de los 5 participantes programan correctamente el mantenimiento y verifican su registro.
+- Al menos 4 de los 5 participantes completan la tarea en un máximo de 2 minutos y 30 segundos.
+- Se comprueba que los participantes puedan distinguir un mantenimiento preventivo de uno correctivo.
+- Se documentan las dificultades para seleccionar activos, registrar fechas o interpretar los estados del mantenimiento.
+
+### Hipótesis #4: Consulta de pólizas y detección de vencimientos
+
+**Hipótesis**
+
+Si el módulo de seguros permite consultar las pólizas mediante filtros claros y destaca sus fechas de vencimiento, los administradores podrán identificar oportunamente las pólizas próximas a vencer y acceder a la información necesaria para gestionar su renovación.
+
+#### Preguntas previas
+
+1. ¿Cómo controla actualmente las fechas de vencimiento de las pólizas del edificio?
+2. ¿Qué información consulta antes de gestionar la renovación de un seguro?
+3. ¿Qué dificultades encuentra al revisar varias pólizas o comparar sus condiciones?
+
+#### Tarea #4
+
+**Escenario:** Usted debe revisar las pólizas del edificio para determinar si existe alguna que requiera atención por su proximidad al vencimiento.
+
+**Instrucción:** Ingrese al módulo de seguros o pólizas, consulte las pólizas registradas y utilice las opciones disponibles para identificar la póliza cuya fecha de vencimiento sea más cercana. Indique su aseguradora, fecha de vencimiento y cobertura principal.
+
+Para ejecutar esta tarea, el entorno de prueba deberá contener varias pólizas ficticias con diferentes fechas de vencimiento.
+
+#### Preguntas posteriores
+
+1. ¿Encontró fácilmente el listado de pólizas?
+2. ¿Pudo distinguir las pólizas vigentes, próximas a vencer y vencidas?
+3. ¿Encontró con facilidad la fecha de vencimiento y la información de cobertura?
+4. ¿Considera que las alertas y los filtros facilitan el seguimiento de las pólizas?
+
+#### Criterios de evaluación
+
+- Al menos 4 de los 5 participantes identifican correctamente la póliza que vence primero y consultan sus datos principales.
+- Al menos 4 de los 5 participantes completan la tarea en menos de 60 segundos.
+- Se registra si las fechas, los estados y los filtros son visibles y comprensibles.
+- Se documentan los problemas que puedan dificultar la identificación de pólizas que requieren renovación.
+
+### Hipótesis #5: Registro de pagos y consulta de cartera
+
+**Hipótesis**
+
+Si el módulo de facturación y recaudo presenta claramente las facturas, los pagos y los saldos pendientes, los administradores podrán registrar un pago, aplicarlo a una factura y comprobar la actualización de la cartera con menor riesgo de cometer errores financieros.
+
+#### Preguntas previas
+
+1. ¿Cómo registra actualmente los pagos recibidos por concepto de administración?
+2. ¿Qué pasos sigue para comprobar si una factura fue pagada total o parcialmente?
+3. ¿Qué información considera indispensable para controlar los saldos pendientes de los apartamentos?
+
+#### Tarea #5
+
+**Escenario:** Un apartamento ha realizado un abono a su deuda de administración. Usted debe registrar el pago y verificar que la factura y la cartera reflejen correctamente la operación.
+
+**Instrucción:** Ingrese al módulo de facturación y recaudo. Utilice los registros ficticios preparados para localizar una factura pendiente con un saldo superior a $300.000 COP. Registre un pago de $300.000 COP con los siguientes datos:
+
+- Valor del pago: $300.000 COP.
+- Medio de pago: Transferencia.
+- Referencia: PRUEBA-001.
+- Fecha: La fecha definida para el entorno de prueba.
+
+Aplique el pago a la factura correspondiente y consulte nuevamente su estado y el saldo pendiente de la cartera.
+
+#### Preguntas posteriores
+
+1. ¿Encontró fácilmente la opción para registrar el pago?
+2. ¿Fue claro el procedimiento para aplicar el pago a una factura?
+3. ¿Pudo comprobar si la factura quedó parcialmente pagada y si el saldo se actualizó?
+4. ¿Qué información o confirmación adicional le habría resultado útil antes de guardar la operación?
+
+#### Criterios de evaluación
+
+- Al menos 4 de los 5 participantes registran y aplican correctamente el pago a la factura indicada.
+- Al menos 4 de los 5 participantes completan la operación en un máximo de 3 minutos.
+- Los participantes deben identificar correctamente el estado de la factura y comprobar que el saldo pendiente disminuyó en el valor del pago aplicado.
+- Se registran errores de selección de facturas, dudas sobre los medios de pago y dificultades para interpretar los saldos.
+- La prueba se realizará en un entorno aislado para evitar modificaciones en información real.
+
+### Hipótesis #6: Comparación entre presupuesto y ejecución
+
+**Hipótesis**
+
+Si el módulo de presupuesto presenta de manera comprensible los valores presupuestados, los valores ejecutados y sus variaciones, los administradores podrán detectar partidas con sobreejecución y consultar el estado financiero del edificio con mayor facilidad.
+
+#### Preguntas previas
+
+1. ¿Cómo compara actualmente los gastos reales del edificio con el presupuesto aprobado?
+2. ¿Qué información consulta para determinar si una partida presenta una desviación presupuestal?
+3. ¿Qué características debería tener un reporte para facilitar la toma de decisiones?
+
+#### Tarea #6
+
+**Escenario:** Durante la revisión financiera del edificio, usted necesita identificar si alguna partida del presupuesto anual ha superado el valor aprobado.
+
+**Instrucción:** Ingrese al módulo de presupuesto, seleccione el presupuesto anual y el periodo disponibles en el entorno de prueba. Compare los valores presupuestados con la ejecución real e identifique una partida que presente sobreejecución. Consulte el valor de la variación y, si la funcionalidad está implementada, genere o descargue el reporte presupuestal.
+
+El entorno deberá contener datos ficticios que incluyan, al menos, una partida con sobreejecución.
+
+#### Preguntas posteriores
+
+1. ¿Encontró fácilmente la comparación entre el presupuesto y la ejecución real?
+2. ¿Comprendió la diferencia entre el valor presupuestado, el ejecutado y el saldo disponible?
+3. ¿Pudo identificar la partida con sobreejecución sin ayuda?
+4. ¿El reporte presenta la información de una manera útil para tomar decisiones?
+
+#### Criterios de evaluación
+
+- Al menos 4 de los 5 participantes identifican correctamente la partida con sobreejecución y consultan su variación.
+- Al menos 4 de los 5 participantes completan la tarea en un máximo de 2 minutos y 30 segundos.
+- Se observa si las cifras, los porcentajes y los indicadores de desviación son comprensibles.
+- Se registra si los participantes pueden generar o consultar el reporte sin ayuda directa, cuando esta funcionalidad esté disponible.
+
+### Hipótesis #7: Registro y seguimiento del avance de proyectos
+
+**Hipótesis**
+
+Si las opciones para registrar y consultar el avance de los proyectos son fáciles de localizar y permiten comprender su estado físico y financiero, los administradores podrán realizar el seguimiento de las actividades y conservar un registro claro de su evolución.
+
+#### Preguntas previas
+
+1. ¿Cómo lleva actualmente el seguimiento de los proyectos aprobados para el edificio?
+2. ¿Qué información registra para conocer el avance físico y financiero de un proyecto?
+3. ¿Qué dificultades encuentra al consultar avances anteriores o comparar el progreso de un proyecto?
+
+#### Tarea #7
+
+**Escenario:** Un proyecto de mejora de las instalaciones del edificio se encuentra en ejecución. Usted debe actualizar su progreso para dejar constancia del avance de las actividades realizadas.
+
+**Instrucción:** Ingrese al módulo de proyectos y seleccione un proyecto ficticio que se encuentre en ejecución. Registre un nuevo avance con los siguientes datos:
+
+- Porcentaje de avance: 35 %.
+- Costo ejecutado del avance: $2.500.000 COP.
+- Observaciones: Se completó una parte de las actividades previstas y se requiere continuar con las labores pendientes.
+- Fecha: La fecha definida para el entorno de prueba.
+
+Guarde el registro y compruebe que el avance aparezca en el historial del proyecto sin sobrescribir los registros anteriores.
+
+#### Preguntas posteriores
+
+1. ¿Encontró fácilmente el proyecto que debía actualizar?
+2. ¿Fue claro el formulario para registrar el avance?
+3. ¿Pudo comprobar que el nuevo registro quedó almacenado en el historial?
+4. ¿Qué información adicional le gustaría consultar para mejorar el seguimiento del proyecto?
+
+#### Criterios de evaluación
+
+- Al menos 4 de los 5 participantes registran correctamente el avance y verifican que aparece en el historial.
+- Al menos 4 de los 5 participantes completan la tarea en un máximo de 2 minutos y 30 segundos.
+- Se comprueba que los participantes distingan el porcentaje de avance del costo ejecutado.
+- Se registran dificultades relacionadas con el acceso al proyecto, la comprensión de los campos y la consulta del historial.
+
+## 7. Registro de métricas y análisis de resultados
+
+Durante la ejecución de las tareas se registrarán las siguientes métricas:
+
+| Métrica | Descripción |
+|---|---|
+| Tasa de éxito | Porcentaje de participantes que completan correctamente una tarea. |
+| Tiempo de ejecución | Tiempo transcurrido desde que se presenta la instrucción hasta que el participante finaliza la tarea. |
+| Errores | Acciones incorrectas, datos mal registrados, selecciones equivocadas o intentos fallidos. |
+| Solicitudes de ayuda | Número de veces que el participante solicita orientación para continuar. |
+| Dificultades de navegación | Problemas para encontrar módulos, formularios, botones, filtros u opciones. |
+| Satisfacción percibida | Valoración del participante sobre la claridad, facilidad y comodidad de uso. |
+| Observaciones cualitativas | Comentarios, dudas y sugerencias expresadas durante o después de las tareas. |
+
+Al finalizar las sesiones, se consolidarán los resultados de los cinco participantes para identificar las tareas con menor tasa de éxito, mayor duración y más errores. Las dificultades que afecten a varias personas tendrán prioridad durante la revisión de la interfaz.
+
+Los tiempos definidos para las tareas constituyen objetivos iniciales de evaluación. Deberán interpretarse junto con la complejidad de cada actividad y no como una medida aislada de calidad.
+
+## 8. Cuestionario SUS (System Usability Scale)
+
+**Aplicación:** Después de completar todas las tareas.
+
+Cada participante calificará las siguientes afirmaciones utilizando una escala del 1 al 5, donde:
+
+- **1:** Totalmente en desacuerdo.
+- **2:** En desacuerdo.
+- **3:** Ni de acuerdo ni en desacuerdo.
+- **4:** De acuerdo.
+- **5:** Totalmente de acuerdo.
+
+### Afirmaciones
+
+1. Me gustaría utilizar este sistema con frecuencia.
+2. Encontré el sistema innecesariamente complejo. (Puntuación inversa).
+3. Consideré que el sistema era fácil de usar.
+4. Necesité ayuda de otra persona para utilizar el sistema. (Puntuación inversa).
+5. Consideré que las funciones del sistema estaban bien integradas.
+6. Me pareció que el sistema presentaba demasiadas inconsistencias. (Puntuación inversa).
+7. Creo que la mayoría de las personas aprenderían a utilizar el sistema rápidamente.
+8. Encontré el sistema engorroso de usar. (Puntuación inversa).
+9. Me sentí seguro al utilizar el sistema.
+10. Necesité aprender muchas cosas nuevas antes de poder utilizar el sistema. (Puntuación inversa).
+
+### Criterios de evaluación
+
+- Se buscará obtener un puntaje SUS de referencia igual o superior a 68 sobre 100.
+- Se analizarán las respuestas para identificar problemas generales de complejidad, aprendizaje, consistencia y confianza.
+- Se tendrán en cuenta los comentarios cualitativos de los participantes para explicar las dificultades que no puedan identificarse únicamente mediante el puntaje.
+- Si el puntaje es inferior al objetivo establecido, se revisarán las tareas con más errores y las partes de la interfaz que generaron mayor confusión.
+
+## 9. Criterios generales de aceptación de la prueba
+
+La evaluación inicial se considerará satisfactoria cuando se observen los siguientes resultados:
+
+1. Al menos 4 de los 5 participantes completan correctamente cada una de las tareas principales sin recibir instrucciones directas para resolverlas.
+2. Los tiempos de ejecución se mantienen dentro de los objetivos establecidos para cada tarea o las desviaciones cuentan con una explicación documentada.
+3. Los errores detectados no impiden completar las operaciones principales ni provocan confusión sobre el resultado de una acción.
+4. Los participantes pueden reconocer las confirmaciones del sistema y comprobar los resultados de las operaciones realizadas.
+5. El puntaje SUS de referencia es igual o superior a 68 sobre 100.
+6. Se identifican y documentan las principales oportunidades de mejora en navegación, formularios, filtros, alertas y presentación de información.
+
+Estos criterios son preliminares y deberán revisarse según el estado de implementación del sistema y los resultados obtenidos durante las sesiones.
+
+## 10. Consideraciones finales
+
+El protocolo busca evaluar si el sistema responde a las necesidades del administrador del edificio y si permite ejecutar de manera comprensible los procesos que normalmente requieren consultar, registrar, actualizar y analizar información administrativa y financiera.
+
+Las pruebas no tienen como objetivo evaluar conocimientos técnicos ni medir el desempeño laboral del participante. Su finalidad es identificar problemas de usabilidad en la interfaz y establecer mejoras fundamentadas en la observación de usuarios representativos.
+
+Los resultados permitirán priorizar ajustes en los módulos que presenten dificultades, mejorar la organización de la información y facilitar la interacción con la plataforma. Una vez implementadas las mejoras más importantes, se recomienda repetir las tareas críticas para verificar si disminuyeron los errores y los tiempos de ejecución y si aumentó la satisfacción de los usuarios.
