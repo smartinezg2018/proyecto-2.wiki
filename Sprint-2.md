@@ -399,7 +399,66 @@ La evaluación inicial se considerará satisfactoria cuando se observen los sigu
 
 Estos criterios son preliminares y deberán revisarse según el estado de implementación del sistema y los resultados obtenidos durante las sesiones.
 
-## 10. Consideraciones finales
+
+## 10.Pruebas Automáticas de Software
+
+Se implementaron pruebas automáticas para las historias **HU-023 a HU-039**. Cada historia cuenta con mínimo dos casos: un flujo correcto y un caso alternativo, inválido o límite.
+
+Las pruebas unitarias validan reglas de negocio de forma aislada. Las pruebas de integración comprueban la API, los permisos y la persistencia utilizando una base MySQL temporal.
+
+### Estrategia de pruebas
+
+| Funcionalidad | Tipo de prueba | Justificación |
+|---|---|---|
+| HU-023 Registrar mantenimiento | Unitaria e integración | Comprueba el registro asociado al activo y rechaza activos inexistentes o retirados. |
+| HU-024 Programar mantenimiento preventivo | Unitaria y propiedades | Valida el cálculo de fechas, frecuencias y restricciones del mantenimiento preventivo. |
+| HU-025 Registrar mantenimiento correctivo | Unitaria | Verifica que se registren falla, causa y acciones ejecutadas. |
+| HU-026 Registrar costos | Unitaria | Valida costos positivos, precisión decimal y evita guardar valores inválidos. |
+| HU-027 Registrar proveedor | Unitaria e integración | Comprueba la creación y reutilización de proveedores y rechaza referencias inexistentes. |
+| HU-028 Consultar historial de mantenimientos | Integración | Verifica el orden cronológico y evita consultar activos de otros edificios. |
+| HU-029 Actualizar estado del mantenimiento | Escenario | Recorre los estados permitidos y rechaza transiciones inválidas. |
+| HU-030 Generar alertas de mantenimiento | Unitaria e integración | Comprueba anticipación, duplicados y atención de alertas. |
+| HU-031 Comparar cotizaciones de mantenimiento | Integración | Verifica proveedor, valor, alcance y condiciones de las cotizaciones. |
+| HU-032 Comparar cotizaciones de seguros | Integración | Valida primas, vigencias y comparación de cotizaciones. |
+| HU-033 Registrar póliza | Unitaria e integración | Comprueba todos los datos de la póliza y rechaza fechas inválidas o duplicados. |
+| HU-034 Asociar póliza con activos | Integración de contrato | Comprueba la asociación de activos y el aislamiento entre edificios. |
+| HU-035 Actualizar póliza | Integración de contrato | Verifica actualización, permisos y registro de auditoría. |
+| HU-036 Consultar pólizas | Integración de contrato | Comprueba filtros por aseguradora, estado y vencimiento. |
+| HU-037 Alertar vencimiento de póliza | Propiedades e integración | Valida días de anticipación, fechas límite, año bisiesto y zona horaria de Colombia. |
+| HU-038 Registrar reclamación | Integración y seguridad | Verifica póliza, activos, documentos, permisos y restricciones de archivos. |
+| HU-039 Consultar historial de reclamaciones | Integración y seguridad | Comprueba filtros, resultados, indemnización, documentos y acceso por edificio. |
+
+### Cobertura por historia
+
+| Historia | Caso correcto | Caso alternativo |
+|---|---|---|
+| HU-023 | CP-023-01 registra el mantenimiento. | CP-023-02 rechaza un activo inexistente. |
+| HU-024 | CP-024-01 calcula la próxima fecha. | CP-024-02 rechaza frecuencia en un correctivo. |
+| HU-025 | CP-025-01 registra falla, causa y acciones. | CP-025-02 rechaza datos obligatorios vacíos. |
+| HU-026 | CP-026-01 registra costos válidos. | CP-026-02 rechaza costos negativos. |
+| HU-027 | CP-027-01 registra el proveedor. | CP-027-02 rechaza un proveedor inexistente. |
+| HU-028 | CP-028-01 ordena el historial. | CP-028-02 impide consultar otro edificio. |
+| HU-029 | CP-029-01 conserva estado, usuario y fecha. | CP-029-02 rechaza una transición inválida. |
+| HU-030 | CP-030-01 genera una sola alerta. | CP-030-02 impide atenderla dos veces. |
+| HU-031 | CP-031-01 registra una cotización. | CP-031-02 rechaza un proveedor inexistente. |
+| HU-032 | CP-032-01 registra una cotización de seguro. | CP-032-02 rechaza una vigencia invertida. |
+| HU-033 | CP-033-01 registra la póliza. | CP-033-02 rechaza fechas inválidas. |
+| HU-034 | CP-034-01 asocia activos. | CP-034-02 rechaza activos de otro edificio. |
+| HU-035 | CP-035-01 actualiza y audita. | CP-035-02 rechaza fechas o accesos inválidos. |
+| HU-036 | CP-036-01 combina los filtros. | CP-036-02 rechaza filtros inválidos. |
+| HU-037 | CP-037-01 configura y clasifica alertas. | CP-037-02 valida límites y valores inválidos. |
+| HU-038 | CP-038-01 registra reclamación y documentos. | CP-038-02 rechaza relaciones de otro edificio. |
+| HU-039 | CP-039-01 muestra resultado e indemnización. | CP-039-02 rechaza fechas inválidas. |
+
+### Ejecución
+
+Los comandos utilizados fueron:
+
+```powershell
+docker compose up -d mysql
+npm.cmd test
+
+## 11. Consideraciones finales
 
 El protocolo busca evaluar si el sistema responde a las necesidades del administrador del edificio y si permite ejecutar de manera comprensible los procesos que normalmente requieren consultar, registrar, actualizar y analizar información administrativa y financiera.
 
