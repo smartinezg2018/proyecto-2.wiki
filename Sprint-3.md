@@ -250,3 +250,450 @@ Después de identificar y evaluar los riesgos, se establecen estrategias orienta
 La implementación de estas estrategias permitirá establecer un proceso de gestión preventiva y correctiva de riesgos. Se dará prioridad a las acciones relacionadas con la protección de los datos de los edificios, la disponibilidad del servicio y la integridad de la información financiera, debido a que representan aspectos fundamentales para la confianza de los clientes y la continuidad del negocio.
 
 Finalmente, los riesgos deberán revisarse periódicamente durante la operación de la plataforma y cada vez que se incorporen nuevos módulos, edificios o integraciones externas. De esta manera, el inventario y las estrategias de mitigación podrán actualizarse de acuerdo con la evolución del producto y las necesidades del mercado.
+
+
+***
+
+# 3. Viabilidad del Proyecto
+
+## 3.1. Análisis de Viabilidad
+
+El proyecto propone desarrollar una plataforma web para la gestión administrativa y financiera de edificios y conjuntos residenciales, centralizando procesos que tradicionalmente se realizan mediante herramientas independientes o procedimientos manuales.
+
+A partir del alcance funcional definido, la arquitectura tecnológica propuesta y el modelo de negocio establecido, se realiza el siguiente análisis de viabilidad.
+
+### Viabilidad Técnica
+
+El proyecto es técnicamente viable debido a que utiliza tecnologías consolidadas y ampliamente utilizadas en el desarrollo de aplicaciones web, como React para la interfaz de usuario, Node.js para el procesamiento de la lógica de negocio y MySQL para la administración de los datos.
+
+La arquitectura monolítica propuesta facilita la integración inicial de los módulos y permite centralizar las reglas de negocio y el acceso a la información. Además, el uso de una base de datos relacional permite mantener la integridad de los datos administrativos, financieros y operativos de cada edificio.
+
+El backlog contempla siete áreas funcionales principales: administración y acceso, activos, mantenimientos, seguros, facturación y recaudo, presupuesto y proyectos. Esta organización permite desarrollar el sistema de manera modular desde el punto de vista funcional, facilitando la incorporación progresiva de nuevas capacidades.
+
+Para su comercialización como servicio SaaS, será necesario implementar mecanismos de separación de información entre edificios, autenticación segura, gestión de permisos, copias de seguridad y monitoreo de infraestructura. Estos elementos son fundamentales para garantizar la confidencialidad, integridad y disponibilidad de la información de los diferentes clientes.
+
+Por otra parte, la utilización de servicios de alojamiento en la nube permite que la aplicación sea accesible desde diferentes ubicaciones sin requerir instalaciones locales en los equipos de los usuarios. La infraestructura podrá ampliarse progresivamente conforme aumente la cantidad de edificios registrados.
+
+En consecuencia, las tecnologías seleccionadas ofrecen una base adecuada para desarrollar, mantener y evolucionar el producto. No obstante, el crecimiento comercial requerirá validar el rendimiento de la arquitectura mediante pruebas de carga y evaluaciones de seguridad.
+
+### Viabilidad Operativa
+
+Desde el punto de vista operativo, el proyecto responde a una necesidad concreta de las administraciones de edificios residenciales: centralizar la información y facilitar el control de las actividades administrativas, financieras y operativas.
+
+La plataforma permite organizar procesos como el registro de activos, la programación de mantenimientos, la administración de pólizas, la generación de facturas, el seguimiento de cartera, la elaboración de presupuestos y el control de proyectos.
+
+La centralización de estos procesos proporciona beneficios como:
+
+- Reducción de la dependencia de archivos y registros independientes.
+- Mayor facilidad para consultar y actualizar información.
+- Mejor seguimiento de los activos y sus intervenciones.
+- Mayor control sobre las obligaciones financieras de cada edificio.
+- Disponibilidad de información organizada para apoyar la toma de decisiones.
+- Mejor trazabilidad de las operaciones administrativas.
+
+El sistema está orientado principalmente al administrador del edificio, quien será el responsable de utilizar sus diferentes módulos. La administración de usuarios, perfiles y permisos permitirá establecer controles de acceso de acuerdo con las necesidades de cada organización.
+
+Adicionalmente, el modelo SaaS permite ofrecer la solución a diferentes edificios sin necesidad de desarrollar una aplicación independiente para cada cliente. Esto facilita la distribución del producto, el mantenimiento centralizado y la implementación de actualizaciones.
+
+Sin embargo, su adopción dependerá de factores como la facilidad de uso, la capacitación de los administradores, la calidad del soporte técnico y la capacidad del sistema para adaptarse a los procedimientos de cada copropiedad.
+
+Por lo anterior, se considera que el proyecto es operativamente viable, siempre que se acompañe su implementación con documentación, capacitación y mecanismos de soporte para los clientes.
+
+### Viabilidad Económica y Financiera
+
+La viabilidad económica se analiza a partir del modelo de comercialización por suscripción mensual, mediante el cual cada edificio paga por utilizar la plataforma.
+
+De acuerdo con el presupuesto estimado, el proyecto requiere una inversión preoperacional aproximada de **$215.069.250 COP**, correspondiente al desarrollo de una versión comercial profesional, adquisición de equipos, contratación de personal, infraestructura tecnológica, registro de propiedad intelectual y actividades de lanzamiento.
+
+Para su operación se estima un costo fijo mensual de **$10.100.000 COP** y un costo variable promedio de **$54.000 COP por edificio suscrito**.
+
+Se propone un ingreso mensual promedio de **$249.000 COP por edificio**, considerando los planes comerciales definidos.
+
+A partir de estos valores se obtiene la siguiente estimación:
+
+| CONCEPTO | VALOR |
+|---|---:|
+| Inversión inicial estimada | $215.069.250 |
+| Costos fijos mensuales | $10.100.000 |
+| Ingreso promedio mensual por edificio | $249.000 |
+| Costo variable mensual por edificio | $54.000 |
+| Contribución mensual por edificio | $195.000 |
+| Cantidad aproximada de edificios para alcanzar el punto de equilibrio operativo | 52 |
+
+Con estas condiciones, el proyecto necesitaría aproximadamente 52 edificios suscritos para cubrir sus costos operativos mensuales.
+
+Como escenario ilustrativo, con 100 edificios suscritos se obtendría:
+
+| CONCEPTO | VALOR MENSUAL |
+|---|---:|
+| Ingresos por suscripciones | $24.900.000 |
+| Costos variables | $5.400.000 |
+| Costos fijos | $10.100.000 |
+| **Resultado operativo estimado** | **$9.400.000** |
+
+Este resultado permitiría generar recursos para recuperar progresivamente la inversión inicial, financiar mejoras tecnológicas y ampliar la operación comercial. Bajo este escenario estable de 100 edificios, la recuperación de la inversión inicial tomaría aproximadamente 23 meses adicionales, sin considerar impuestos, costos financieros ni variaciones durante el crecimiento comercial.
+
+Es importante señalar que estas cifras corresponden a estimaciones de planificación y no a resultados financieros reales. Su cumplimiento dependerá de la capacidad de conseguir clientes, conservar las suscripciones y mantener los costos operativos dentro de los valores proyectados.
+
+En términos económicos, el modelo es potencialmente viable, debido a que permite generar ingresos recurrentes y aumentar la rentabilidad a medida que crece la cantidad de edificios registrados.
+
+## 3.2. Conclusión de Viabilidad
+
+A partir del análisis realizado, se concluye que el proyecto es **técnica y operativamente viable**, ya que utiliza tecnologías apropiadas para el desarrollo de aplicaciones web, responde a necesidades identificadas en la administración de edificios residenciales y permite centralizar procesos administrativos y financieros en una única plataforma.
+
+La arquitectura propuesta y el modelo de comercialización SaaS ofrecen posibilidades de crecimiento y evolución, permitiendo atender diferentes edificios mediante una infraestructura compartida y una gestión centralizada del producto.
+
+Desde el punto de vista financiero, el proyecto presenta una oportunidad de negocio sustentada en ingresos recurrentes por suscripción. Sin embargo, su sostenibilidad dependerá de alcanzar una base mínima de aproximadamente 52 edificios suscritos para cubrir los costos operativos estimados y posteriormente incrementar la cantidad de clientes para recuperar la inversión inicial y generar utilidades.
+
+Aunque la inversión requerida para desarrollar una versión comercial profesional es considerable, los beneficios potenciales de la automatización, la centralización de la información y la posibilidad de comercializar el sistema a múltiples copropiedades respaldan la oportunidad de negocio.
+
+Por lo tanto, se considera que el proyecto es **viable y tiene potencial de comercialización**, siempre que se complete la validación técnica, se garantice la seguridad de la información, se realicen pruebas con usuarios reales y se implemente una estrategia comercial que permita alcanzar el punto de equilibrio.
+
+---
+
+# Informe de Cierre del Proyecto
+
+## 1. Resumen Ejecutivo de las Funcionalidades Finales
+
+El proyecto tiene como objetivo desarrollar una plataforma web para la gestión administrativa y financiera de edificios residenciales, permitiendo centralizar la información y optimizar los principales procesos de una copropiedad.
+
+El alcance funcional se organizó en siete épicas, que agrupan las historias de usuario y los subrequisitos definidos para la solución.
+
+A continuación, se presenta el resumen de las funcionalidades contempladas en el producto:
+
+### 1.1. Administración y Acceso
+
+Este módulo permite administrar los edificios registrados en la plataforma y controlar el acceso de los usuarios a la información correspondiente.
+
+Entre sus funcionalidades se encuentran:
+
+- Registro, consulta y actualización de edificios.
+- Creación y administración de perfiles de usuario.
+- Registro de usuarios administrativos.
+- Asignación de roles, permisos y edificios.
+- Inicio y cierre de sesión.
+- Consulta de registros de auditoría.
+- Registro de apartamentos y unidades residenciales.
+- Asociación de propietarios o responsables a las unidades.
+
+Estas funcionalidades permiten establecer una estructura administrativa que facilita la gestión independiente de diferentes edificios desde una misma plataforma.
+
+### 1.2. Gestión de Activos
+
+Este módulo está orientado al control del inventario de bienes pertenecientes a cada edificio.
+
+Sus funcionalidades contempladas incluyen:
+
+- Registro y consulta de activos.
+- Actualización de información y estados.
+- Clasificación de activos por tipo.
+- Registro de proveedores.
+- Registro de costos de adquisición.
+- Consulta de costos relacionados con reparaciones, mejoras y mantenimientos.
+- Consulta del detalle y del historial de modificaciones de cada activo.
+- Búsqueda y filtrado de activos por diferentes criterios.
+
+Con este módulo se busca mantener un inventario organizado y facilitar el seguimiento de los bienes de cada copropiedad.
+
+### 1.3. Gestión de Mantenimientos
+
+Este módulo permite administrar las intervenciones realizadas sobre los activos y planificar las actividades necesarias para conservarlos en condiciones adecuadas.
+
+Entre sus funcionalidades se encuentran:
+
+- Registro de mantenimientos preventivos y correctivos.
+- Programación de mantenimientos periódicos.
+- Registro de costos estimados y reales.
+- Asociación de proveedores responsables.
+- Consulta del historial de intervenciones.
+- Actualización del estado de los mantenimientos.
+- Generación de alertas para actividades próximas.
+- Registro y comparación de cotizaciones.
+
+Su propósito es mejorar la planificación de las intervenciones y mantener la trazabilidad de las actividades realizadas sobre los activos.
+
+### 1.4. Gestión de Seguros y Pólizas
+
+Este módulo permite administrar las pólizas contratadas por los edificios y realizar seguimiento a sus condiciones y vigencias.
+
+Las funcionalidades contempladas son:
+
+- Registro y consulta de pólizas.
+- Actualización de información de las aseguradoras y coberturas.
+- Asociación de pólizas con los activos protegidos.
+- Comparación de cotizaciones de seguros.
+- Generación de alertas de vencimiento.
+- Registro y consulta de reclamaciones ante aseguradoras.
+- Consulta del historial de reclamaciones e indemnizaciones.
+
+De esta manera, se facilita el control de las coberturas y la planificación de las renovaciones de las pólizas.
+
+### 1.5. Facturación y Recaudo
+
+Este módulo concentra los procesos de facturación, registro de pagos y administración de cartera de los apartamentos.
+
+Entre las funcionalidades definidas se encuentran:
+
+- Generación de facturas ordinarias de administración.
+- Generación de cuotas extraordinarias.
+- Generación de cobros retroactivos.
+- Registro de pagos recibidos.
+- Aplicación automática o manual de pagos a facturas.
+- Actualización de estados y saldos de facturación.
+- Consulta de cartera por apartamento.
+- Consulta del historial de facturación.
+- Generación de recibos de caja.
+- Cálculo de intereses de mora.
+- Separación de capital e intereses para evitar la capitalización de estos últimos.
+- Generación de colillas de pago.
+
+Este módulo busca facilitar el control de las obligaciones económicas de los residentes y proporcionar información organizada sobre los ingresos y los saldos pendientes de cada edificio.
+
+### 1.6. Gestión Presupuestal
+
+Este módulo permite elaborar presupuestos anuales y realizar seguimiento a la ejecución de los recursos de cada edificio.
+
+Sus funcionalidades contempladas incluyen:
+
+- Elaboración de presupuestos utilizando como referencia la ejecución del periodo anterior.
+- Aplicación de incrementos porcentuales a las partidas presupuestales.
+- Registro de presupuestos anuales.
+- Administración de partidas de ingresos y gastos.
+- Registro de la ejecución presupuestal.
+- Comparación entre el presupuesto aprobado y los valores ejecutados.
+- Identificación de desviaciones y sobreejecuciones.
+- Generación de reportes presupuestales.
+
+Con estas funcionalidades se busca mejorar la planificación financiera y facilitar el control de los recursos de las copropiedades.
+
+### 1.7. Gestión de Proyectos
+
+Este módulo permite realizar seguimiento a los proyectos aprobados por cada edificio, desde su registro inicial hasta su finalización.
+
+Entre las funcionalidades definidas se encuentran:
+
+- Registro de proyectos y sus características.
+- Registro de cotizaciones de diferentes proveedores.
+- Comparación de propuestas económicas y técnicas.
+- Selección y justificación de la cotización elegida.
+- Registro de avances físicos y financieros.
+- Consulta del historial de proyectos.
+- Registro de costos y evidencias.
+- Cierre de proyectos y documentación de sus resultados.
+
+Su finalidad es facilitar el control de las iniciativas de inversión y conservar un historial organizado de los proyectos realizados.
+
+### Resumen general del alcance funcional
+
+| ÉPICA | MÓDULO | HISTORIAS DE USUARIO |
+|---|---|---:|
+| EP-01 | Administración y acceso | 11 |
+| EP-02 | Activos | 11 |
+| EP-03 | Mantenimientos | 9 |
+| EP-04 | Seguros | 8 |
+| EP-05 | Facturación y recaudo | 12 |
+| EP-06 | Presupuesto | 6 |
+| EP-07 | Proyectos | 6 |
+| **TOTAL** | **7 módulos** | **63** |
+
+El alcance funcional definido proporciona una cobertura amplia de los principales procesos administrativos y financieros de un edificio residencial.
+
+**Nota sobre el estado de implementación:** este resumen corresponde a las funcionalidades especificadas en el backlog. El archivo de historias de usuario no contiene un registro de cuáles fueron efectivamente implementadas y validadas al finalizar el Sprint 3. Por lo tanto, la confirmación del cumplimiento de cada funcionalidad debe realizarse con los estados finales de las historias y las evidencias del producto.
+
+---
+
+## 2. Evidencias de Pruebas y Calidad
+
+La calidad del producto debe evaluarse mediante pruebas que permitan verificar el cumplimiento de los requerimientos, la estabilidad de las funcionalidades y la facilidad de uso de la plataforma.
+
+Para este proyecto se consideran cuatro áreas principales de validación: pruebas funcionales, pruebas automatizadas, pruebas de usabilidad y pruebas de seguridad.
+
+### 2.1. Pruebas Funcionales
+
+Las pruebas funcionales tienen como objetivo comprobar que las funcionalidades de la aplicación respondan correctamente a los requerimientos establecidos en las historias de usuario.
+
+Se deben considerar especialmente los siguientes procesos:
+
+- Registro, consulta y actualización de edificios y activos.
+- Validación de credenciales y permisos de acceso.
+- Registro y seguimiento de mantenimientos.
+- Administración de pólizas y alertas de vencimiento.
+- Generación de facturas y registro de pagos.
+- Aplicación de pagos y actualización de cartera.
+- Cálculo de intereses de mora.
+- Elaboración y seguimiento de presupuestos.
+- Registro y cierre de proyectos.
+
+Estas pruebas permiten comprobar que las operaciones principales se ejecuten de acuerdo con las reglas de negocio definidas.
+
+**Evidencia de cierre requerida:** casos de prueba diseñados, resultados de ejecución, capturas de pantalla y registro de errores encontrados y corregidos.
+
+### 2.2. Pruebas Automatizadas
+
+Las pruebas automatizadas tienen como propósito verificar el comportamiento de los componentes y procesos del sistema de manera repetible, facilitando la detección de errores durante el desarrollo y mantenimiento.
+
+Se recomienda priorizar la automatización de los procesos que involucran reglas de negocio sensibles, especialmente:
+
+- Autenticación y control de permisos.
+- Validación de información registrada.
+- Cálculos de facturación y cartera.
+- Aplicación de pagos.
+- Cálculo de intereses de mora.
+- Actualización de saldos y ejecución presupuestal.
+- Separación de información entre diferentes edificios.
+
+La automatización de estos escenarios permite reducir errores asociados a modificaciones futuras y mejorar la confiabilidad del sistema.
+
+**Evidencia de cierre requerida:** resultados de ejecución de las pruebas automatizadas, cantidad de pruebas aprobadas y fallidas, y registro de defectos corregidos.
+
+### 2.3. Pruebas de Usabilidad
+
+Las pruebas de usabilidad tienen como objetivo evaluar si el administrador de un edificio puede utilizar la plataforma de manera sencilla, intuitiva y eficiente.
+
+Se recomienda validar tareas representativas de los principales módulos, por ejemplo:
+
+- Iniciar sesión y acceder al panel principal.
+- Registrar un nuevo activo.
+- Programar un mantenimiento.
+- Consultar una póliza y su fecha de vencimiento.
+- Generar una factura.
+- Registrar y aplicar un pago.
+- Consultar la ejecución presupuestal.
+- Registrar un proyecto y actualizar su avance.
+
+Durante estas pruebas se deben recopilar observaciones sobre la facilidad de navegación, comprensión de los formularios, claridad de los mensajes, tiempo de ejecución de las tareas y satisfacción general del usuario.
+
+**Evidencia de cierre requerida:** protocolo de pruebas, participantes, resultados de las tareas, tiempos registrados, errores observados y conclusiones de los usuarios.
+
+### 2.4. Pruebas de Seguridad
+
+Debido a que la aplicación manejará información administrativa y financiera de diferentes edificios, es necesario validar los mecanismos de autenticación, autorización y separación de información.
+
+Se deben verificar especialmente los siguientes aspectos:
+
+- Protección de las credenciales de acceso.
+- Restricción de funcionalidades según los permisos asignados.
+- Imposibilidad de acceder a información de edificios no autorizados.
+- Protección de las operaciones de modificación y eliminación.
+- Registro de las operaciones auditables.
+- Protección de las comunicaciones y de la información almacenada.
+
+La verificación de estos aspectos es especialmente importante para una plataforma comercializada bajo un modelo SaaS.
+
+### Estado de las evidencias
+
+Con la documentación disponible se cuenta con la definición de las historias de usuario y sus correspondientes subrequisitos, pero no se han suministrado resultados de ejecución de pruebas, reportes automatizados ni resultados de las sesiones de usabilidad.
+
+Por esta razón, estos elementos deben documentarse mediante las evidencias obtenidas durante la validación real del producto, evitando presentar resultados no comprobados.
+
+---
+
+## 3. Informe Final de Riesgos
+
+Durante el análisis del proyecto se identificaron riesgos relacionados con la infraestructura tecnológica, la seguridad de la información, los procesos financieros, la adopción del sistema y la sostenibilidad comercial.
+
+Los principales riesgos identificados fueron:
+
+- Indisponibilidad de la plataforma.
+- Pérdida o corrupción de información.
+- Ataques informáticos y accesos no autorizados.
+- Filtración de información entre edificios.
+- Incumplimiento de normas de protección de datos.
+- Errores en los procesos financieros.
+- Problemas de rendimiento y escalabilidad.
+- Baja adopción del sistema.
+- Retrasos y sobrecostos en el desarrollo.
+- Dependencia de proveedores externos.
+
+Para controlar estos riesgos se plantearon estrategias relacionadas con la implementación de copias de seguridad, autenticación segura, control de permisos, pruebas automatizadas, validaciones financieras, monitoreo de infraestructura y capacitación de los administradores.
+
+### Evaluación del riesgo residual
+
+El riesgo residual corresponde al nivel de exposición que permanece después de implementar las estrategias de mitigación.
+
+La siguiente tabla presenta los niveles residuales objetivo que se propone alcanzar una vez que las medidas de control hayan sido implementadas y verificadas:
+
+| CÓDIGO | RIESGO | NIVEL RESIDUAL OBJETIVO | CONDICIÓN PARA SU ACEPTACIÓN |
+|---|---|---|---|
+| R1 | Indisponibilidad de la plataforma | Moderado | Contar con monitoreo, mecanismos de recuperación y procedimientos de contingencia. |
+| R2 | Pérdida o corrupción de información | Moderado | Disponer de respaldos automáticos y pruebas satisfactorias de restauración. |
+| R3 | Ataques informáticos | Moderado | Mantener controles de seguridad, autenticación y revisiones periódicas de vulnerabilidades. |
+| R4 | Filtración de información entre edificios | Moderado | Verificar mediante pruebas que los datos de cada edificio estén correctamente aislados. |
+| R5 | Incumplimiento de normas de protección de datos | Moderado | Contar con políticas de tratamiento de datos y revisión de cumplimiento normativo. |
+| R6 | Errores en los procesos financieros | Bajo | Validar los cálculos mediante pruebas funcionales y automatizadas. |
+| R7 | Problemas de rendimiento y escalabilidad | Bajo | Realizar pruebas de carga y monitorear el consumo de recursos. |
+| R8 | Baja adopción del sistema | Moderado | Ofrecer capacitación, acompañamiento y soporte a los administradores. |
+| R9 | Retrasos y sobrecostos en el desarrollo | Moderado | Mantener el alcance priorizado y realizar seguimiento al cronograma y presupuesto. |
+| R10 | Dependencia de proveedores externos | Bajo | Mantener alternativas de migración y respaldos exportables. |
+
+**Criterio de aceptación:** se propone tolerar los riesgos residuales clasificados como moderados o inferiores, siempre que existan controles activos y responsables asignados. Los riesgos altos o extremos deberán contar con acciones correctivas antes de considerar la operación comercial como adecuadamente controlada.
+
+La clasificación anterior constituye un objetivo de gestión y no una medición comprobada del estado final de los riesgos. Para establecer el riesgo residual real será necesario verificar la implementación y efectividad de las estrategias de mitigación.
+
+---
+
+## 4. Métricas y Recomendaciones
+
+### 4.1. Métricas de Seguimiento
+
+Para evaluar el desempeño del sistema y su evolución después de la entrega se proponen los siguientes indicadores:
+
+| INDICADOR | DESCRIPCIÓN | PROPÓSITO |
+|---|---|---|
+| Cumplimiento del backlog | Porcentaje de historias de usuario terminadas respecto al total de historias definidas. | Medir el cumplimiento del alcance funcional. |
+| Tasa de aprobación de pruebas | Porcentaje de casos de prueba aprobados sobre el total de casos ejecutados. | Evaluar la calidad funcional del producto. |
+| Defectos críticos abiertos | Cantidad de errores críticos pendientes de resolución. | Controlar la estabilidad de la aplicación. |
+| Disponibilidad del sistema | Porcentaje de tiempo en que la plataforma permanece accesible. | Evaluar la continuidad del servicio. |
+| Tiempo de respuesta | Tiempo promedio requerido para completar las operaciones principales. | Evaluar el rendimiento del sistema. |
+| Satisfacción del usuario | Valoración obtenida mediante encuestas después de utilizar la plataforma. | Medir la experiencia de los administradores. |
+| Edificios registrados | Cantidad de copropiedades que utilizan activamente la plataforma. | Medir el crecimiento comercial. |
+| Ingresos recurrentes mensuales | Ingresos obtenidos mediante las suscripciones activas. | Evaluar la sostenibilidad financiera. |
+| Tasa de retención de clientes | Porcentaje de edificios que mantienen activa su suscripción. | Evaluar la permanencia de los clientes. |
+
+Como metas iniciales para la operación comercial se recomienda alcanzar una disponibilidad mensual mínima del 99,5%, mantener en cero los defectos críticos abiertos antes de liberar versiones a producción y conseguir una aprobación del 100% de los casos de prueba críticos.
+
+Estas metas son objetivos propuestos para el seguimiento futuro y no resultados obtenidos durante el desarrollo.
+
+### 4.2. Recomendaciones Finales
+
+A partir del alcance definido y del análisis realizado se establecen las siguientes recomendaciones:
+
+**1. Fortalecer la seguridad de la información.**
+
+Implementar y verificar mecanismos de autenticación, control de permisos, cifrado y aislamiento de los datos de cada edificio. Este aspecto debe considerarse prioritario debido a la naturaleza administrativa y financiera de la información gestionada.
+
+**2. Consolidar las pruebas automatizadas.**
+
+Mantener pruebas automatizadas sobre los procesos financieros, administrativos y de seguridad para reducir la posibilidad de errores en futuras actualizaciones.
+
+**3. Realizar pruebas con administradores reales.**
+
+Validar periódicamente la facilidad de uso del sistema con personas que representen al público objetivo. Sus observaciones permitirán identificar oportunidades de mejora en la navegación y en los procesos de la aplicación.
+
+**4. Fortalecer la infraestructura tecnológica.**
+
+Implementar monitoreo, copias de seguridad, procedimientos de recuperación y pruebas de rendimiento que permitan garantizar la continuidad del servicio.
+
+**5. Validar el modelo de comercialización.**
+
+Realizar pruebas piloto con edificios residenciales, evaluar la disposición de pago de los administradores y ajustar los planes comerciales de acuerdo con las necesidades identificadas.
+
+**6. Mantener actualizado el backlog.**
+
+Registrar el estado real de cada historia de usuario, documentar los defectos pendientes y priorizar las funcionalidades que aporten mayor valor al producto.
+
+**7. Planificar la evolución del producto.**
+
+Considerar futuras mejoras relacionadas con integraciones bancarias, notificaciones automáticas, generación de reportes avanzados y ampliación de los mecanismos de administración financiera.
+
+### Conclusión del Informe de Cierre
+
+El proyecto establece las bases de una solución tecnológica orientada a mejorar la administración de edificios residenciales mediante la centralización de sus procesos operativos y financieros.
+
+El alcance funcional definido comprende siete módulos que cubren desde la administración de activos y mantenimientos hasta la facturación, cartera, presupuesto y seguimiento de proyectos.
+
+La solución presenta potencial de evolución y comercialización mediante un modelo SaaS, permitiendo atender diferentes copropiedades desde una infraestructura compartida y generar ingresos recurrentes.
+
+Para consolidar su transición hacia un producto comercial será fundamental completar la validación funcional, automatizar las pruebas críticas, garantizar la seguridad de la información y recopilar retroalimentación de los usuarios finales.
+
+En conclusión, el proyecto proporciona una base funcional y tecnológica para continuar desarrollando una plataforma integral de gestión administrativa de edificios, cuya evolución deberá enfocarse en la calidad, confiabilidad, seguridad y sostenibilidad operativa.
