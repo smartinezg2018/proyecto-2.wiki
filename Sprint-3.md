@@ -504,87 +504,47 @@ El alcance funcional definido proporciona una cobertura amplia de los principale
 
 ## 2. Evidencias de Pruebas y Calidad
 
-La calidad del producto debe evaluarse mediante pruebas que permitan verificar el cumplimiento de los requerimientos, la estabilidad de las funcionalidades y la facilidad de uso de la plataforma.
+Durante el desarrollo del producto se realizaron pruebas unitarias para verificar el comportamiento de las diferentes unidades de código y comprobar que respondieran correctamente ante los escenarios definidos.
 
-Para este proyecto se consideran cuatro áreas principales de validación: pruebas funcionales, pruebas automatizadas, pruebas de usabilidad y pruebas de seguridad.
+En total, se ejecutaron **más de 60 pruebas unitarias**, constituyendo una primera estrategia de validación de la lógica implementada en los diferentes módulos del sistema.
 
-### 2.1. Pruebas Funcionales
+### 2.1. Pruebas Unitarias
 
-Las pruebas funcionales tienen como objetivo comprobar que las funcionalidades de la aplicación respondan correctamente a los requerimientos establecidos en las historias de usuario.
+Las pruebas unitarias se enfocaron en verificar el comportamiento de componentes, funciones y reglas de negocio desarrolladas para la aplicación.
 
-Se deben considerar especialmente los siguientes procesos:
+Se consideraron especialmente los siguientes procesos:
 
-- Registro, consulta y actualización de edificios y activos.
-- Validación de credenciales y permisos de acceso.
-- Registro y seguimiento de mantenimientos.
-- Administración de pólizas y alertas de vencimiento.
-- Generación de facturas y registro de pagos.
-- Aplicación de pagos y actualización de cartera.
+- Validación de datos en los formularios de registro y actualización.
+- Procesamiento de información de activos y mantenimientos.
+- Validación de datos de pólizas y sus vigencias.
+- Cálculos relacionados con facturación y cartera.
+- Aplicación de pagos y actualización de saldos.
 - Cálculo de intereses de mora.
-- Elaboración y seguimiento de presupuestos.
-- Registro y cierre de proyectos.
+- Operaciones relacionadas con presupuestos.
+- Procesamiento de información de proyectos.
 
-Estas pruebas permiten comprobar que las operaciones principales se ejecuten de acuerdo con las reglas de negocio definidas.
+La ejecución de más de 60 pruebas unitarias permitió verificar diferentes escenarios de funcionamiento y detectar posibles errores durante el desarrollo.
 
-**Evidencia de cierre requerida:** casos de prueba diseñados, resultados de ejecución, capturas de pantalla y registro de errores encontrados y corregidos.
+### 2.2. Resumen de Pruebas Realizadas
 
-### 2.2. Pruebas Automatizadas
+| TIPO DE PRUEBA | CANTIDAD / ESTADO | RESULTADO DOCUMENTADO |
+|---|---|---|
+| Pruebas unitarias | Más de 60 ejecutadas | Se realizó validación unitaria del código desarrollado. |
+| Pruebas de integración | No reportadas | Sin resultados documentados. |
+| Pruebas funcionales integrales | No reportadas como pruebas independientes | Sin resultados documentados. |
+| Pruebas de usabilidad | No reportadas | Sin resultados documentados. |
+| Pruebas de seguridad | No reportadas | Sin resultados documentados. |
+| Pruebas de rendimiento y carga | No reportadas | Sin resultados documentados. |
 
-Las pruebas automatizadas tienen como propósito verificar el comportamiento de los componentes y procesos del sistema de manera repetible, facilitando la detección de errores durante el desarrollo y mantenimiento.
+### 2.3. Evaluación de Calidad
 
-Se recomienda priorizar la automatización de los procesos que involucran reglas de negocio sensibles, especialmente:
+La implementación de todas las historias de usuario y la ejecución de más de 60 pruebas unitarias representan los principales resultados verificables del proceso de desarrollo y validación del producto.
 
-- Autenticación y control de permisos.
-- Validación de información registrada.
-- Cálculos de facturación y cartera.
-- Aplicación de pagos.
-- Cálculo de intereses de mora.
-- Actualización de saldos y ejecución presupuestal.
-- Separación de información entre diferentes edificios.
+No obstante, las pruebas unitarias no sustituyen las pruebas de integración y de aceptación, ya que estas últimas permiten comprobar el funcionamiento conjunto de los módulos y los flujos completos de interacción del administrador con el sistema.
 
-La automatización de estos escenarios permite reducir errores asociados a modificaciones futuras y mejorar la confiabilidad del sistema.
+Por esta razón, antes de iniciar una operación comercial se recomienda complementar el proceso de calidad con pruebas de integración, validaciones de los procesos financieros, pruebas de seguridad y sesiones de usabilidad con administradores de edificios.
 
-**Evidencia de cierre requerida:** resultados de ejecución de las pruebas automatizadas, cantidad de pruebas aprobadas y fallidas, y registro de defectos corregidos.
-
-### 2.3. Pruebas de Usabilidad
-
-Las pruebas de usabilidad tienen como objetivo evaluar si el administrador de un edificio puede utilizar la plataforma de manera sencilla, intuitiva y eficiente.
-
-Se recomienda validar tareas representativas de los principales módulos, por ejemplo:
-
-- Iniciar sesión y acceder al panel principal.
-- Registrar un nuevo activo.
-- Programar un mantenimiento.
-- Consultar una póliza y su fecha de vencimiento.
-- Generar una factura.
-- Registrar y aplicar un pago.
-- Consultar la ejecución presupuestal.
-- Registrar un proyecto y actualizar su avance.
-
-Durante estas pruebas se deben recopilar observaciones sobre la facilidad de navegación, comprensión de los formularios, claridad de los mensajes, tiempo de ejecución de las tareas y satisfacción general del usuario.
-
-**Evidencia de cierre requerida:** protocolo de pruebas, participantes, resultados de las tareas, tiempos registrados, errores observados y conclusiones de los usuarios.
-
-### 2.4. Pruebas de Seguridad
-
-Debido a que la aplicación manejará información administrativa y financiera de diferentes edificios, es necesario validar los mecanismos de autenticación, autorización y separación de información.
-
-Se deben verificar especialmente los siguientes aspectos:
-
-- Protección de las credenciales de acceso.
-- Restricción de funcionalidades según los permisos asignados.
-- Imposibilidad de acceder a información de edificios no autorizados.
-- Protección de las operaciones de modificación y eliminación.
-- Registro de las operaciones auditables.
-- Protección de las comunicaciones y de la información almacenada.
-
-La verificación de estos aspectos es especialmente importante para una plataforma comercializada bajo un modelo SaaS.
-
-### Estado de las evidencias
-
-Con la documentación disponible se cuenta con la definición de las historias de usuario y sus correspondientes subrequisitos, pero no se han suministrado resultados de ejecución de pruebas, reportes automatizados ni resultados de las sesiones de usabilidad.
-
-Por esta razón, estos elementos deben documentarse mediante las evidencias obtenidas durante la validación real del producto, evitando presentar resultados no comprobados.
+**Evidencias disponibles para la documentación:** listado de historias de usuario completadas, repositorio del código fuente y resultados de ejecución de las más de 60 pruebas unitarias.
 
 ---
 
@@ -607,7 +567,7 @@ Los principales riesgos identificados fueron:
 
 Para controlar estos riesgos se plantearon estrategias relacionadas con la implementación de copias de seguridad, autenticación segura, control de permisos, pruebas automatizadas, validaciones financieras, monitoreo de infraestructura y capacitación de los administradores.
 
-### Evaluación del riesgo residual
+### 3.1. Evaluación del Riesgo Residual
 
 El riesgo residual corresponde al nivel de exposición que permanece después de implementar las estrategias de mitigación.
 
@@ -626,9 +586,11 @@ La siguiente tabla presenta los niveles residuales objetivo que se propone alcan
 | R9 | Retrasos y sobrecostos en el desarrollo | Moderado | Mantener el alcance priorizado y realizar seguimiento al cronograma y presupuesto. |
 | R10 | Dependencia de proveedores externos | Bajo | Mantener alternativas de migración y respaldos exportables. |
 
-**Criterio de aceptación:** se propone tolerar los riesgos residuales clasificados como moderados o inferiores, siempre que existan controles activos y responsables asignados. Los riesgos altos o extremos deberán contar con acciones correctivas antes de considerar la operación comercial como adecuadamente controlada.
+La ejecución de las pruebas unitarias contribuye a reducir la incertidumbre relacionada con errores en unidades individuales de código, pero no permite determinar por sí sola el nivel residual de riesgos asociados a seguridad, infraestructura, integración o rendimiento.
 
-La clasificación anterior constituye un objetivo de gestión y no una medición comprobada del estado final de los riesgos. Para establecer el riesgo residual real será necesario verificar la implementación y efectividad de las estrategias de mitigación.
+Por esta razón, los niveles presentados corresponden a objetivos de gestión y no a una medición certificada del riesgo residual al finalizar el proyecto.
+
+Se recomienda realizar una evaluación adicional antes de la comercialización de la plataforma, verificando la implementación efectiva de cada estrategia de mitigación.
 
 ---
 
@@ -636,35 +598,45 @@ La clasificación anterior constituye un objetivo de gestión y no una medición
 
 ### 4.1. Métricas de Seguimiento
 
-Para evaluar el desempeño del sistema y su evolución después de la entrega se proponen los siguientes indicadores:
+Con base en los resultados del desarrollo y las actividades realizadas, se establecen las siguientes métricas:
 
-| INDICADOR | DESCRIPCIÓN | PROPÓSITO |
+| INDICADOR | RESULTADO | DESCRIPCIÓN |
+|---|---:|---|
+| Épicas definidas | 7 | Áreas funcionales que organizaron el desarrollo. |
+| Historias de usuario definidas | 63 | Requerimientos funcionales establecidos en el backlog. |
+| Historias de usuario implementadas | 63 | Total de historias completadas por el equipo. |
+| Cumplimiento de historias de usuario | 100% | Porcentaje de historias implementadas respecto al total definido. |
+| Subrequisitos definidos | 126 | Requisitos específicos asociados a las historias de usuario. |
+| Pruebas unitarias ejecutadas | Más de 60 | Pruebas realizadas para validar unidades de código. |
+| Tipos de pruebas ejecutadas | 1 | Pruebas unitarias. |
+
+El cumplimiento del 100% de las historias de usuario representa el principal indicador de alcance funcional del proyecto. Por su parte, las más de 60 pruebas unitarias reflejan el esfuerzo realizado para verificar el comportamiento del código implementado.
+
+Para la etapa de operación comercial se recomienda incorporar indicadores adicionales:
+
+| INDICADOR | META PROPUESTA | PROPÓSITO |
 |---|---|---|
-| Cumplimiento del backlog | Porcentaje de historias de usuario terminadas respecto al total de historias definidas. | Medir el cumplimiento del alcance funcional. |
-| Tasa de aprobación de pruebas | Porcentaje de casos de prueba aprobados sobre el total de casos ejecutados. | Evaluar la calidad funcional del producto. |
-| Defectos críticos abiertos | Cantidad de errores críticos pendientes de resolución. | Controlar la estabilidad de la aplicación. |
-| Disponibilidad del sistema | Porcentaje de tiempo en que la plataforma permanece accesible. | Evaluar la continuidad del servicio. |
-| Tiempo de respuesta | Tiempo promedio requerido para completar las operaciones principales. | Evaluar el rendimiento del sistema. |
-| Satisfacción del usuario | Valoración obtenida mediante encuestas después de utilizar la plataforma. | Medir la experiencia de los administradores. |
-| Edificios registrados | Cantidad de copropiedades que utilizan activamente la plataforma. | Medir el crecimiento comercial. |
-| Ingresos recurrentes mensuales | Ingresos obtenidos mediante las suscripciones activas. | Evaluar la sostenibilidad financiera. |
-| Tasa de retención de clientes | Porcentaje de edificios que mantienen activa su suscripción. | Evaluar la permanencia de los clientes. |
+| Disponibilidad del sistema | Mínimo 99,5% mensual | Evaluar la continuidad del servicio. |
+| Defectos críticos abiertos | 0 antes de liberar versiones | Controlar la estabilidad de la aplicación. |
+| Aprobación de pruebas críticas | 100% | Garantizar la validación de los procesos esenciales. |
+| Tiempo de respuesta | Establecer un umbral según pruebas de carga | Evaluar el rendimiento del sistema. |
+| Satisfacción del usuario | Mínimo 85% | Medir la experiencia de los administradores. |
+| Edificios registrados | 52 como objetivo inicial de equilibrio | Evaluar el crecimiento comercial. |
+| Retención de clientes | Medición mensual | Evaluar la permanencia de los clientes. |
 
-Como metas iniciales para la operación comercial se recomienda alcanzar una disponibilidad mensual mínima del 99,5%, mantener en cero los defectos críticos abiertos antes de liberar versiones a producción y conseguir una aprobación del 100% de los casos de prueba críticos.
-
-Estas metas son objetivos propuestos para el seguimiento futuro y no resultados obtenidos durante el desarrollo.
+Estas últimas cifras son metas propuestas para la evolución del producto y no resultados obtenidos durante el desarrollo académico.
 
 ### 4.2. Recomendaciones Finales
 
-A partir del alcance definido y del análisis realizado se establecen las siguientes recomendaciones:
+A partir del alcance desarrollado y del análisis realizado se establecen las siguientes recomendaciones:
 
 **1. Fortalecer la seguridad de la información.**
 
 Implementar y verificar mecanismos de autenticación, control de permisos, cifrado y aislamiento de los datos de cada edificio. Este aspecto debe considerarse prioritario debido a la naturaleza administrativa y financiera de la información gestionada.
 
-**2. Consolidar las pruebas automatizadas.**
+**2. Ampliar la cobertura de pruebas.**
 
-Mantener pruebas automatizadas sobre los procesos financieros, administrativos y de seguridad para reducir la posibilidad de errores en futuras actualizaciones.
+Complementar las pruebas unitarias existentes con pruebas de integración, pruebas de los flujos completos, validaciones de seguridad y pruebas de rendimiento. Esto permitirá identificar errores que no pueden detectarse mediante la validación individual de las unidades de código.
 
 **3. Realizar pruebas con administradores reales.**
 
@@ -680,7 +652,7 @@ Realizar pruebas piloto con edificios residenciales, evaluar la disposición de 
 
 **6. Mantener actualizado el backlog.**
 
-Registrar el estado real de cada historia de usuario, documentar los defectos pendientes y priorizar las funcionalidades que aporten mayor valor al producto.
+Registrar las mejoras identificadas, documentar los defectos pendientes y priorizar las funcionalidades que aporten mayor valor al producto.
 
 **7. Planificar la evolución del producto.**
 
@@ -688,12 +660,12 @@ Considerar futuras mejoras relacionadas con integraciones bancarias, notificacio
 
 ### Conclusión del Informe de Cierre
 
-El proyecto establece las bases de una solución tecnológica orientada a mejorar la administración de edificios residenciales mediante la centralización de sus procesos operativos y financieros.
+El proyecto permitió desarrollar una plataforma de gestión administrativa y financiera para edificios residenciales, completando las 63 historias de usuario definidas y cubriendo siete módulos funcionales principales.
 
-El alcance funcional definido comprende siete módulos que cubren desde la administración de activos y mantenimientos hasta la facturación, cartera, presupuesto y seguimiento de proyectos.
+La solución integra funcionalidades para la administración de edificios, activos, mantenimientos, seguros, facturación, recaudo, presupuestos y proyectos, proporcionando una base tecnológica para centralizar los procesos de gestión de una copropiedad.
 
-La solución presenta potencial de evolución y comercialización mediante un modelo SaaS, permitiendo atender diferentes copropiedades desde una infraestructura compartida y generar ingresos recurrentes.
+Durante el desarrollo se ejecutaron más de 60 pruebas unitarias para verificar el comportamiento de las unidades de código implementadas. Aunque estas pruebas representan una primera validación técnica, se recomienda complementar el proceso de calidad con pruebas de integración, seguridad, rendimiento y usabilidad antes de iniciar una comercialización formal.
 
-Para consolidar su transición hacia un producto comercial será fundamental completar la validación funcional, automatizar las pruebas críticas, garantizar la seguridad de la información y recopilar retroalimentación de los usuarios finales.
+La solución presenta potencial de evolución mediante un modelo SaaS, permitiendo atender diferentes copropiedades desde una infraestructura compartida y generar ingresos recurrentes.
 
-En conclusión, el proyecto proporciona una base funcional y tecnológica para continuar desarrollando una plataforma integral de gestión administrativa de edificios, cuya evolución deberá enfocarse en la calidad, confiabilidad, seguridad y sostenibilidad operativa.
+En conclusión, el proyecto cumple con el alcance funcional definido por el equipo y establece las bases de una solución tecnológica integral para la administración de edificios residenciales. Su evolución hacia un producto comercial deberá enfocarse en fortalecer la calidad, confiabilidad, seguridad y sostenibilidad operativa.
