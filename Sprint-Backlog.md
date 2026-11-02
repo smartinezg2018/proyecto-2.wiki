@@ -28,4 +28,6 @@
 
 ### Sprint 3
 
-[Mira la documentación del Sprint 3 acá](Sprint-3)
+[Mira la primera parte de la documentación del Sprint 3 acá (contiene Caso de Negocio y el Informe de Cierre](Sprint-3)
+
+[Mira la segunda parte de la documentaciónd el Sprint 3 acá (contiene Resultados Pruebas de Usabilidad y Manual de Usuario](Sprint-3.2)
