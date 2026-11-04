@@ -568,7 +568,6 @@ Se ejecutan **3 pruebas de rendimiento identificadas con `PF`**:
 - `PF-BUDGET-01`: reporte de 500 partidas y 5.000 ejecuciones.
 - `PF-PROJECTS-01`: filtrado de un historial de 1.000 proyectos.
 
-Cada prueba debe finalizar en menos de cinco segundos.
 
 #### Validaciones de seguridad
 
@@ -583,7 +582,6 @@ Las pruebas funcionales y de integración comprueban:
 - Restricciones de tamaño.
 - Rechazo de relaciones con recursos de otro edificio.
 
-Estas validaciones no sustituyen una prueba de penetración especializada.
 
 ### 2.2. Resumen de pruebas realizadas
 
@@ -596,11 +594,10 @@ Estas validaciones no sustituyen una prueba de penetración especializada.
 | Seguridad | Validaciones incorporadas en pruebas funcionales y de integración | Aprobadas; no constituyen pentesting |
 | Usabilidad | No existe una suite automática | Pendiente de evaluación manual |
 
-> Las categorías no son excluyentes. Una prueba funcional también puede ser de integración y contener validaciones de seguridad. Por esta razón, las cantidades de la tabla no deben sumarse para obtener el total de 291 pruebas.
 
 ### 2.3. Evaluación de calidad
 
-El resultado de **291 pruebas aprobadas, sin fallos ni omisiones**, evidencia que las reglas de negocio y los contratos automatizados funcionan correctamente en los escenarios cubiertos.
+El resultado de **291 pruebas aprobadas, sin fallos evidencia que las reglas de negocio y los contratos automatizados funcionan correctamente en los escenarios cubiertos.
 
 También se verificó que:
 
