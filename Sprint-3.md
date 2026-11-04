@@ -506,22 +506,14 @@ El alcance funcional definido proporciona una cobertura amplia de los principale
 
 El proyecto cuenta con pruebas automáticas para verificar reglas de negocio, contratos HTTP, persistencia en MySQL, permisos, aislamiento de información por edificio y rendimiento básico.
 
-La ejecución completa se realiza con:
-
-```powershell
-docker compose up -d mysql
-npm.cmd test
-```
 
 ### Resultado general
 
-```text
 Pruebas: 291
 Aprobadas: 291
 Fallidas: 0
 Omitidas: 0
 Suites: 5
-```
 
 ### 2.1. Tipos de pruebas implementadas
 
