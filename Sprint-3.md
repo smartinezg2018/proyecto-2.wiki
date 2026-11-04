@@ -504,47 +504,121 @@ El alcance funcional definido proporciona una cobertura amplia de los principale
 
 ## 2. Evidencias de Pruebas y Calidad
 
-Durante el desarrollo del producto se realizaron pruebas unitarias para verificar el comportamiento de las diferentes unidades de código y comprobar que respondieran correctamente ante los escenarios definidos.
+El proyecto cuenta con pruebas automáticas para verificar reglas de negocio, contratos HTTP, persistencia en MySQL, permisos, aislamiento de información por edificio y rendimiento básico.
 
-En total, se ejecutaron **más de 60 pruebas unitarias**, constituyendo una primera estrategia de validación de la lógica implementada en los diferentes módulos del sistema.
+La ejecución completa se realiza con:
 
-### 2.1. Pruebas Unitarias
+```powershell
+docker compose up -d mysql
+npm.cmd test
+```
 
-Las pruebas unitarias se enfocaron en verificar el comportamiento de componentes, funciones y reglas de negocio desarrolladas para la aplicación.
+### Resultado general
 
-Se consideraron especialmente los siguientes procesos:
+```text
+Pruebas: 291
+Aprobadas: 291
+Fallidas: 0
+Omitidas: 0
+Suites: 5
+```
 
-- Validación de datos en los formularios de registro y actualización.
-- Procesamiento de información de activos y mantenimientos.
-- Validación de datos de pólizas y sus vigencias.
-- Cálculos relacionados con facturación y cartera.
-- Aplicación de pagos y actualización de saldos.
+### 2.1. Tipos de pruebas implementadas
+
+#### Pruebas unitarias
+
+Validan funciones y reglas de negocio de manera aislada mediante repositorios simulados. Cubren:
+
+- Activos y mantenimientos.
+- Proveedores y cotizaciones.
+- Pólizas, reclamaciones y alertas.
+- Facturación, pagos y cartera.
 - Cálculo de intereses de mora.
-- Operaciones relacionadas con presupuestos.
-- Procesamiento de información de proyectos.
+- Presupuestos y reportes.
+- Proyectos, avances y cierres.
+- Usuarios, perfiles, permisos y auditoría.
 
-La ejecución de más de 60 pruebas unitarias permitió verificar diferentes escenarios de funcionamiento y detectar posibles errores durante el desarrollo.
+#### Pruebas de integración
 
-### 2.2. Resumen de Pruebas Realizadas
+Comprueban el funcionamiento conjunto de la API, los casos de uso, los repositorios y MySQL.
 
-| TIPO DE PRUEBA                 | CANTIDAD / ESTADO                         | RESULTADO DOCUMENTADO                                   |
-| ------------------------------ | ----------------------------------------- | ------------------------------------------------------- |
-| Pruebas unitarias              | Más de 60 ejecutadas                      | Se realizó validación unitaria del código desarrollado. |
-| Pruebas de integración         | No reportadas                             | Sin resultados documentados.                            |
-| Pruebas funcionales integrales | No reportadas como pruebas independientes | Sin resultados documentados.                            |
-| Pruebas de usabilidad          | No reportadas                             | Sin resultados documentados.                            |
-| Pruebas de seguridad           | No reportadas                             | Sin resultados documentados.                            |
-| Pruebas de rendimiento y carga | No reportadas                             | Sin resultados documentados.                            |
+Las suites crean bases de datos temporales y las eliminan al finalizar, sin modificar la base local de desarrollo.
 
-### 2.3. Evaluación de Calidad
+Existen **36 casos identificados con `IT`** para facturación, presupuesto y proyectos. También se ejecutan pruebas de integración para autenticación, usuarios, perfiles y seguros.
 
-La implementación de todas las historias de usuario y la ejecución de más de 60 pruebas unitarias representan los principales resultados verificables del proceso de desarrollo y validación del producto.
+#### Pruebas funcionales de API
 
-No obstante, las pruebas unitarias no sustituyen las pruebas de integración y de aceptación, ya que estas últimas permiten comprobar el funcionamiento conjunto de los módulos y los flujos completos de interacción del administrador con el sistema.
+La suite principal contiene **58 casos `CP` trazables a historias de usuario**.
 
-Por esta razón, antes de iniciar una operación comercial se recomienda complementar el proceso de calidad con pruebas de integración, validaciones de los procesos financieros, pruebas de seguridad y sesiones de usabilidad con administradores de edificios.
+Estas pruebas verifican:
 
-**Evidencias disponibles para la documentación:** listado de historias de usuario completadas, repositorio del código fuente y resultados de ejecución de las más de 60 pruebas unitarias.
+- Flujos correctos.
+- Datos inválidos.
+- Registros duplicados.
+- Recursos inexistentes.
+- Usuarios sin permisos.
+- Acceso a información de otros edificios.
+- Persistencia y auditoría de los cambios.
+
+Los últimos casos incorporados son:
+
+| Historia | Caso correcto | Caso alternativo o de seguridad | Estado |
+| --- | --- | --- | --- |
+| HU-034 Asociar póliza con activos | `CP-034-01`: asocia activos y muestra la póliza desde el detalle. | `CP-034-02`: rechaza activos de otro edificio sin guardar cambios parciales. | Aprobado |
+| HU-035 Actualizar póliza | `CP-035-01`: actualiza la póliza y registra auditoría. | `CP-035-02`: rechaza fechas inválidas y usuarios sin acceso. | Aprobado |
+| HU-036 Consultar pólizas | `CP-036-01`: filtra por aseguradora, estado y vencimiento. | `CP-036-02`: rechaza filtros inválidos y el acceso a otro edificio. | Aprobado |
+
+#### Pruebas de rendimiento básico
+
+Se ejecutan **3 pruebas de rendimiento identificadas con `PF`**:
+
+- `PF-BILLING-01`: consulta de cartera con 1.000 apartamentos.
+- `PF-BUDGET-01`: reporte de 500 partidas y 5.000 ejecuciones.
+- `PF-PROJECTS-01`: filtrado de un historial de 1.000 proyectos.
+
+Cada prueba debe finalizar en menos de cinco segundos.
+
+#### Validaciones de seguridad
+
+Las pruebas funcionales y de integración comprueban:
+
+- Autenticación de usuarios.
+- Permisos por funcionalidad.
+- Acceso únicamente a edificios autorizados.
+- Aislamiento de información entre edificios.
+- Consultas SQL parametrizadas.
+- Validación de archivos permitidos.
+- Restricciones de tamaño.
+- Rechazo de relaciones con recursos de otro edificio.
+
+Estas validaciones no sustituyen una prueba de penetración especializada.
+
+### 2.2. Resumen de pruebas realizadas
+
+| Tipo de prueba | Cantidad o cobertura | Resultado |
+| --- | --- | --- |
+| Unitarias | Reglas de negocio de los módulos principales | Aprobadas |
+| Integración HTTP + MySQL | 36 casos `IT` y otras integraciones existentes | Aprobadas |
+| Funcionales de API | 58 casos `CP` relacionados con historias de usuario | Aprobadas |
+| Rendimiento básico | 3 casos `PF` | Aprobadas en menos de 5 segundos |
+| Seguridad | Validaciones incorporadas en pruebas funcionales y de integración | Aprobadas; no constituyen pentesting |
+| Usabilidad | No existe una suite automática | Pendiente de evaluación manual |
+
+> Las categorías no son excluyentes. Una prueba funcional también puede ser de integración y contener validaciones de seguridad. Por esta razón, las cantidades de la tabla no deben sumarse para obtener el total de 291 pruebas.
+
+### 2.3. Evaluación de calidad
+
+El resultado de **291 pruebas aprobadas, sin fallos ni omisiones**, evidencia que las reglas de negocio y los contratos automatizados funcionan correctamente en los escenarios cubiertos.
+
+También se verificó que:
+
+- ESLint finaliza correctamente.
+- Las nuevas pruebas no utilizan la base local de desarrollo.
+- Las bases temporales se eliminan al finalizar.
+- Los casos incluyen escenarios correctos y alternativos.
+- Los permisos y el aislamiento por edificio son validados.
+
+Las pruebas automáticas reducen el riesgo de regresiones, pero deben complementarse con pruebas manuales de usabilidad, revisión exploratoria y pruebas especializadas de seguridad antes de una operación comercial.
 
 ---
 
