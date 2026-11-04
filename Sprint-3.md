@@ -17,47 +17,47 @@ Se consideran los siguientes supuestos:
 
 ### Presupuesto de inversión inicial
 
-| RUBRO | UNIDAD | CANTIDAD | COSTO UNITARIO | SUBTOTAL |
-|---|---|---:|---:|---:|
-| **PERSONAL** | | | | |
-| Product Owner / Analista de negocio (50%, 6 meses) | Mes-persona | 3 | $2.600.000 | $7.800.000 |
-| Scrum Master / Gestor del proyecto (50%, 6 meses) | Mes-persona | 3 | $2.400.000 | $7.200.000 |
-| Tech Lead / Arquitecto de software (6 meses) | Mes-persona | 6 | $8.500.000 | $51.000.000 |
-| Desarrollador frontend (5 meses) | Mes-persona | 5 | $6.500.000 | $32.500.000 |
-| Desarrollador backend (5 meses) | Mes-persona | 5 | $7.000.000 | $35.000.000 |
-| Diseñador UX/UI (50%, 2 meses) | Mes-persona | 1 | $4.800.000 | $4.800.000 |
-| Especialista QA/DevOps (dedicación parcial, 3 meses) | Mes-persona | 2 | $5.200.000 | $10.400.000 |
-| Consultor externo de ciberseguridad | Medio mes | 1 | $8.000.000 | $4.000.000 |
-| **Subtotal personal** | | | | **$152.700.000** |
-| **EQUIPOS** | | | | |
-| Portátiles para desarrollo y pruebas | Unidad | 5 | $4.200.000 | $21.000.000 |
-| Kits de periféricos y accesorios de trabajo | Kit | 5 | $450.000 | $2.250.000 |
-| Sistema de alimentación ininterrumpida (UPS) | Unidad | 1 | $900.000 | $900.000 |
-| **Subtotal equipos** | | | | **$24.150.000** |
-| **LICENCIAS Y ACTIVOS DIGITALES** | | | | |
-| Servicios de nube para desarrollo y pruebas (6 meses) | Mes | 6 | $650.000 | $3.900.000 |
-| Dominio y configuración DNS (anual) | Año | 1 | $180.000 | $180.000 |
-| Licencias de diseño y colaboración (licencia-mes) | Licencia-mes | 6 | $180.000 | $1.080.000 |
-| Herramientas de productividad y correo corporativo (6 usuarios, 6 meses) | Usuario-mes | 36 | $35.000 | $1.260.000 |
-| Herramientas de monitoreo y seguridad | Mes | 6 | $250.000 | $1.500.000 |
-| Servicios de correo transaccional y notificaciones para pruebas | Mes | 6 | $200.000 | $1.200.000 |
-| **Subtotal licencias y activos digitales** | | | | **$9.120.000** |
-| **TRANSPORTE** | | | | |
-| Desplazamientos para reuniones, validaciones y visitas a edificios piloto | Visita | 10 | $150.000 | $1.500.000 |
-| **Subtotal transporte** | | | | **$1.500.000** |
-| **REGISTRO DE PROPIEDAD INTELECTUAL** | | | | |
-| Solicitud de registro de marca ante la SIC (una clase, tarifa general en línea) | Solicitud | 1 | $1.347.500 | $1.347.500 |
-| Asesoría jurídica para revisión de titularidad y propiedad intelectual | Servicio | 1 | $1.200.000 | $1.200.000 |
-| Registro del software ante la Dirección Nacional de Derecho de Autor (DNDA) | Trámite | 1 | $0 | $0 |
-| **Subtotal propiedad intelectual** | | | | **$2.547.500** |
-| **PUBLICIDAD** | | | | |
-| Diseño de identidad de marca y página de presentación comercial | Servicio | 1 | $1.800.000 | $1.800.000 |
-| Producción de video demostrativo y material promocional | Servicio | 1 | $1.200.000 | $1.200.000 |
-| Campaña inicial de publicidad digital | Campaña | 1 | $2.500.000 | $2.500.000 |
-| **Subtotal publicidad** | | | | **$5.500.000** |
-| **Subtotal inversión inicial** | | | | **$195.517.500** |
-| Reserva para imprevistos y contingencias (10%) | Reserva | 1 | $19.551.750 | $19.551.750 |
-| **TOTAL PRESUPUESTO PRE-OPERACIÓN** | | | | **$215.069.250** |
+| RUBRO                                                                           | UNIDAD       | CANTIDAD | COSTO UNITARIO |         SUBTOTAL |
+| ------------------------------------------------------------------------------- | ------------ | -------: | -------------: | ---------------: |
+| **PERSONAL**                                                                    |              |          |                |                  |
+| Product Owner / Analista de negocio (50%, 6 meses)                              | Mes-persona  |        3 |     $2.600.000 |       $7.800.000 |
+| Scrum Master / Gestor del proyecto (50%, 6 meses)                               | Mes-persona  |        3 |     $2.400.000 |       $7.200.000 |
+| Tech Lead / Arquitecto de software (6 meses)                                    | Mes-persona  |        6 |     $8.500.000 |      $51.000.000 |
+| Desarrollador frontend (5 meses)                                                | Mes-persona  |        5 |     $6.500.000 |      $32.500.000 |
+| Desarrollador backend (5 meses)                                                 | Mes-persona  |        5 |     $7.000.000 |      $35.000.000 |
+| Diseñador UX/UI (50%, 2 meses)                                                  | Mes-persona  |        1 |     $4.800.000 |       $4.800.000 |
+| Especialista QA/DevOps (dedicación parcial, 3 meses)                            | Mes-persona  |        2 |     $5.200.000 |      $10.400.000 |
+| Consultor externo de ciberseguridad                                             | Medio mes    |        1 |     $8.000.000 |       $4.000.000 |
+| **Subtotal personal**                                                           |              |          |                | **$152.700.000** |
+| **EQUIPOS**                                                                     |              |          |                |                  |
+| Portátiles para desarrollo y pruebas                                            | Unidad       |        5 |     $4.200.000 |      $21.000.000 |
+| Kits de periféricos y accesorios de trabajo                                     | Kit          |        5 |       $450.000 |       $2.250.000 |
+| Sistema de alimentación ininterrumpida (UPS)                                    | Unidad       |        1 |       $900.000 |         $900.000 |
+| **Subtotal equipos**                                                            |              |          |                |  **$24.150.000** |
+| **LICENCIAS Y ACTIVOS DIGITALES**                                               |              |          |                |                  |
+| Servicios de nube para desarrollo y pruebas (6 meses)                           | Mes          |        6 |       $650.000 |       $3.900.000 |
+| Dominio y configuración DNS (anual)                                             | Año          |        1 |       $180.000 |         $180.000 |
+| Licencias de diseño y colaboración (licencia-mes)                               | Licencia-mes |        6 |       $180.000 |       $1.080.000 |
+| Herramientas de productividad y correo corporativo (6 usuarios, 6 meses)        | Usuario-mes  |       36 |        $35.000 |       $1.260.000 |
+| Herramientas de monitoreo y seguridad                                           | Mes          |        6 |       $250.000 |       $1.500.000 |
+| Servicios de correo transaccional y notificaciones para pruebas                 | Mes          |        6 |       $200.000 |       $1.200.000 |
+| **Subtotal licencias y activos digitales**                                      |              |          |                |   **$9.120.000** |
+| **TRANSPORTE**                                                                  |              |          |                |                  |
+| Desplazamientos para reuniones, validaciones y visitas a edificios piloto       | Visita       |       10 |       $150.000 |       $1.500.000 |
+| **Subtotal transporte**                                                         |              |          |                |   **$1.500.000** |
+| **REGISTRO DE PROPIEDAD INTELECTUAL**                                           |              |          |                |                  |
+| Solicitud de registro de marca ante la SIC (una clase, tarifa general en línea) | Solicitud    |        1 |     $1.347.500 |       $1.347.500 |
+| Asesoría jurídica para revisión de titularidad y propiedad intelectual          | Servicio     |        1 |     $1.200.000 |       $1.200.000 |
+| Registro del software ante la Dirección Nacional de Derecho de Autor (DNDA)     | Trámite      |        1 |             $0 |               $0 |
+| **Subtotal propiedad intelectual**                                              |              |          |                |   **$2.547.500** |
+| **PUBLICIDAD**                                                                  |              |          |                |                  |
+| Diseño de identidad de marca y página de presentación comercial                 | Servicio     |        1 |     $1.800.000 |       $1.800.000 |
+| Producción de video demostrativo y material promocional                         | Servicio     |        1 |     $1.200.000 |       $1.200.000 |
+| Campaña inicial de publicidad digital                                           | Campaña      |        1 |     $2.500.000 |       $2.500.000 |
+| **Subtotal publicidad**                                                         |              |          |                |   **$5.500.000** |
+| **Subtotal inversión inicial**                                                  |              |          |                | **$195.517.500** |
+| Reserva para imprevistos y contingencias (10%)                                  | Reserva      |        1 |    $19.551.750 |      $19.551.750 |
+| **TOTAL PRESUPUESTO PRE-OPERACIÓN**                                             |              |          |                | **$215.069.250** |
 
 El presupuesto preoperacional estimado asciende a **$215.069.250 COP**. Esta inversión permitirá desarrollar una versión comercial del sistema, preparar su infraestructura tecnológica, realizar pruebas de calidad y seguridad, adquirir los recursos necesarios y ejecutar las actividades iniciales de comercialización.
 
@@ -79,16 +79,16 @@ Para mantener el servicio se deben considerar costos fijos, asociados al funcion
 
 Los costos fijos corresponden a los gastos recurrentes necesarios para mantener la infraestructura tecnológica, realizar el mantenimiento del software, atender a los clientes y administrar la operación comercial. Estos costos se presentan como estimaciones mensuales.
 
-| RUBRO | VALOR MENSUAL |
-|---|---:|
-| Infraestructura base en la nube (servidores, base de datos, monitoreo y respaldos) | $1.250.000 |
-| Mantenimiento técnico, actualizaciones y administración de la plataforma | $4.500.000 |
-| Atención al cliente y soporte técnico | $2.400.000 |
-| Gestión comercial y publicidad recurrente | $850.000 |
-| Servicios contables y asesoría administrativa/legal | $450.000 |
-| Licencias de productividad, seguridad y herramientas de trabajo | $450.000 |
-| Conectividad y comunicaciones empresariales | $200.000 |
-| **TOTAL COSTOS FIJOS MENSUALES** | **$10.100.000** |
+| RUBRO                                                                              |   VALOR MENSUAL |
+| ---------------------------------------------------------------------------------- | --------------: |
+| Infraestructura base en la nube (servidores, base de datos, monitoreo y respaldos) |      $1.250.000 |
+| Mantenimiento técnico, actualizaciones y administración de la plataforma           |      $4.500.000 |
+| Atención al cliente y soporte técnico                                              |      $2.400.000 |
+| Gestión comercial y publicidad recurrente                                          |        $850.000 |
+| Servicios contables y asesoría administrativa/legal                                |        $450.000 |
+| Licencias de productividad, seguridad y herramientas de trabajo                    |        $450.000 |
+| Conectividad y comunicaciones empresariales                                        |        $200.000 |
+| **TOTAL COSTOS FIJOS MENSUALES**                                                   | **$10.100.000** |
 
 Se estima que la operación requerirá aproximadamente **$10.100.000 COP mensuales** para mantener el funcionamiento básico de la empresa y de la plataforma.
 
@@ -100,14 +100,14 @@ Los costos variables dependen directamente del número de edificios que utilicen
 
 Para efectos de la estimación, se considera un costo promedio mensual por edificio.
 
-| RUBRO | VALOR POR EDIFICIO / MES |
-|---|---:|
-| Recursos adicionales de procesamiento, base de datos y almacenamiento | $15.000 |
-| Transferencia de datos y respaldos adicionales | $8.000 |
-| Envío de correos electrónicos y notificaciones | $4.000 |
-| Costos promedio de recaudo y procesamiento de pagos | $7.000 |
-| Atención y soporte técnico adicional por cliente | $20.000 |
-| **TOTAL COSTOS VARIABLES MENSUALES POR EDIFICIO** | **$54.000** |
+| RUBRO                                                                 | VALOR POR EDIFICIO / MES |
+| --------------------------------------------------------------------- | -----------------------: |
+| Recursos adicionales de procesamiento, base de datos y almacenamiento |                  $15.000 |
+| Transferencia de datos y respaldos adicionales                        |                   $8.000 |
+| Envío de correos electrónicos y notificaciones                        |                   $4.000 |
+| Costos promedio de recaudo y procesamiento de pagos                   |                   $7.000 |
+| Atención y soporte técnico adicional por cliente                      |                  $20.000 |
+| **TOTAL COSTOS VARIABLES MENSUALES POR EDIFICIO**                     |              **$54.000** |
 
 Adicionalmente, se contempla un costo aproximado de **$120.000 COP por edificio nuevo** para las actividades iniciales de configuración, parametrización, capacitación del administrador y, cuando corresponda, migración de información.
 
@@ -115,11 +115,11 @@ Adicionalmente, se contempla un costo aproximado de **$120.000 COP por edificio 
 
 Se propone establecer una suscripción mensual por edificio, cuyo valor dependerá del tamaño de la copropiedad. Esta modalidad permite generar ingresos recurrentes y facilita que los clientes accedan al sistema sin realizar una inversión inicial elevada.
 
-| PLAN | CARACTERÍSTICAS | PRECIO MENSUAL |
-|---|---|---:|
-| Esencial | Edificios de hasta 50 unidades residenciales. Acceso a los módulos principales. | $199.000 |
-| Estándar | Edificios de 51 a 100 unidades residenciales. Mayor capacidad de almacenamiento y operación. | $299.000 |
-| Empresarial | Edificios de más de 100 unidades residenciales. Precio y condiciones según requerimientos. | Por cotizar |
+| PLAN        | CARACTERÍSTICAS                                                                              | PRECIO MENSUAL |
+| ----------- | -------------------------------------------------------------------------------------------- | -------------: |
+| Esencial    | Edificios de hasta 50 unidades residenciales. Acceso a los módulos principales.              |       $199.000 |
+| Estándar    | Edificios de 51 a 100 unidades residenciales. Mayor capacidad de almacenamiento y operación. |       $299.000 |
+| Empresarial | Edificios de más de 100 unidades residenciales. Precio y condiciones según requerimientos.   |    Por cotizar |
 
 Se propone adicionalmente un pago único de **$250.000 COP por concepto de activación y configuración inicial** de cada edificio.
 
@@ -131,7 +131,7 @@ Considerando los costos fijos mensuales de $10.100.000 COP, se estima que el pun
 
 Este modelo permite que el crecimiento de la cantidad de edificios suscritos incremente los ingresos recurrentes y contribuya a financiar la evolución tecnológica, el mantenimiento y la expansión comercial del producto.
 
-*Nota: Las estimaciones no constituyen cotizaciones comerciales y deberán actualizarse según el proveedor de nube, los servicios contratados, el crecimiento de la plataforma y las condiciones tributarias aplicables.*
+_Nota: Las estimaciones no constituyen cotizaciones comerciales y deberán actualizarse según el proveedor de nube, los servicios contratados, el crecimiento de la plataforma y las condiciones tributarias aplicables._
 
 ---
 
@@ -143,18 +143,18 @@ Debido a que el sistema se plantea como una plataforma web comercializada para d
 
 Para identificar y gestionar estos riesgos se establece el siguiente inventario:
 
-| CÓDIGO | RIESGO | DESCRIPCIÓN |
-|---|---|---|
-| R1 | Indisponibilidad de la plataforma | Una falla en los servicios de alojamiento en la nube, en los servidores o en los servicios de base de datos podría ocasionar la interrupción temporal de la aplicación, impidiendo que los administradores accedan a sus funcionalidades. |
-| R2 | Pérdida o corrupción de información | Errores en la base de datos, fallas durante las actualizaciones, problemas de infraestructura o respaldos defectuosos podrían ocasionar la pérdida parcial o total de información administrativa y financiera de los edificios. |
-| R3 | Ataques informáticos y accesos no autorizados | La explotación de vulnerabilidades, el uso de credenciales comprometidas o la ausencia de controles de seguridad podrían permitir que personas no autorizadas accedan a información confidencial de los edificios. |
-| R4 | Filtración de información entre edificios | Una configuración incorrecta de la arquitectura multi-tenant o de los permisos de acceso podría provocar que un administrador consulte o modifique información perteneciente a otro edificio. |
-| R5 | Incumplimiento de normas de protección de datos | Una gestión inadecuada de los datos personales, financieros y administrativos de los residentes podría generar problemas legales, sanciones y pérdida de confianza por parte de los clientes. |
-| R6 | Errores en los procesos financieros | Fallas en los cálculos de facturación, cartera, ingresos, pagos o ejecución presupuestal podrían producir información financiera incorrecta y afectar las decisiones administrativas de los edificios. |
-| R7 | Problemas de rendimiento y escalabilidad | El incremento del número de edificios, usuarios y registros podría superar la capacidad inicialmente prevista de la infraestructura, ocasionando tiempos de respuesta elevados o interrupciones del servicio. |
-| R8 | Baja adopción del sistema | Los administradores podrían mostrar resistencia al cambio debido a la utilización de procesos manuales anteriores, falta de capacitación o dificultades para adaptarse a la nueva plataforma. |
-| R9 | Retrasos y sobrecostos en el desarrollo | Los cambios frecuentes en los requerimientos, la aparición de errores complejos o una planificación inadecuada podrían incrementar el tiempo y el presupuesto necesarios para completar el producto. |
-| R10 | Dependencia de proveedores externos | Los cambios en los precios, las condiciones de servicio o las características de los proveedores de nube, correo electrónico y otros servicios tecnológicos podrían afectar los costos y la continuidad de la operación. |
+| CÓDIGO | RIESGO                                          | DESCRIPCIÓN                                                                                                                                                                                                                               |
+| ------ | ----------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| R1     | Indisponibilidad de la plataforma               | Una falla en los servicios de alojamiento en la nube, en los servidores o en los servicios de base de datos podría ocasionar la interrupción temporal de la aplicación, impidiendo que los administradores accedan a sus funcionalidades. |
+| R2     | Pérdida o corrupción de información             | Errores en la base de datos, fallas durante las actualizaciones, problemas de infraestructura o respaldos defectuosos podrían ocasionar la pérdida parcial o total de información administrativa y financiera de los edificios.           |
+| R3     | Ataques informáticos y accesos no autorizados   | La explotación de vulnerabilidades, el uso de credenciales comprometidas o la ausencia de controles de seguridad podrían permitir que personas no autorizadas accedan a información confidencial de los edificios.                        |
+| R4     | Filtración de información entre edificios       | Una configuración incorrecta de la arquitectura multi-tenant o de los permisos de acceso podría provocar que un administrador consulte o modifique información perteneciente a otro edificio.                                             |
+| R5     | Incumplimiento de normas de protección de datos | Una gestión inadecuada de los datos personales, financieros y administrativos de los residentes podría generar problemas legales, sanciones y pérdida de confianza por parte de los clientes.                                             |
+| R6     | Errores en los procesos financieros             | Fallas en los cálculos de facturación, cartera, ingresos, pagos o ejecución presupuestal podrían producir información financiera incorrecta y afectar las decisiones administrativas de los edificios.                                    |
+| R7     | Problemas de rendimiento y escalabilidad        | El incremento del número de edificios, usuarios y registros podría superar la capacidad inicialmente prevista de la infraestructura, ocasionando tiempos de respuesta elevados o interrupciones del servicio.                             |
+| R8     | Baja adopción del sistema                       | Los administradores podrían mostrar resistencia al cambio debido a la utilización de procesos manuales anteriores, falta de capacitación o dificultades para adaptarse a la nueva plataforma.                                             |
+| R9     | Retrasos y sobrecostos en el desarrollo         | Los cambios frecuentes en los requerimientos, la aparición de errores complejos o una planificación inadecuada podrían incrementar el tiempo y el presupuesto necesarios para completar el producto.                                      |
+| R10    | Dependencia de proveedores externos             | Los cambios en los precios, las condiciones de servicio o las características de los proveedores de nube, correo electrónico y otros servicios tecnológicos podrían afectar los costos y la continuidad de la operación.                  |
 
 ## 2.2. Matriz de Probabilidad e Impacto
 
@@ -172,28 +172,28 @@ Los niveles de impacto se clasifican en despreciable, marginal, moderado, críti
 
 ### Matriz de clasificación
 
-| PROBABILIDAD / IMPACTO | Despreciable | Marginal | Moderado | Crítico | Catastrófico |
-|---|---|---|---|---|---|
-| **Seguro** | Riesgo Bajo | Riesgo Moderado | Riesgo Alto | Riesgo Extremo | Riesgo Extremo |
-| **Muy probable** | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado (R8, R9) | Riesgo Moderado | Riesgo Extremo |
-| **Posible** | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado (R7, R10) | Riesgo Moderado (R5, R6) | Riesgo Alto (R3) |
-| **Poco probable** | Riesgo Mínimo | Riesgo Bajo | Riesgo Bajo | Riesgo Moderado (R1) | Riesgo Alto (R4) |
-| **Raro** | Riesgo Mínimo | Riesgo Mínimo | Riesgo Bajo | Riesgo Moderado | Riesgo Alto (R2) |
+| PROBABILIDAD / IMPACTO | Despreciable  | Marginal        | Moderado                  | Crítico                  | Catastrófico     |
+| ---------------------- | ------------- | --------------- | ------------------------- | ------------------------ | ---------------- |
+| **Seguro**             | Riesgo Bajo   | Riesgo Moderado | Riesgo Alto               | Riesgo Extremo           | Riesgo Extremo   |
+| **Muy probable**       | Riesgo Mínimo | Riesgo Bajo     | Riesgo Moderado (R8, R9)  | Riesgo Moderado          | Riesgo Extremo   |
+| **Posible**            | Riesgo Mínimo | Riesgo Bajo     | Riesgo Moderado (R7, R10) | Riesgo Moderado (R5, R6) | Riesgo Alto (R3) |
+| **Poco probable**      | Riesgo Mínimo | Riesgo Bajo     | Riesgo Bajo               | Riesgo Moderado (R1)     | Riesgo Alto (R4) |
+| **Raro**               | Riesgo Mínimo | Riesgo Mínimo   | Riesgo Bajo               | Riesgo Moderado          | Riesgo Alto (R2) |
 
 ### Evaluación individual de los riesgos
 
-| CÓDIGO | PROBABILIDAD | IMPACTO | NIVEL DE RIESGO |
-|---|---|---|---|
-| R1 | Poco probable | Crítico | Moderado |
-| R2 | Raro | Catastrófico | Alto |
-| R3 | Posible | Catastrófico | Alto |
-| R4 | Poco probable | Catastrófico | Alto |
-| R5 | Posible | Crítico | Moderado |
-| R6 | Posible | Crítico | Moderado |
-| R7 | Posible | Moderado | Moderado |
-| R8 | Muy probable | Moderado | Moderado |
-| R9 | Muy probable | Moderado | Moderado |
-| R10 | Posible | Moderado | Moderado |
+| CÓDIGO | PROBABILIDAD  | IMPACTO      | NIVEL DE RIESGO |
+| ------ | ------------- | ------------ | --------------- |
+| R1     | Poco probable | Crítico      | Moderado        |
+| R2     | Raro          | Catastrófico | Alto            |
+| R3     | Posible       | Catastrófico | Alto            |
+| R4     | Poco probable | Catastrófico | Alto            |
+| R5     | Posible       | Crítico      | Moderado        |
+| R6     | Posible       | Crítico      | Moderado        |
+| R7     | Posible       | Moderado     | Moderado        |
+| R8     | Muy probable  | Moderado     | Moderado        |
+| R9     | Muy probable  | Moderado     | Moderado        |
+| R10    | Posible       | Moderado     | Moderado        |
 
 A partir de la evaluación se identifica que los riesgos R2, R3 y R4 requieren especial atención debido a sus posibles consecuencias sobre la seguridad, integridad y confidencialidad de la información. Aunque su probabilidad de ocurrencia no sea la más elevada, su impacto podría comprometer seriamente la continuidad y reputación del producto.
 
@@ -212,21 +212,22 @@ Los roles considerados son:
 - **Stakeholder (Administrador del edificio):** representante del usuario final, encargado de aportar información sobre las necesidades operativas y validar que las soluciones respondan a los procesos reales de una copropiedad.
 
 **Convenciones:**
+
 - R (Responsible): responsable de ejecutar la actividad.
 - A (Accountable): responsable final de aprobar y responder por la actividad.
 - C (Consulted): persona consultada durante el proceso.
 - I (Informed): persona que debe mantenerse informada.
 
-| ACTIVIDAD DE GESTIÓN DE RIESGOS | PRODUCT OWNER (PO) | SCRUM MASTER (SM) | TECH LEAD (TL) | DESARROLLO Y QA | STAKEHOLDER |
-|---|:---:|:---:|:---:|:---:|:---:|
-| 1. Identificar riesgos | A | R | C | C | I |
-| 2. Analizar probabilidad e impacto | A | R | R | C | C |
-| 3. Priorizar riesgos y aprobar estrategias de mitigación | A | R | C | I | C |
-| 4. Implementar controles técnicos y de seguridad | I | C | A | R | I |
-| 5. Monitorear y actualizar el inventario de riesgos | A | R | C | R | I |
-| 6. Atender incidentes técnicos y operativos | A | R | C | R | I |
-| 7. Validar procesos administrativos y financieros | A | C | C | R | C |
-| 8. Evaluar riesgos residuales y cerrar acciones | A | R | C | C | I |
+| ACTIVIDAD DE GESTIÓN DE RIESGOS                          | PRODUCT OWNER (PO) | SCRUM MASTER (SM) | TECH LEAD (TL) | DESARROLLO Y QA | STAKEHOLDER |
+| -------------------------------------------------------- | :----------------: | :---------------: | :------------: | :-------------: | :---------: |
+| 1. Identificar riesgos                                   |         A          |         R         |       C        |        C        |      I      |
+| 2. Analizar probabilidad e impacto                       |         A          |         R         |       R        |        C        |      C      |
+| 3. Priorizar riesgos y aprobar estrategias de mitigación |         A          |         R         |       C        |        I        |      C      |
+| 4. Implementar controles técnicos y de seguridad         |         I          |         C         |       A        |        R        |      I      |
+| 5. Monitorear y actualizar el inventario de riesgos      |         A          |         R         |       C        |        R        |      I      |
+| 6. Atender incidentes técnicos y operativos              |         A          |         R         |       C        |        R        |      I      |
+| 7. Validar procesos administrativos y financieros        |         A          |         C         |       C        |        R        |      C      |
+| 8. Evaluar riesgos residuales y cerrar acciones          |         A          |         R         |       C        |        C        |      I      |
 
 Esta distribución permite mantener una separación clara entre las responsabilidades de gestión, ejecución técnica y validación del negocio. El Product Owner conserva la responsabilidad final sobre las decisiones relacionadas con los riesgos del producto, mientras que el Scrum Master facilita su seguimiento y el Tech Lead lidera las acciones técnicas necesarias.
 
@@ -234,25 +235,24 @@ Esta distribución permite mantener una separación clara entre las responsabili
 
 Después de identificar y evaluar los riesgos, se establecen estrategias orientadas a disminuir su probabilidad de ocurrencia y limitar sus consecuencias sobre el desarrollo y la operación de la plataforma.
 
-| CÓDIGO | ESTRATEGIA DE MITIGACIÓN | RESPONSABLE PRINCIPAL |
-|---|---|---|
-| R1 | Contratar un proveedor de nube confiable, implementar monitoreo de disponibilidad y configurar mecanismos de recuperación automática. También se establecerán procedimientos para restaurar el servicio en caso de interrupciones. | Tech Lead |
-| R2 | Implementar copias de seguridad automáticas y periódicas de la base de datos, mantener respaldos separados de la infraestructura principal y establecer pruebas de restauración para verificar que la información pueda recuperarse correctamente. | Tech Lead / Equipo QA |
-| R3 | Aplicar mecanismos de autenticación segura, cifrado de información, control de permisos, protección contra solicitudes maliciosas y auditorías periódicas de seguridad. Adicionalmente, se realizarán pruebas de vulnerabilidades antes de las actualizaciones importantes. | Tech Lead |
-| R4 | Implementar aislamiento de datos por edificio mediante controles obligatorios de identificación del cliente en el backend. Se realizarán pruebas automatizadas para verificar que ningún administrador pueda consultar, modificar o eliminar información perteneciente a otra copropiedad. | Tech Lead / Equipo QA |
-| R5 | Establecer políticas de tratamiento de datos personales, control de acceso a la información, mecanismos de autorización y procedimientos para la conservación y eliminación de datos. Se realizará una revisión jurídica para verificar el cumplimiento de la normativa colombiana aplicable. | Product Owner |
-| R6 | Implementar pruebas funcionales y automatizadas para validar los cálculos de facturación, pagos, cartera y presupuestos. También se establecerán controles de consistencia, registros de auditoría y validaciones de resultados antes de publicar actualizaciones del sistema. | Tech Lead / Equipo QA |
-| R7 | Diseñar la infraestructura para permitir el crecimiento gradual de recursos tecnológicos, realizar pruebas de carga, optimizar consultas a la base de datos y monitorear permanentemente los tiempos de respuesta y el consumo de recursos. | Tech Lead |
-| R8 | Proporcionar capacitaciones iniciales a los administradores, elaborar un manual de usuario y ofrecer acompañamiento durante la implementación. Se realizarán pruebas piloto con edificios seleccionados para identificar dificultades de uso y mejorar la experiencia del usuario. | Product Owner / Scrum Master |
-| R9 | Definir claramente el alcance del producto, priorizar las historias de usuario y establecer criterios de aceptación. Se realizará seguimiento periódico al cronograma, al presupuesto y al backlog, manteniendo una reserva para contingencias y evitando incorporar funcionalidades fuera del alcance aprobado sin evaluar su impacto. | Scrum Master / Product Owner |
-| R10 | Evitar una dependencia excesiva de un único proveedor, mantener respaldos exportables, documentar la configuración de infraestructura y evaluar periódicamente los costos y condiciones de los servicios contratados. Se contemplarán alternativas de migración cuando sea necesario. | Tech Lead |
+| CÓDIGO | ESTRATEGIA DE MITIGACIÓN                                                                                                                                                                                                                                                                                                                | RESPONSABLE PRINCIPAL        |
+| ------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- |
+| R1     | Contratar un proveedor de nube confiable, implementar monitoreo de disponibilidad y configurar mecanismos de recuperación automática. También se establecerán procedimientos para restaurar el servicio en caso de interrupciones.                                                                                                      | Tech Lead                    |
+| R2     | Implementar copias de seguridad automáticas y periódicas de la base de datos, mantener respaldos separados de la infraestructura principal y establecer pruebas de restauración para verificar que la información pueda recuperarse correctamente.                                                                                      | Tech Lead / Equipo QA        |
+| R3     | Aplicar mecanismos de autenticación segura, cifrado de información, control de permisos, protección contra solicitudes maliciosas y auditorías periódicas de seguridad. Adicionalmente, se realizarán pruebas de vulnerabilidades antes de las actualizaciones importantes.                                                             | Tech Lead                    |
+| R4     | Implementar aislamiento de datos por edificio mediante controles obligatorios de identificación del cliente en el backend. Se realizarán pruebas automatizadas para verificar que ningún administrador pueda consultar, modificar o eliminar información perteneciente a otra copropiedad.                                              | Tech Lead / Equipo QA        |
+| R5     | Establecer políticas de tratamiento de datos personales, control de acceso a la información, mecanismos de autorización y procedimientos para la conservación y eliminación de datos. Se realizará una revisión jurídica para verificar el cumplimiento de la normativa colombiana aplicable.                                           | Product Owner                |
+| R6     | Implementar pruebas funcionales y automatizadas para validar los cálculos de facturación, pagos, cartera y presupuestos. También se establecerán controles de consistencia, registros de auditoría y validaciones de resultados antes de publicar actualizaciones del sistema.                                                          | Tech Lead / Equipo QA        |
+| R7     | Diseñar la infraestructura para permitir el crecimiento gradual de recursos tecnológicos, realizar pruebas de carga, optimizar consultas a la base de datos y monitorear permanentemente los tiempos de respuesta y el consumo de recursos.                                                                                             | Tech Lead                    |
+| R8     | Proporcionar capacitaciones iniciales a los administradores, elaborar un manual de usuario y ofrecer acompañamiento durante la implementación. Se realizarán pruebas piloto con edificios seleccionados para identificar dificultades de uso y mejorar la experiencia del usuario.                                                      | Product Owner / Scrum Master |
+| R9     | Definir claramente el alcance del producto, priorizar las historias de usuario y establecer criterios de aceptación. Se realizará seguimiento periódico al cronograma, al presupuesto y al backlog, manteniendo una reserva para contingencias y evitando incorporar funcionalidades fuera del alcance aprobado sin evaluar su impacto. | Scrum Master / Product Owner |
+| R10    | Evitar una dependencia excesiva de un único proveedor, mantener respaldos exportables, documentar la configuración de infraestructura y evaluar periódicamente los costos y condiciones de los servicios contratados. Se contemplarán alternativas de migración cuando sea necesario.                                                   | Tech Lead                    |
 
 La implementación de estas estrategias permitirá establecer un proceso de gestión preventiva y correctiva de riesgos. Se dará prioridad a las acciones relacionadas con la protección de los datos de los edificios, la disponibilidad del servicio y la integridad de la información financiera, debido a que representan aspectos fundamentales para la confianza de los clientes y la continuidad del negocio.
 
 Finalmente, los riesgos deberán revisarse periódicamente durante la operación de la plataforma y cada vez que se incorporen nuevos módulos, edificios o integraciones externas. De esta manera, el inventario y las estrategias de mitigación podrán actualizarse de acuerdo con la evolución del producto y las necesidades del mercado.
 
-
-***
+---
 
 # 3. Viabilidad del Proyecto
 
@@ -311,24 +311,24 @@ Se propone un ingreso mensual promedio de **$249.000 COP por edificio**, conside
 
 A partir de estos valores se obtiene la siguiente estimación:
 
-| CONCEPTO | VALOR |
-|---|---:|
-| Inversión inicial estimada | $215.069.250 |
-| Costos fijos mensuales | $10.100.000 |
-| Ingreso promedio mensual por edificio | $249.000 |
-| Costo variable mensual por edificio | $54.000 |
-| Contribución mensual por edificio | $195.000 |
-| Cantidad aproximada de edificios para alcanzar el punto de equilibrio operativo | 52 |
+| CONCEPTO                                                                        |        VALOR |
+| ------------------------------------------------------------------------------- | -----------: |
+| Inversión inicial estimada                                                      | $215.069.250 |
+| Costos fijos mensuales                                                          |  $10.100.000 |
+| Ingreso promedio mensual por edificio                                           |     $249.000 |
+| Costo variable mensual por edificio                                             |      $54.000 |
+| Contribución mensual por edificio                                               |     $195.000 |
+| Cantidad aproximada de edificios para alcanzar el punto de equilibrio operativo |           52 |
 
 Con estas condiciones, el proyecto necesitaría aproximadamente 52 edificios suscritos para cubrir sus costos operativos mensuales.
 
 Como escenario ilustrativo, con 100 edificios suscritos se obtendría:
 
-| CONCEPTO | VALOR MENSUAL |
-|---|---:|
-| Ingresos por suscripciones | $24.900.000 |
-| Costos variables | $5.400.000 |
-| Costos fijos | $10.100.000 |
+| CONCEPTO                         |  VALOR MENSUAL |
+| -------------------------------- | -------------: |
+| Ingresos por suscripciones       |    $24.900.000 |
+| Costos variables                 |     $5.400.000 |
+| Costos fijos                     |    $10.100.000 |
 | **Resultado operativo estimado** | **$9.400.000** |
 
 Este resultado permitiría generar recursos para recuperar progresivamente la inversión inicial, financiar mejoras tecnológicas y ampliar la operación comercial. Bajo este escenario estable de 100 edificios, la recuperación de la inversión inicial tomaría aproximadamente 23 meses adicionales, sin considerar impuestos, costos financieros ni variaciones durante el crecimiento comercial.
@@ -485,16 +485,16 @@ Su finalidad es facilitar el control de las iniciativas de inversión y conserva
 
 ### Resumen general del alcance funcional
 
-| ÉPICA | MÓDULO | HISTORIAS DE USUARIO |
-|---|---|---:|
-| EP-01 | Administración y acceso | 11 |
-| EP-02 | Activos | 11 |
-| EP-03 | Mantenimientos | 9 |
-| EP-04 | Seguros | 8 |
-| EP-05 | Facturación y recaudo | 12 |
-| EP-06 | Presupuesto | 6 |
-| EP-07 | Proyectos | 6 |
-| **TOTAL** | **7 módulos** | **63** |
+| ÉPICA     | MÓDULO                  | HISTORIAS DE USUARIO |
+| --------- | ----------------------- | -------------------: |
+| EP-01     | Administración y acceso |                   11 |
+| EP-02     | Activos                 |                   11 |
+| EP-03     | Mantenimientos          |                    9 |
+| EP-04     | Seguros                 |                    8 |
+| EP-05     | Facturación y recaudo   |                   12 |
+| EP-06     | Presupuesto             |                    6 |
+| EP-07     | Proyectos               |                    6 |
+| **TOTAL** | **7 módulos**           |               **63** |
 
 El alcance funcional definido proporciona una cobertura amplia de los principales procesos administrativos y financieros de un edificio residencial.
 
@@ -527,14 +527,14 @@ La ejecución de más de 60 pruebas unitarias permitió verificar diferentes esc
 
 ### 2.2. Resumen de Pruebas Realizadas
 
-| TIPO DE PRUEBA | CANTIDAD / ESTADO | RESULTADO DOCUMENTADO |
-|---|---|---|
-| Pruebas unitarias | Más de 60 ejecutadas | Se realizó validación unitaria del código desarrollado. |
-| Pruebas de integración | No reportadas | Sin resultados documentados. |
-| Pruebas funcionales integrales | No reportadas como pruebas independientes | Sin resultados documentados. |
-| Pruebas de usabilidad | No reportadas | Sin resultados documentados. |
-| Pruebas de seguridad | No reportadas | Sin resultados documentados. |
-| Pruebas de rendimiento y carga | No reportadas | Sin resultados documentados. |
+| TIPO DE PRUEBA                 | CANTIDAD / ESTADO                         | RESULTADO DOCUMENTADO                                   |
+| ------------------------------ | ----------------------------------------- | ------------------------------------------------------- |
+| Pruebas unitarias              | Más de 60 ejecutadas                      | Se realizó validación unitaria del código desarrollado. |
+| Pruebas de integración         | No reportadas                             | Sin resultados documentados.                            |
+| Pruebas funcionales integrales | No reportadas como pruebas independientes | Sin resultados documentados.                            |
+| Pruebas de usabilidad          | No reportadas                             | Sin resultados documentados.                            |
+| Pruebas de seguridad           | No reportadas                             | Sin resultados documentados.                            |
+| Pruebas de rendimiento y carga | No reportadas                             | Sin resultados documentados.                            |
 
 ### 2.3. Evaluación de Calidad
 
@@ -573,18 +573,18 @@ El riesgo residual corresponde al nivel de exposición que permanece después de
 
 La siguiente tabla presenta los niveles residuales objetivo que se propone alcanzar una vez que las medidas de control hayan sido implementadas y verificadas:
 
-| CÓDIGO | RIESGO | NIVEL RESIDUAL OBJETIVO | CONDICIÓN PARA SU ACEPTACIÓN |
-|---|---|---|---|
-| R1 | Indisponibilidad de la plataforma | Moderado | Contar con monitoreo, mecanismos de recuperación y procedimientos de contingencia. |
-| R2 | Pérdida o corrupción de información | Moderado | Disponer de respaldos automáticos y pruebas satisfactorias de restauración. |
-| R3 | Ataques informáticos | Moderado | Mantener controles de seguridad, autenticación y revisiones periódicas de vulnerabilidades. |
-| R4 | Filtración de información entre edificios | Moderado | Verificar mediante pruebas que los datos de cada edificio estén correctamente aislados. |
-| R5 | Incumplimiento de normas de protección de datos | Moderado | Contar con políticas de tratamiento de datos y revisión de cumplimiento normativo. |
-| R6 | Errores en los procesos financieros | Bajo | Validar los cálculos mediante pruebas funcionales y automatizadas. |
-| R7 | Problemas de rendimiento y escalabilidad | Bajo | Realizar pruebas de carga y monitorear el consumo de recursos. |
-| R8 | Baja adopción del sistema | Moderado | Ofrecer capacitación, acompañamiento y soporte a los administradores. |
-| R9 | Retrasos y sobrecostos en el desarrollo | Moderado | Mantener el alcance priorizado y realizar seguimiento al cronograma y presupuesto. |
-| R10 | Dependencia de proveedores externos | Bajo | Mantener alternativas de migración y respaldos exportables. |
+| CÓDIGO | RIESGO                                          | NIVEL RESIDUAL OBJETIVO | CONDICIÓN PARA SU ACEPTACIÓN                                                                |
+| ------ | ----------------------------------------------- | ----------------------- | ------------------------------------------------------------------------------------------- |
+| R1     | Indisponibilidad de la plataforma               | Moderado                | Contar con monitoreo, mecanismos de recuperación y procedimientos de contingencia.          |
+| R2     | Pérdida o corrupción de información             | Moderado                | Disponer de respaldos automáticos y pruebas satisfactorias de restauración.                 |
+| R3     | Ataques informáticos                            | Moderado                | Mantener controles de seguridad, autenticación y revisiones periódicas de vulnerabilidades. |
+| R4     | Filtración de información entre edificios       | Moderado                | Verificar mediante pruebas que los datos de cada edificio estén correctamente aislados.     |
+| R5     | Incumplimiento de normas de protección de datos | Moderado                | Contar con políticas de tratamiento de datos y revisión de cumplimiento normativo.          |
+| R6     | Errores en los procesos financieros             | Bajo                    | Validar los cálculos mediante pruebas funcionales y automatizadas.                          |
+| R7     | Problemas de rendimiento y escalabilidad        | Bajo                    | Realizar pruebas de carga y monitorear el consumo de recursos.                              |
+| R8     | Baja adopción del sistema                       | Moderado                | Ofrecer capacitación, acompañamiento y soporte a los administradores.                       |
+| R9     | Retrasos y sobrecostos en el desarrollo         | Moderado                | Mantener el alcance priorizado y realizar seguimiento al cronograma y presupuesto.          |
+| R10    | Dependencia de proveedores externos             | Bajo                    | Mantener alternativas de migración y respaldos exportables.                                 |
 
 La ejecución de las pruebas unitarias contribuye a reducir la incertidumbre relacionada con errores en unidades individuales de código, pero no permite determinar por sí sola el nivel residual de riesgos asociados a seguridad, infraestructura, integración o rendimiento.
 
@@ -600,29 +600,29 @@ Se recomienda realizar una evaluación adicional antes de la comercialización d
 
 Con base en los resultados del desarrollo y las actividades realizadas, se establecen las siguientes métricas:
 
-| INDICADOR | RESULTADO | DESCRIPCIÓN |
-|---|---:|---|
-| Épicas definidas | 7 | Áreas funcionales que organizaron el desarrollo. |
-| Historias de usuario definidas | 63 | Requerimientos funcionales establecidos en el backlog. |
-| Historias de usuario implementadas | 63 | Total de historias completadas por el equipo. |
-| Cumplimiento de historias de usuario | 100% | Porcentaje de historias implementadas respecto al total definido. |
-| Subrequisitos definidos | 126 | Requisitos específicos asociados a las historias de usuario. |
-| Pruebas unitarias ejecutadas | Más de 60 | Pruebas realizadas para validar unidades de código. |
-| Tipos de pruebas ejecutadas | 1 | Pruebas unitarias. |
+| INDICADOR                            | RESULTADO | DESCRIPCIÓN                                                       |
+| ------------------------------------ | --------: | ----------------------------------------------------------------- |
+| Épicas definidas                     |         7 | Áreas funcionales que organizaron el desarrollo.                  |
+| Historias de usuario definidas       |        63 | Requerimientos funcionales establecidos en el backlog.            |
+| Historias de usuario implementadas   |        63 | Total de historias completadas por el equipo.                     |
+| Cumplimiento de historias de usuario |      100% | Porcentaje de historias implementadas respecto al total definido. |
+| Subrequisitos definidos              |       126 | Requisitos específicos asociados a las historias de usuario.      |
+| Pruebas unitarias ejecutadas         | Más de 60 | Pruebas realizadas para validar unidades de código.               |
+| Tipos de pruebas ejecutadas          |         1 | Pruebas unitarias.                                                |
 
 El cumplimiento del 100% de las historias de usuario representa el principal indicador de alcance funcional del proyecto. Por su parte, las más de 60 pruebas unitarias reflejan el esfuerzo realizado para verificar el comportamiento del código implementado.
 
 Para la etapa de operación comercial se recomienda incorporar indicadores adicionales:
 
-| INDICADOR | META PROPUESTA | PROPÓSITO |
-|---|---|---|
-| Disponibilidad del sistema | Mínimo 99,5% mensual | Evaluar la continuidad del servicio. |
-| Defectos críticos abiertos | 0 antes de liberar versiones | Controlar la estabilidad de la aplicación. |
-| Aprobación de pruebas críticas | 100% | Garantizar la validación de los procesos esenciales. |
-| Tiempo de respuesta | Establecer un umbral según pruebas de carga | Evaluar el rendimiento del sistema. |
-| Satisfacción del usuario | Mínimo 85% | Medir la experiencia de los administradores. |
-| Edificios registrados | 52 como objetivo inicial de equilibrio | Evaluar el crecimiento comercial. |
-| Retención de clientes | Medición mensual | Evaluar la permanencia de los clientes. |
+| INDICADOR                      | META PROPUESTA                              | PROPÓSITO                                            |
+| ------------------------------ | ------------------------------------------- | ---------------------------------------------------- |
+| Disponibilidad del sistema     | Mínimo 99,5% mensual                        | Evaluar la continuidad del servicio.                 |
+| Defectos críticos abiertos     | 0 antes de liberar versiones                | Controlar la estabilidad de la aplicación.           |
+| Aprobación de pruebas críticas | 100%                                        | Garantizar la validación de los procesos esenciales. |
+| Tiempo de respuesta            | Establecer un umbral según pruebas de carga | Evaluar el rendimiento del sistema.                  |
+| Satisfacción del usuario       | Mínimo 85%                                  | Medir la experiencia de los administradores.         |
+| Edificios registrados          | 52 como objetivo inicial de equilibrio      | Evaluar el crecimiento comercial.                    |
+| Retención de clientes          | Medición mensual                            | Evaluar la permanencia de los clientes.              |
 
 Estas últimas cifras son metas propuestas para la evolución del producto y no resultados obtenidos durante el desarrollo académico.
 
