@@ -592,7 +592,6 @@ Las pruebas funcionales y de integración comprueban:
 | Funcionales de API | 58 casos `CP` relacionados con historias de usuario | Aprobadas |
 | Rendimiento básico | 3 casos `PF` | Aprobadas en menos de 5 segundos |
 | Seguridad | Validaciones incorporadas en pruebas funcionales y de integración | Aprobadas; no constituyen pentesting |
-| Usabilidad | No existe una suite automática | Pendiente de evaluación manual |
 
 
 ### 2.3. Evaluación de calidad
